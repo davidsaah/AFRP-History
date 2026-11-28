@@ -1,5 +1,9 @@
 # Changelog
 
+## v127 — one family, three surnames; the council of 1947 (28 Nov 2026)
+
+David: "Do what you can do from here". "Shāhīn closes the record" gains a note on why the Shaheens, Mansours and Muhawiehs are one Sharaka family, in Naseeb Shaheen's own words (1992, p. 176), with the family tree's count of 129 in the male line (64 Muhawieh, 38 Shaheen, 25 Mansour). "The town votes by clan" gains the council's session of 13 November 1947, with Khalīl Ṣalāḥ in the chair and Yūsuf Qaddūra as vice-president (Palestinian Museum Digital Archive 0368.02.0023), also added to the bibliography (Section XXXI C).
+"The city, counted to the present" gains two paragraphs since Oslo: the councils of 2005, 2012 and 2022 (The National 2012; CIDOB), and the Wall at Qalandiyā in 2003 (UN OCHA), Fayyāḍ's cabinet sworn in at the Muqāṭaʿa in 2007 (Al Jazeera) and the raid of 4 March 2024 that killed Muṣṭafā Abū Shalbak (Reuters in Arab News).
 
 ## v126.1 — al-Samūʿ in the town (28 Nov 2026)
 

@@ -570,6 +570,34 @@ for _k, _v in {
 }.items():
     ADD72.setdefault(_k, []).extend(_v)
 
+# v127: since Oslo, each fact read on its page on 28 Nov 2026.
+for _k, _v in {
+ 'The city, counted to the present': [lambda: _P(
+  "<b>The councils since 2005.</b> In 2005 Ramallah held “its first municipal elections in almost three decades.” Janet Mikhail’s independent list, Ramallah for All, won six seats, the Fatah-affiliated Watan list six, and Hamas’s Change and Reform list three, and “it was the decision of the Hamas list to back Mikhail over the Fatah candidate that brought her to power.” Mūsā Ḥadīd was mayor from 2012. In the local elections of 26 March 2022 the banker ʿĪsā Qassīs (Issa Kassis), standing as an independent, beat him and took office on 6 April{n}.",
+  "Rebecca Collard, “Janet Mikhail is more than just the mayor of Ramallah,” <i>The National</i> (Abu Dhabi), 25 February 2012. CIDOB (Barcelona), “Issa Kassis,” biography updated to 14 November 2023: “La candidatura independiente … retaba a la del alcalde desde 2012”; “Kassis derrotó a Hadid y el 6 de abril siguiente tomó posesión del puesto.” Both pages read on 28 November 2026. A first Al Jazeera report of 16 December 2005 had Fatah keeping the council; The National’s later account gives the seats."),
+  lambda: _P(
+  "<b>The Wall, the cabinet and the raids.</b> The United Nations recorded that “the Barrier construction from Beituniya extending to Qalandiya checkpoint was completed in spring 2003,” and that it “has restricted and rerouted movement between Ramallah and Jerusalem.” On 17 June 2007, after the split with Gaza, Salam Fayyāḍ’s emergency ministers “took the oath of office before Abbas in the presidential compound in Ramallah.” On 4 March 2024, in what Reuters, citing witnesses, called the army’s “biggest raid into the city in years,” Israeli forces killed sixteen-year-old <b>Muṣṭafā Abū Shalbak</b> in al-Amʿarī camp; the Palestinian Ministry of Health gave his death and WAFA his wounds, “in the neck and chest”{n}.",
+  "UN OCHA, <i>West Bank Barrier Update</i>, 7 March 2004, p. 6, item 4. Al Jazeera English, “Abbas swears in emergency cabinet,” 17 June 2007. Reuters, “Israel carries out biggest Ramallah raid in years, witnesses say,” in <i>Arab News</i>, 4 March 2024. All read on the page on 28 November 2026; Reuters is a Western wire, used for the date and the words of the ministry and WAFA."),
+ ],
+}.items():
+    ADD72.setdefault(_k, []).extend(_v)
+
+# v127: the council a year after the 1946 poll (PMDA 0368.02.0023, read on the page 28 Nov 2026).
+for _k, _v in {
+ 'The town votes by clan': [lambda: _P(
+  "<b>The council a year on.</b> The council’s own book of resolutions for 1947–48 survives in the Palestinian Museum’s digital archive. Its first session there, No. 36 of <b>13 November 1947</b>, was “headed by Khalil Salah,” “in the presence of Yousef Qaddura, the vice president, Jamil Totah, Khalil and Yousef Saba.” So by then Khalīl Ṣalāḥ, third in the Ḥaddāda poll, was mayor, and Yūsuf Qaddūra, the mayor of 1943–1947, sat beside him as his deputy. At that session the council made appointments, agreed to build two rooms for poultry at the Ramallah Boys’ School, and moved money between headings of the 1947–48 budget{n}.",
+  "Palestinian Museum Digital Archive, Sameeh Hammoudeh Collection, 0368.02.0023, “The Resolutions of the Sessions of Municipal Council, Ramallah, 1947-1948” (sessions 36–50, 13 November 1947 to 15 March 1948), the archive’s English description of session 36, read on palarchive.org on 28 November 2026. The handwritten Arabic pages have not yet been read by us. The municipality’s list of its heads gives Khalīl Ṣalāḥ 1947–1951.")],
+}.items():
+    ADD72.setdefault(_k, []).extend(_v)
+
+# v127 (28 Nov 2026): David, "Do what you can do from here". The three surnames of one Sharaka line.
+for _k, _v in {
+ 'Shāhīn closes the record': [lambda: _P(
+  "<b>One family, three surnames.</b> The man who wrote down every family in the town carried a surname his grandfather did not. The Turkish tax receipt that started him was made out to “my grandfather, ʿAudi ibn Mansoor Shaheen.” His father was <b>Shaheen ʿAudi Muhawieh</b>, and he himself was ʿAzīz Shāhīn. His son Naseeb explained it: “The family name was originally Muhawieh. But each of the three brothers, Mansoor, ʿAudi, and Shaheen (my grandfather) dropped the name Muhawieh and used their first names as family names.” The line runs from Shāhīn son of ʿĪsā of the Sharaka, through Manṣūr, to ʿAudi Manṣūr Muhawieh and his son Shāhīn. In 1924 Manṣūr ʿAudi Muhawieh buried his son ʿĪsā, and a Mansoor Muhawieh daughter, Khaḍra, married Jiryis Shatara about 1925, both “from the Sharaka clan.” So the Shaheens, the Mansours and the Muhawiehs of Ramallah are one family under three names. Of the 129 people in the family tree who descend from Shāhīn son of ʿĪsā through his sons and their sons, 64 are Muhawieh, 38 Shaheen and 25 Mansour{n}.",
+  "Naseeb Shaheen, <i>A Pictorial History of Ramallah</i> (1992), p. 176; Shāhīn (1982), English section, the preface, p. 5, and pp. 46 and 55 (the photographs of his father, about 1914, and of the funeral of ʿĪsā Manṣūr ʿAudi Muhawieh, 1924); Naseeb Shaheen, <i>A Pictorial History of Ramallah, Part II</i> (2005), pp. 205 and 246. The counts are from the Ramallah Family Tree (the database kept by John Mogannam), counted from the 17 November 2026 export; the tree is a guide, not a source. The other two of the 129 are entered under the surname Dietz.")],
+}.items():
+    ADD72.setdefault(_k, []).extend(_v)
+
 # v75 the new literature (13 Nov 2026): al-Maʿlūf 1907, Jaussen 1908, Chatelard 2000, Connell 2022, Tristram 1873,
 # Shahîd's BASIC, Zahran 2006, van der Leest 2008, Analekta III, al-Dabbāgh, Sharab, Peake. Same mechanism as ADD72.
 ADD75 = {
