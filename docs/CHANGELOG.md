@@ -1,6 +1,17 @@
 # Changelog
 
 
+## v126 — August 1929, al-Buraq (28 Nov 2026)
+
+David: "Dig into it find the citations and add to the book". Chapter 10 has a new entry, "The Buraq Uprising, and a shoemaker": the march of 15 August, the official toll for 23–29 August (Winder, JPS 2012, p. 6), the Shaw Commission's findings (Cmd. 3530, paras 44–45), and the three men hanged (Winder, p. 17). It also gives Ramallah's own memory of 1929, the shoemaker Abū Ibrāhīm saved by Khūrī Yūsuf Ḥarb (Nayrūz 2004, pp. 303–304); placing that in August is labelled as inference. The "What we still don't know" box moves from the earthquake entry to the new one. The bibliography adds Winder 2012 and the Shaw report (Section XXXI C).
+
+v126 also takes in the shelf search of 28 Nov 2026 (David chose "All five"): seventeen new paragraphs, each from the source page.
+- Women: brides, widows and the bride-price; midwives and the old women's medicine ("How the town lived"); how the Nahda and the Women's Union began, with 1924/1925 and 1939/1942 printed both ways; Cairo 1944, the Girl Guides' band, the thumbprint receipts of 1939, Dār al-Muʿallimāt 1952 ("The people our town produced"); Yasmin Zahran, Leila Saba Hanna and Janet Michael ("The city, counted").
+- Home economy: the market street about 1901–04 and the middlemen; the first council and the farmers; the remittances (1923, the two million dinars); the fields let go.
+- 1600–1800: the first to leave (the Ḥassān line at ʿIsfiyā, the Kasābra of al-Mujaydal), labelled as family tradition.
+- Events: Suez 1956, Samūʿ 1966 ("Under the Jordanian crown"); the first intifada day by day (Al-Haq 1988, the magazine); when the town became majority Muslim (1967 57.4%, 1997 32%; the 1970s crossing is labelled inference).
+- The Orthodox clergy: the 1932 Conference of Orthodox Arab Priests in Ramallah (Khūrī 2022), how the parish chose its priests, Samʿān Dāwūd and the Arab Orthodox Committee, and the cousin-marriage conversions.
+
 ## v125.1 — the hospital lease (28 Nov 2026)
 
 The 1961 lease of the Ramallah hospital to the government was negotiated by Samʿān Dāwūd, not ʿAzīz Shāhīn (*Hāthihi Rām Allāh*, January 1962, p. 32).

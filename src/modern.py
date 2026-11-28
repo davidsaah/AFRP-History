@@ -231,12 +231,45 @@ def apply(g):
         locplate('03041v.jpg', '2019696336',
             'A house in Nablus left a shell by the earthquake of 11 July 1927. We have found no photograph of the damage in Ramallah.',
             'American Colony Photo Department, 1927.')
-        + _p('<b>What we still don’t know.</b> Beyond one shoemaker’s story, we have found nothing written about what Ramallah saw in the troubles of August 1929.'))
+        )
     add_body('The counting years', locplate('16769v.jpg', '2019707547',
         'The opening of the Palestine Broadcasting Service at its transmitter in Ramallah, 30 March 1936. '
         'The High Commissioner gives the inaugural address; the mast stands behind the crowd.',
         'Matson Photo Service, 1936.'))
     insert_after('The war, the locusts', [snow])
+
+    # v126: August 1929, al-Buraq (David, 28 Nov 2026: "Dig into it find the citations and add to the book")
+    WIN = 'Alex Winder, “The ‘Western Wall’ Riots of 1929: Religious Boundaries and Communal Violence,” <i>Journal of Palestine Studies</i> 42:1 (2012), 6–23'
+    SHAW = '<i>Report of the Commission on the Palestine Disturbances of August, 1929</i> (the Shaw Commission), Cmd. 3530 (London: HMSO, March 1930)'
+    buraq = ent(10, 'August 1929', 'The Buraq Uprising, and a shoemaker',
+        'On <b>15 August 1929</b> the Haganah and the Revisionist Betar marched to al-Buraq, the western wall of al-Ḥaram al-Sharīf in Jerusalem, '
+        'and Muslim worshippers answered with their own protest the next day{}. '
+        'From <b>23 to 29 August</b> the violence spread from Jerusalem to Hebron and Safad. '
+        'The official counts listed <b>133 Jews killed</b> and 339 wounded, mainly by Arab rioters, and <b>116 Arabs killed</b> and 232 wounded, mainly by British security forces{}. '
+        'Palestinian writers believe the Mandate under-counted the Palestinian dead{}. '
+        'Britain’s inquiry, the Shaw Commission, found the “fundamental cause” in Arab “disappointment of their political and national aspirations and fear for their economic future,” '
+        'and named the march of 15 August as the incident that “most contributed to the outbreak”{}. '
+        'The British hanged three men for their part: <b>Fuʾād Ḥijāzī</b> of Safad, and <b>Muḥammad Jamjūm</b> and <b>ʿAṭāʾ al-Zīr</b> of Hebron{}.'.format(
+            c(WIN + ', p. 6: “On 15 August 1929, the Haganah and Revisionist Betar movements organized demonstrations at the Wall, prompting counterprotests by Muslim worshippers on 16 August.”'),
+            c(WIN + ', p. 6: “In less than a week—from 23 to 29 August— the official casualty counts listed 133 Jews killed and 339 wounded, mainly by Arab rioters, and 116 Arabs killed and 232 wounded, mainly by British security forces.” '
+              'The Institute for Palestine Studies, <i>Interactive Encyclopedia of the Palestine Question</i>, “al-Buraq Disturbances, 15–29 August 1929” (2021), gives the same figures and says the violence “climaxed on August 23.”'),
+            c('Jerusalem Story (Doha Institute), lexicon, “al-Buraq Uprising”: “it is believed that mandate authorities underreported Palestinian casualties.”'),
+            c(SHAW + ', para. 44, and para. 45(a). Paras 44–55 are printed by PalQuest, Institute for Palestine Studies.'),
+            c(WIN + ', p. 17: Muḥammad Jamjūm was “one of three men (including Fu’ad Hijazi of Safad and ‘Ata al-Zayr of Hebron) executed by the British for their participation in the 1929 violence.”')),
+        _p('Ramallah saw no fighting that we know of. The town remembers 1929 through a smaller story. '
+           'It had one Jewish household, a shoemaker the town called <b>Abū Ibrāhīm</b>, who worked in a shop belonging to the Orthodox priest <b>Khūrī Yūsuf Ḥarb</b>. '
+           'That year a young man of the town, Yaʿqūb al-Qarʿa, beat him, and only the priest’s intervention saved his life. '
+           'The shoemaker moved his family to Jerusalem. In 1967 his grandsons came back to Ramallah to ask after the priest’s family and offer them help, '
+           'as the priest’s grandson Ṭalʿat Ḥarb remembered{}. '
+           'The source gives the year but not the month. Placing the beating in the August weeks is our inference.'.format(
+            c(NIR + ', pp. 303–304, from the lawyer ʿĪsā Qandaḥ and the memoir of Ṭalʿat Ḥarb.')))
+        + _rec(['15–16 August 1929: the march to al-Buraq, and the answer (Winder, p. 6)',
+                '23–29 August 1929: 133 Jews and 116 Arabs killed, by the official count (Winder, p. 6)',
+                'March 1930: the Shaw Commission reports, Cmd. 3530, paras 44–45',
+                '1929, month not recorded: the Ramallah shoemaker beaten, and saved by the priest (Nayrūz, pp. 303–304)'])
+        + _p('<b>What we still don’t know.</b> Beyond the shoemaker’s story, we have found nothing written about what Ramallah itself saw in those weeks. '
+             'The date of the three hangings is not in any source we have read.'))
+    insert_after('Snow, then the earth shakes', [buraq])
 
     ww2 = ent(10, '1939–1945', 'The Second World War',
         'The war reached Ramallah through its young men. <b>Elias Nasrallah Oudeh</b> served as a wireless operator in the Trans-Jordan Frontier Force, '
@@ -300,6 +333,22 @@ def apply(g):
             c('United Nations Security Council, S/3670 (1956), on the Qalqīliya raid; Institute for Palestine Studies, Palquest, “The 1956 War.”')))
         + _p('<b>What we still don’t know.</b> What Ramallah did in the days of the Suez war of 1956, and in the protests after the raid on al-Samūʿ in November 1966.'))
     insert_after('Where the refugees lived', [jordan])
+
+    # v126 (28 Nov 2026, "All five"): Suez 1956, Samūʿ 1966, and the first intifada in the town.
+    add_body('Under the Jordanian crown',
+        _p('<b>Suez, 1956.</b> “In Ramallah we rejoiced at Nasser’s decision to nationalize the Suez Canal,” Mourīd Barghūthī remembers, “and followed the news of Port Said and its resistance.” '
+           'It came at the height of a season of street politics in the town, against the Baghdad Pact and for the dismissal of Glubb Pasha. '
+           'During the attack on Egypt the town’s men, natives and 1948 refugees together, drilled as a National Security Force, among them the lawyers Ḥannā Saʿah and ʿĪsā Qandaḥ, George Shunnārah and Boulos Mogannam. '
+           'The opening did not last. “Although the King had legalized the formation of political parties after the Suez Canal war of 1956, the Jordanians later clamped down on Palestinian political activity,” '
+           'and in 1957 Dr Daoud Mikhail of Ramallah was jailed for his part in the National Socialist Party{}.'.format(
+            c('Mourid Barghouti, <i>I Saw Ramallah</i> (1997), pp. 54–55, quoted in Arabic by ' + NIR + ', p. 402; ' + SH + ', pp. 54 and 99.')))
+        + _p('<b>Samūʿ, 1966.</b> After the Israeli raid on the village of Samūʿ near Hebron on 13 November 1966, the wounded came north as well as south. '
+             'United Nations observers saw “4 officers, 18 soldiers and 7 civilians who had been wounded” at the Hebron Government Hospital and “the Military Hospital in Ramallah.” '
+             'The Federation’s magazine reported that Jordan passed its law of compulsory military service because of the raid{}.'.format(
+            c('United Nations Security Council, Report of the Secretary-General, S/7593 (1966), paras 23 and 26; <i>Hāthihi Rām Allāh</i>, November–December 1966, p. 13, and January–February 1967, p. 15: '
+              '<span class="ar">وكانت الحكومة الاردنية قد سنت قانون الخدمة الاجبارية في اعقاب الغارة الاسرائيلية على قرية السموع</span>.')))
+        + _p('<b>What we still don’t know.</b> We have found no account of what Ramallah’s own streets did in November 1956 or November 1966: no strike, no march, no curfew, no names. '
+             'The Federation’s magazine has no surviving issues for 1954–56.'))
 
     # =======================================================================
     # CHAPTER 12: 1967 to today
@@ -468,6 +517,18 @@ def apply(g):
 
     add_body('The city, counted', _p('By 2004 Ramallah had six congregational mosques, among them al-ʿUmarī in the old town and the mosques of ʿAin Miṣbāḥ and ʿAin Munjid{}.'.format(c(NIR + ', p. 301.'))))
     insert_after('The city, counted', [june, int1, int2, wall])
+
+    # v126: the first intifada, in the town's own record.
+    add_body('The first intifada, and the Authority',
+        _p('<b>The uprising, day by day.</b> The colleges were shut first. The Modern Community College and the Tīra Community College for Women “were served with closure orders in December 1987,” '
+           'and from the morning of 4 February 1988 every school in the Ramallah district was closed “until further notice.” '
+           'A visitor wrote home in 1988 that the shops opened only from nine to noon, that strike days were announced weeks ahead, and that a soldier with a tear-gas rifle stood by Rukab’s. '
+           'The army closed the town’s bus company for a week in June 1988 for joining a commercial strike, and in July collected taxes in Ramallah and al-Bīra by force. '
+           'In 1989 the magazine printed a report that called the twin towns a leader “in establishing the merchants’ strike and the other activities of the intifada.” '
+           'From 2 to 15 December 1991 the whole town was under a 24-hour curfew as collective punishment for the killing of a settler{}.'.format(
+            c('Al-Haq, <i>Punishing a Nation: Human Rights Violations during the Palestinian Uprising</i> (1988), pp. 258, 261, 282 and 291; '
+              '<i>Hāthihi Rām Allāh</i>, November–December 1988, p. 13; November–December 1989, p. 33; January–February 1992, p. 13.')))
+        + _p('<b>What we still don’t know.</b> We have found no list of Ramallah’s own dead and prisoners of 1987–1993, counted apart from the district.'))
     add_body('Occupation, and the mayor in Houston', _p(
         '<b>Relief from the emigrants.</b> After the war the Federation sent relief to the town through ʿAzīz Shāhīn, back in Ramallah since 1958. About $24,000 passed through his hands in 1967–68 alone. In October 1967 he wrote to America: “There will be starvation unless you help us”{}.'.format(
             c('<i>Hāthihi Rām Allāh</i>, the Federation’s magazine, 1967–68 issues.'))))
