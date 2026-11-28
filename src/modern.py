@@ -231,12 +231,45 @@ def apply(g):
         locplate('03041v.jpg', '2019696336',
             'A house in Nablus left a shell by the earthquake of 11 July 1927. We have found no photograph of the damage in Ramallah.',
             'American Colony Photo Department, 1927.')
-        + _p('<b>What we still don’t know.</b> Beyond one shoemaker’s story, we have found nothing written about what Ramallah saw in the troubles of August 1929.'))
+        )
     add_body('The counting years', locplate('16769v.jpg', '2019707547',
         'The opening of the Palestine Broadcasting Service at its transmitter in Ramallah, 30 March 1936. '
         'The High Commissioner gives the inaugural address; the mast stands behind the crowd.',
         'Matson Photo Service, 1936.'))
     insert_after('The war, the locusts', [snow])
+
+    # v126: August 1929, al-Buraq (David, 28 Nov 2026: "Dig into it find the citations and add to the book")
+    WIN = 'Alex Winder, “The ‘Western Wall’ Riots of 1929: Religious Boundaries and Communal Violence,” <i>Journal of Palestine Studies</i> 42:1 (2012), 6–23'
+    SHAW = '<i>Report of the Commission on the Palestine Disturbances of August, 1929</i> (the Shaw Commission), Cmd. 3530 (London: HMSO, March 1930)'
+    buraq = ent(10, 'August 1929', 'The Buraq Uprising, and a shoemaker',
+        'On <b>15 August 1929</b> the Haganah and the Revisionist Betar marched to al-Buraq, the western wall of al-Ḥaram al-Sharīf in Jerusalem, '
+        'and Muslim worshippers answered with their own protest the next day{}. '
+        'From <b>23 to 29 August</b> the violence spread from Jerusalem to Hebron and Safad. '
+        'The official counts listed <b>133 Jews killed</b> and 339 wounded, mainly by Arab rioters, and <b>116 Arabs killed</b> and 232 wounded, mainly by British security forces{}. '
+        'Palestinian writers believe the Mandate under-counted the Palestinian dead{}. '
+        'Britain’s inquiry, the Shaw Commission, found the “fundamental cause” in Arab “disappointment of their political and national aspirations and fear for their economic future,” '
+        'and named the march of 15 August as the incident that “most contributed to the outbreak”{}. '
+        'The British hanged three men for their part: <b>Fuʾād Ḥijāzī</b> of Safad, and <b>Muḥammad Jamjūm</b> and <b>ʿAṭāʾ al-Zīr</b> of Hebron{}.'.format(
+            c(WIN + ', p. 6: “On 15 August 1929, the Haganah and Revisionist Betar movements organized demonstrations at the Wall, prompting counterprotests by Muslim worshippers on 16 August.”'),
+            c(WIN + ', p. 6: “In less than a week—from 23 to 29 August— the official casualty counts listed 133 Jews killed and 339 wounded, mainly by Arab rioters, and 116 Arabs killed and 232 wounded, mainly by British security forces.” '
+              'The Institute for Palestine Studies, <i>Interactive Encyclopedia of the Palestine Question</i>, “al-Buraq Disturbances, 15–29 August 1929” (2021), gives the same figures and says the violence “climaxed on August 23.”'),
+            c('Jerusalem Story (Doha Institute), lexicon, “al-Buraq Uprising”: “it is believed that mandate authorities underreported Palestinian casualties.”'),
+            c(SHAW + ', para. 44, and para. 45(a). Paras 44–55 are printed by PalQuest, Institute for Palestine Studies.'),
+            c(WIN + ', p. 17: Muḥammad Jamjūm was “one of three men (including Fu’ad Hijazi of Safad and ‘Ata al-Zayr of Hebron) executed by the British for their participation in the 1929 violence.”')),
+        _p('Ramallah saw no fighting that we know of. The town remembers 1929 through a smaller story. '
+           'It had one Jewish household, a shoemaker the town called <b>Abū Ibrāhīm</b>, who worked in a shop belonging to the Orthodox priest <b>Khūrī Yūsuf Ḥarb</b>. '
+           'That year a young man of the town, Yaʿqūb al-Qarʿa, beat him, and only the priest’s intervention saved his life. '
+           'The shoemaker moved his family to Jerusalem. In 1967 his grandsons came back to Ramallah to ask after the priest’s family and offer them help, '
+           'as the priest’s grandson Ṭalʿat Ḥarb remembered{}. '
+           'The source gives the year but not the month. Placing the beating in the August weeks is our inference.'.format(
+            c(NIR + ', pp. 303–304, from the lawyer ʿĪsā Qandaḥ and the memoir of Ṭalʿat Ḥarb.')))
+        + _rec(['15–16 August 1929: the march to al-Buraq, and the answer (Winder, p. 6)',
+                '23–29 August 1929: 133 Jews and 116 Arabs killed, by the official count (Winder, p. 6)',
+                'March 1930: the Shaw Commission reports, Cmd. 3530, paras 44–45',
+                '1929, month not recorded: the Ramallah shoemaker beaten, and saved by the priest (Nayrūz, pp. 303–304)'])
+        + _p('<b>What we still don’t know.</b> Beyond the shoemaker’s story, we have found nothing written about what Ramallah itself saw in those weeks. '
+             'The date of the three hangings is not in any source we have read.'))
+    insert_after('Snow, then the earth shakes', [buraq])
 
     ww2 = ent(10, '1939–1945', 'The Second World War',
         'The war reached Ramallah through its young men. <b>Elias Nasrallah Oudeh</b> served as a wireless operator in the Trans-Jordan Frontier Force, '
