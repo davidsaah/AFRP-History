@@ -89,7 +89,7 @@ CONTEXT_BOXES = [
      'The refugees and their descendants, now millions, still hold the right of return. The Nakba is the event every later one refers back to.'),
     ('Under the Jordanian crown', None, 'Jordanian rule, 1948–1967',
      'Jordan took the West Bank in 1948 and annexed it in 1950. Palestinians became Jordanian citizens but political parties were suppressed. Israeli raids across the armistice line punished whole villages, at Qibya in 1953 and al-Samūʿ in 1966.',
-     'Ramallah became a summer resort and a refugee town at once. Students marched against the Baghdad Pact; the army fired on protesters at al-Jalazūn in 1966.',
+     'Ramallah became a summer resort and a refugee town at once. Students marched against the Baghdad Pact; after the Samūʿ raid of 1966 the army put down protests in the town and at al-Jalazūn camp.',
      'These were years of rebuilding, and of emigration: many families left for the Americas and the Gulf in this period.'),
     ('Occupation, and the mayor in Houston', None, 'The June War and the occupation, 1967',
      'In six days in June 1967 Israel took the West Bank, East Jerusalem, Gaza, the Golan and Sinai. About 300,000 more Palestinians were displaced. Palestinians call it the <b>Naksa</b>, the setback. Israel annexed East Jerusalem and put the West Bank under military rule. UN Security Council Resolution 242 called for Israel to withdraw.',
