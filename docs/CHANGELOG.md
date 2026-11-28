@@ -1,6 +1,10 @@
 # Changelog
 
 
+## v126.1 — al-Samūʿ in the town (28 Nov 2026)
+
+David: "Look". v126 had added its Suez and Samūʿ paragraphs a second time to "Under the Jordanian crown"; they are now merged into the existing ones, with one "What we still don't know" box. Ramallah in November 1966 is now told from Keesing's (p. 21819) and Time (2 Dec 1966): the five-hour battle and curfew of 23–24 November, the Legion firing over the crowd on 25 November, al-Jalazūn under curfew for six days, King Ḥusayn's eight dead.
+
 ## v126 — August 1929, al-Buraq (28 Nov 2026)
 
 David: "Dig into it find the citations and add to the book". Chapter 10 has a new entry, "The Buraq Uprising, and a shoemaker": the march of 15 August, the official toll for 23–29 August (Winder, JPS 2012, p. 6), the Shaw Commission's findings (Cmd. 3530, paras 44–45), and the three men hanged (Winder, p. 17). It also gives Ramallah's own memory of 1929, the shoemaker Abū Ibrāhīm saved by Khūrī Yūsuf Ḥarb (Nayrūz 2004, pp. 303–304); placing that in August is labelled as inference. The "What we still don't know" box moves from the earthquake entry to the new one. The bibliography adds Winder 2012 and the Shaw report (Section XXXI C).
