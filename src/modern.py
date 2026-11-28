@@ -334,21 +334,6 @@ def apply(g):
         + _p('<b>What we still don’t know.</b> What Ramallah did in the days of the Suez war of 1956, and in the protests after the raid on al-Samūʿ in November 1966.'))
     insert_after('Where the refugees lived', [jordan])
 
-    # v126 (28 Nov 2026, "All five"): Suez 1956, Samūʿ 1966, and the first intifada in the town.
-    add_body('Under the Jordanian crown',
-        _p('<b>Suez, 1956.</b> “In Ramallah we rejoiced at Nasser’s decision to nationalize the Suez Canal,” Mourīd Barghūthī remembers, “and followed the news of Port Said and its resistance.” '
-           'It came at the height of a season of street politics in the town, against the Baghdad Pact and for the dismissal of Glubb Pasha. '
-           'During the attack on Egypt the town’s men, natives and 1948 refugees together, drilled as a National Security Force, among them the lawyers Ḥannā Saʿah and ʿĪsā Qandaḥ, George Shunnārah and Boulos Mogannam. '
-           'The opening did not last. “Although the King had legalized the formation of political parties after the Suez Canal war of 1956, the Jordanians later clamped down on Palestinian political activity,” '
-           'and in 1957 Dr Daoud Mikhail of Ramallah was jailed for his part in the National Socialist Party{}.'.format(
-            c('Mourid Barghouti, <i>I Saw Ramallah</i> (1997), pp. 54–55, quoted in Arabic by ' + NIR + ', p. 402; ' + SH + ', pp. 54 and 99.')))
-        + _p('<b>Samūʿ, 1966.</b> After the Israeli raid on the village of Samūʿ near Hebron on 13 November 1966, the wounded came north as well as south. '
-             'United Nations observers saw “4 officers, 18 soldiers and 7 civilians who had been wounded” at the Hebron Government Hospital and “the Military Hospital in Ramallah.” '
-             'The Federation’s magazine reported that Jordan passed its law of compulsory military service because of the raid{}.'.format(
-            c('United Nations Security Council, Report of the Secretary-General, S/7593 (1966), paras 23 and 26; <i>Hāthihi Rām Allāh</i>, November–December 1966, p. 13, and January–February 1967, p. 15: '
-              '<span class="ar">وكانت الحكومة الاردنية قد سنت قانون الخدمة الاجبارية في اعقاب الغارة الاسرائيلية على قرية السموع</span>.')))
-        + _p('<b>What we still don’t know.</b> We have found no account of what Ramallah’s own streets did in November 1956 or November 1966: no strike, no march, no curfew, no names. '
-             'The Federation’s magazine has no surviving issues for 1954–56.'))
 
     # =======================================================================
     # CHAPTER 12: 1967 to today
@@ -705,10 +690,23 @@ def apply(g):
         _p('<b>What we still don’t know.</b> What Ramallah did in the days of the Suez war of 1956, and in the protests after the raid on al-Samūʿ in November 1966.'),
         _p('<b>Suez, 1956.</b> When Britain, France and Israel attacked Egypt, Ramallah drilled. Two photographs show the <b>National Security Force</b> in the town “at the time of the triple attack on Egypt.” '
            'In them are the attorney <b>Ḥannā Saʿah</b>, George Shunnāra, Boulos Mogannam, the attorney ʿĪsā Qandaḥ and Elias Naṣrallah. Many of the men were refugees of 1948 living in Ramallah{}. '
-           'The missionaries of the Evangelical Home left the town that year{}.'.format(c(SH + ', p. 99.'), c(NIR + ', p. 369.')))
-        + _p('<b>al-Samūʿ, 1966.</b> After the Israeli raid on al-Samūʿ, near Hebron, in November 1966, the camps rose. At <b>al-Jalazūn</b>, north of the town, the Jordanian commander of the Ramallah brigade, Brigadier Kamāl al-Ṭāhir, put the protest down with what Jerusalem’s governor called “brutalities”{}.'.format(
-            c(JPS67 + ', p. 91.')))
-        + _p('<b>What we still don’t know.</b> What the town’s own papers wrote in the weeks of November 1956 and November 1966.'))
+           'The missionaries of the Evangelical Home left the town that year{}. '
+           '“In Ramallah we rejoiced at Nasser’s decision to nationalize the Suez Canal,” Mourīd Barghūthī remembers, “and followed the news of Port Said and its resistance.” '
+           'It came in a season of street politics in the town, against the Baghdad Pact and for the dismissal of Glubb Pasha{}.'.format(c(SH + ', p. 99.'), c(NIR + ', p. 369.'),
+            c('Mourid Barghouti, <i>I Saw Ramallah</i> (1997), pp. 54–55, quoted in Arabic by ' + NIR + ', p. 402.')))
+        + _p('<b>al-Samūʿ, 1966.</b> After the Israeli raid on al-Samūʿ, near Hebron, in November 1966, the camps rose. At <b>al-Jalazūn</b>, north of the town, the Jordanian commander of the Ramallah brigade, Brigadier Kamāl al-Ṭāhir, put the protest down with what Jerusalem’s governor called “brutalities”{}. '
+             'The wounded of the raid itself came north as well as south: United Nations observers saw “4 officers, 18 soldiers and 7 civilians who had been wounded” at the Hebron Government Hospital and “the Military Hospital in Ramallah.” '
+             'The Federation’s magazine reported that Jordan passed its law of compulsory military service because of the raid{}. '
+             'The town itself rose too. On 23 November, by the record of <i>Keesing’s</i>, some 5,000 refugees “demonstrating for arms and in support of Mr. Shukairy,” the head of the PLO, “fought a five-hour battle with troops and police,” and Ramallah was put under curfew the next day. '
+             'On 25 November the curfew was lifted and then put back after new demonstrations, “during which the Arab Legion fired over the heads of the crowd,” and the town was ringed by troops along with Jerusalem, Nablus and Hebron. '
+             'At al-Jalazūn camp two soldiers were killed, the camp was held under curfew for six days, and 2,000 of its 5,000 refugees were removed. '
+             '<i>Time</i> wrote that the riots “dragged on for two days” in Ramallah, “where the legion also had to fire on demonstrators to disperse them.” '
+             'Across the West Bank King Ḥusayn put the dead at eight{}.'.format(
+            c(JPS67 + ', p. 91.'),
+            c('United Nations Security Council, Report of the Secretary-General, S/7593 (1966), paras 23 and 26; <i>Hāthihi Rām Allāh</i>, November–December 1966, p. 13, and January–February 1967, p. 15: '
+              '<span class="ar">وكانت الحكومة الاردنية قد سنت قانون الخدمة الاجبارية في اعقاب الغارة الاسرائيلية على قرية السموع</span>.'),
+            c('<i>Keesing’s Contemporary Archives</i> 13 (January 1967), p. 21819, for 23–29 November 1966 and King Ḥusayn’s count of 29 November (eight killed and 25 wounded in all the disturbances); “Middle East: Sequel to Samu,” <i>Time</i>, 2 December 1966. Keesing’s writes the camp as “Jelazone.”')))
+        + _p('<b>What we still don’t know.</b> What the town’s own papers wrote in the weeks of November 1956 and November 1966, and the names of the Ramallah people hurt or arrested in November 1966. The Federation’s magazine has no surviving issues for 1954–56.'))
 
     # CHAPTER 12 ---------------------------------------------------------
     add_body('Occupation, and the mayor in Houston', _p(
