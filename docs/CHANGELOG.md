@@ -1,5 +1,9 @@
 # Changelog
 
+## v131 — chapter 11 in one voice (29 Nov 2026)
+
+David: "What's next on the history" (this thread takes chapters 11 and 10; 12 is v128, 8 is v129, 9 and 7 are v130). Chapter 11, "1948 and after": the sixteen bold-labelled add-on paragraphs now open as part of the story ("Then came the march.", "The town took them in.", "On the site the work fell to ʿAzīz Shāhīn…"), with every fact and note kept. The "What was happening" boxes keep their three labels, as in chapter 12; their notes follow once v128's box-note mechanism is merged.
+
 ## v127.1 — more gaps filled from the shelf (28 Nov 2026)
 
 David: "Do what you can do from here", and "Always want citation and fact checking on every point". Built on v127; nothing here repeats it. Every quotation was read on the source page (shelf text, magazine page or fetched web page) before it went in.
