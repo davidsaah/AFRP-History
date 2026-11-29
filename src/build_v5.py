@@ -4826,6 +4826,7 @@ WWSDK_RE = re.compile(r'<p><b>What we still don’t know\.</b>\s*(.*?)</p>', re.
 
 import answers as ANSWERS_V107   # v107: src/answers.py
 import modern; modern.apply(globals())   # v83: 1914 to today (src/modern.py)
+import families_v135; families_v135.apply(globals())   # v135.1: the clan hand-offs, woven in (src/families_v135.py)
 # v97: the film's plates for the entries modern.py adds, set the same way as the others.
 _late = {}
 for key in _LATE97:
