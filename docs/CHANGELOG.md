@@ -1,5 +1,18 @@
 # Changelog
 
+## v138 — visuals for the thin chapters, and the Hāthihi founders both ways (29 Nov 2026)
+
+Lot 4. The audit found chapters 2, 3, 5, 6 and 9 thin. Each now has at least one new chart or timeline, chapter 9 has a drawn map, and two photographs from the photo catalogue are added. Every number on a new figure is already printed in its chapter, and each figure's source line carries the same sources as the paragraphs it draws on. No new facts. The code is src/visuals_v138.py.
+- Chapter 2, timeline: "Who wrote the ridge down, 1208–681 BC" (the survey counts, Merneptah, the Philistines, Mesha, the Maʾrib dam, Assyria). The survey authors are labelled as Israeli authors cited for context.
+- Chapter 3, chart: "The ridge, measured from Ramallah", the nine distances the chapter prints (al-Bīra 1.5 km to Jericho 23 km). Photograph: "General view, Bethel, Holy Land", 1890–1900 (Library of Congress, LCCN 2002724965, from the Drive photo catalogue, HB-per_24), in "Rome returns".
+- Chapter 5, timeline: "Ghassān after al-Ḥārith, 569–1058" (569, 593/4, 636, 684, 793, the 830s, about 890, 1058). The catalogue has no picture for this chapter; none is added.
+- Chapter 6, timeline: "The hill on paper, 1186–1554", with the households counted on the hill (none, 4, 6). Photograph: the Crusader church at al-Bīra, about 1900–1920 (Library of Congress, Matson, LOC-01046v, never printed before), cropped to one half of the stereograph, in "Magna Mahumeria".
+- Chapter 9, chart: "The schools of 1903, as the Ottoman report counts them" (30, 40, 18, 30 and 82 pupils; al-Dabbāgh viii/2, p. 247). Map: "The town and its neighbours, 1834–1900", in the house map style on the chapter 6 district sheet and its terrain (data/terrain/ottoman9.json): the places of the 1834 revolt, the shaykhs' seats and the market villages, all named in the chapter. The phone plate (src/phone_maps.py) now treats a square marked data-mark="seat" as a mark; no other map changes.
+- Hāthihi Rām Allāh's founders, printed both ways: Shaheen (2005, p. 353) names five Wayne State students; the magazine itself (1992 v41 no. 1, p. 33, and 2011 v61 no. 6, p. 38, Arabic) counts six, the sixth Naʿīm Ḥarb, who left within the year. The Hathihe pages rest on the clan thread's check.
+- Not changed: Salīm Zaʿrūr. The mayors table already prints him 1940–1943, from Nayrūz (2004), p. 387, read again in the OCR; Yūsuf Qaddūra holds 1943–1947 in Nayrūz, Cadora and Shaheen alike. No source we hold gives Zaʿrūr 1943–47, so there is no second date to print.
+- Every year and number in chapters 1 to 12 before the change is still there after it (figure numbers aside).
+- Report: /mnt/project-files/history/editorial/visuals_v138_report.md.
+
 ## v135.1 — the families, woven into their chapters (29 Nov 2026)
 
 David approved lot 3, the families: weave each clan's stories into the era chapter where they happened, and give each era chapter a short index of the families in it. This is the second batch, on top of v135 and v136 (Cadora's printed pages). Of the 256 notes in section 7 of the 28 clan hand-offs, 67 were already in the book (v135's eight among them), 29 are added and 23 merged into existing paragraphs or notes, and 137 are held, each with its reason, in /mnt/project-files/history/editorial/families_v135_notes.csv. Every added fact was read on its page, except five Hathihe points, whose notes say they rest on the clan thread's check. The new prose lives in src/families_v135.py.

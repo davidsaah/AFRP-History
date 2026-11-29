@@ -34,7 +34,8 @@ KEEP_NEW = {'The households, counted',
             'Find your name', 'Where the newcomers came from', 'Five lights in the silence',
             'June 1967: the occupation begins',
             'The front, March to September 1918', 'The armistice line and the raids, 1949–1967',
-            'The settlements around Ramallah, by the year each was set down', 'A century of wars around Ramallah, 1911–2025'}
+            'The settlements around Ramallah, by the year each was set down', 'A century of wars around Ramallah, 1911–2025',
+            'The town and its neighbours, 1834–1900'}
 PAT = re.compile(r'(<div class="figtitle">(.*?)</div><div class="figwrap">)(<svg\b.*?</svg>)', re.S)
 
 def figs(html):
