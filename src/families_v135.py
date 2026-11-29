@@ -283,3 +283,26 @@ def apply(g):
         ' At home the women’s societies passed from hand to hand. When Matiel Mogannam left the Arab Women’s Union, Ellen ʿAkel, wife of the deputy ʿĪsā ʿAkel, ran it until 1998, '
         'with its home for old women, and then Widad Ṣalāḥ, wife of the pharmacist ʿĪsā Ṣalāḥ{}.'.format(
             c(NIR + ', printed p. 320, ' + OCR + '. From the Akel and Salah hand-offs.')))
+
+    # ---- v137 (29 Nov 2026, lot 3, second batch): from the Shatara, Mogannam and Totah hand-offs.
+    # Each read on its page on 29 November 2026. Left out: Khalīl Ṭūṭaḥ's "house taken in 1948"
+    # (Hilden, JQ 32, p. 7, says it of Nicola Ziadeh, not Ṭūṭaḥ) and the Ritz Hotel (no page found).
+    para_after('The counting years', 'its main transmitter stood in Ramallah</b> until',
+        'The radio carried a Ramallah voice of its own. From 1936 to 1943 Wadīʿa Mitrī Shaṭāra was on the Palestine Broadcasting Station twice a week with the Children’s Corner, '
+        'often telling Juḥā stories. Born in 1890, she had finished the Girls’ Training Home in 1905 and gone on to the training college in Beirut, the first woman from Ramallah to study there, '
+        'and she taught Arabic at the Friends Girls School for more than fifty-five years, until 1964, the year she died{}.'.format(
+            c(SH92 + ', p. 242: “She was the first woman from Ramallah to study in Beirut”; “From 1936-43 she was on the Palestine Broadcasting Station twice a week broadcasting the Children’s Corner, a popular program with children, often with many amusing Juha stories”; '
+              + HAT + ', September 1964, printed p. 12 (PDF p. 23), for her year in Beirut, 1910–11; ' + READ + '. From the Shatara hand-off.')))
+
+    after_note('The people our town produced', 'trained in his office as a third-year law student',
+        ' He headed the syndicate of Arab lawyers in Jerusalem for several terms, and when the National Defence Party was founded at Jaffa on 4 November 1934, under Rāghib al-Nashāshībī, '
+        'Mughannam was its secretary{}.'.format(
+            c(NIR + ', printed pp. 275–276: <span class="ar" dir="rtl">شغل منصب رئيس نقابة المحامين العرب في القدس لعدة دورات</span>; the party founded at Jaffa “on 4/11/1934,” with Mughannam <span class="ar" dir="rtl">الذي شغل منصب سكرتير الحزب</span>; ' + OCR + '. From the Mogannam hand-off.')))
+
+    para_after('Ramallah becomes a city, clan by clan', 'four lanterns in a few stores',
+        'A little of that town still stands. The house of Ghannām Ṭūṭaḥ was photographed as its roof went on in September 1907. When Shaheen wrote, it was a small shop at 1 Liberty Street, behind City Hall and to the west of it{}.'.format(
+            c(SH92 + ', p. 36: “Roofing the house of Ghannam Totah (RM 9/1907). This building still stands in Ramallah. Its address is 1 Liberty Street. It is now a small store towards the rear and to the west of City Hall”; ' + READ + '. From the Totah hand-off.')))
+
+    after_note('The people our town produced', 'for the town’s old women',
+        ' Shaheen dates that home to 1962, and says it began in rented rooms in the Elias Ṭūṭaḥ building near City Hall, until the Union raised the money for a building of its own{}.'.format(
+            c(SH05 + ', p. 158: “As far back as 1962, the Union established a rest home for elderly women … At first space was rented in the Elias Totah building, located near City Hall”; ' + READ + '. From the Totah hand-off.')))
