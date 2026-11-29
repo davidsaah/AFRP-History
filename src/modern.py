@@ -946,6 +946,19 @@ def apply(g):
     # 22 Nov 2026: the date stays open (tree 1947; Cadora 18 April 1948; Christina Jones about 13-14 April 1948), so both dates are printed
 
 
+
+    # v135 (29 Nov 2026, lot 3, the families): from the Harb and Jaber hand-offs, each read again on its page.
+    add_before_unknown('Occupation, and the mayor in Houston', _p(
+        'The occupation reached into the operating room. Dr Shawkī Ḥarb, a descendant of Khūrī Yūsuf Ḥarb who had trained in heart surgery under Michael DeBakey in Houston, came home to Ramallah in 1975 meaning to operate, '
+        'but the Israeli authorities would not allow heart surgery in the town, though he and the hospital’s director, Dr ʿĪsā Salṭī, asked again and again. '
+        'He performed the first open-heart operation at Ramallah Hospital on 24 January 1987{}.'.format(
+            c(SH + ', p. 117: he “began performing open-heart surgery in the Ramallah Hospital on January 24, 1987,” and “the Israeli authorities would not allow heart surgery to be performed in Ramallah in spite of repeated attempts by Dr. Shawki Harb and Dr. ʿIssa Salti, the director of the hospital at that time”; p. 34, the chronology; read on the page, 29 November 2026.')))
+        + _p('The same year the army’s punishment came to a Ramallah family house. Several dozen soldiers cordoned off the stone house of the businessman Ramzi Ḥannā Jaber, where he had lived for forty-five years; they sealed the five rooms of the second floor and blew up the third. '
+             'It was, the report said, the 23rd house that year, and the 126th since 1985, demolished or sealed in reprisal. The army suspected his son Nader, 28, a Fulbright scholar, of an attack on a Jerusalem bus in December 1983. '
+             'Nader had never been arrested, questioned, tried or convicted; he did not own the house, and had not lived in it since 1983. '
+             '“If they wanted us to feel punished or broken we didn’t,” his mother said; “they had hurt us but they did not frighten us”{}.'.format(
+            c('“Ramallah House Demolished,” <i>Hāthihi Rām Allāh</i>, July–August 1987, PDF p. 7, reprinting the <i>Washington Post</i> (1987); read on the page, 29 November 2026. The report gives no day for the demolition.'))))
+
     # ---- v98, the context boxes (David, 17 Nov 2026: "This is great").
     # Text: /mnt/project-files/history/conflicts_1936_present/v2_2026-11-17/CONTEXT_BOXES.md, numbers rechecked against the book.
     # Each box sits at the head of its conflict: the entry's opening, or the paragraph that begins with `at`.

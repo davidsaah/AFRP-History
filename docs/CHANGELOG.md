@@ -1,5 +1,17 @@
 # Changelog
 
+## v135 — the families, first batch (29 Nov 2026)
+
+David: "Keep going" (plan lot 3, the families). The 30 family hand-offs of 29 November (AI-Memory) hold 581 history notes. Most are about the tree or the diaspora clubs, and many are already in the book. This first batch adds the ones that change the history, each read again on its page:
+- 1844: the two men killed at Bayt ʿŪr, named (Shaheen 2005, p. 94), and Sulaymān ʿAjlouny, "killed and burned" at Baytūniyā (Shāhīn 1982).
+- The divorce of 1837 and the Khalaf land deed of 1844, the oldest family papers Shaheen found (1992, pp. 253–256).
+- The first Latin Mass, said in the old Rayyān house; the first baptism, 26 July 1857 (Shaheen 2005, p. 31).
+- The first council's kerosene lamps and "four lanterns" (Cadora).
+- The Nahda's founder, Badīʿa Khūrī Salāmeh, and her Wednesday embroidery circle (Shaheen 2005, p. 107).
+- The Shannon air crash of 15 April 1948: Jacob Ziadeh Farḥāt and Yaʿqūb Shunnāra (*Hāthihi Rām Allāh*, 2024).
+- Dr Shawkī Ḥarb and the first open-heart operation, 24 January 1987, after twelve years of refusals (Shaheen 2005, p. 117).
+- The Ramzi Jaber house, sealed and blown up in 1987 (*Hāthihi Rām Allāh*, July–August 1987).
+
 ## v134 — chapters 1 to 6, every paragraph noted (29 Nov 2026)
 
 David approved the pass. Chapters 1 to 6 (the land, the Iron Age, Rome, Ghassān and Byzantium, early Islam, the Crusaders and Mamluks) now carry a note on every story paragraph, with its source and page, or URL and date read, or a plain "Our reading" where the sentence is ours. Notes were checked against the shelf texts where we hold them; the rest say they rest on an earlier report. The voice pass follows the chapter 12 and chapter 9/7 method: bold-label add-ons folded into the story, duplicates merged, no facts dropped. Chapters 7 to 12 and the "What was happening" boxes are not touched.
