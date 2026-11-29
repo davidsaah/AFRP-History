@@ -1,5 +1,34 @@
 # Changelog
 
+## v135.1 — the families, woven into their chapters (29 Nov 2026)
+
+David approved lot 3, the families: weave each clan's stories into the era chapter where they happened, and give each era chapter a short index of the families in it. This is the second batch, on top of v135 and v136 (Cadora's printed pages). Of the 256 notes in section 7 of the 28 clan hand-offs, 67 were already in the book (v135's eight among them), 29 are added and 23 merged into existing paragraphs or notes, and 137 are held, each with its reason, in /mnt/project-files/history/editorial/families_v135_notes.csv. Every added fact was read on its page, except five Hathihe points, whose notes say they rest on the clan thread's check. The new prose lives in src/families_v135.py.
+- Chapter 8: the house names (the Bateh and Salem Abu Ras, the ʿAqqāl, the Shāmiyeh and the Warraʿ and Ṭazaʿa, the Ṣalāḥ, Qandaḥ and Kammūn, and Khūrī as a title); Nayrūz's 1825 flight of 800 Rabāḍī from ʿAjlūn printed beside the 1750 date, and the first Greek Catholics; the ʿAraj and Ḥarbiyyeh; Nayrūz's third Ḥishmeh origin; the five Qandaḥ houses of 1912; the Shakara declaring themselves Yaman.
+- Chapter 9: Gobat's school in Dār Zāyed; Ibrāhīm Dāʾūd Ḥarb, "the Protestant" (1879, 1896); Yaʿqūb Ḥishmeh, guide and first resident of the 1883 mission house; Martha Ṭūṭaḥ, Miriam Shatara and the four Quaker elders.
+- Chapter 10: the 1903 group of seven and Buṭrus Ṭūṭaḥ's death in Monterrey; Aḥmad Murād's rented house and the 1922–27 rotation, printed with Cadora's list; Ṭahmāz and the street lights; Shuqayrī in Mughannam's office; the priest Ḥannā Jubrān's Bible; Būlus Ṭūṭaḥ and Ḥannā Shāmiyeh in the two uniforms; Nayrūz's two accounts of Farīda's death beside the register.
+- Chapter 11: the bus attack of 21 December 1947; ʿĪsā ʿAkel; Ḥannā Khalaf's death in 1963; Ṭalʿat Ḥarb's thirteen years in prison; Bishop ʿAkel ʿAkel; the founders of Hāthihi Rām Allāh and the Federation's first committee.
+- Chapter 12: Karīm Khalaf's 1934 beside the 1937; the council of 29 September 1986; Ilyā Khūrī deported; Niḍāl Ḥarb; the first scholarship, the Sallah gift and the Jaber land; Ellen ʿAkel and Widad Ṣalāḥ at the Women's Union.
+- Conflicts printed both ways: ʿAjlouny 1750 and 1825; three Ḥishmeh origins; Farīda's death three ways; Karīm Khalaf's birth year; ʿAkel ʿAkel's consecration; the 1922–27 council lists.
+- "Families in this chapter" (src/family_index.py): after "What we still don't know" in chapters 7 to 12, the families on the AFRP clan rosters whose names appear in the chapter's text, each linked to its first paragraph. Computed from the built page; figures, captions, the roster table and the closing boxes are not scanned; given names, the two authorities (Cadora, Shāhīn) and men of other towns are left out. Counts: ch7 4, ch8 22, ch9 17, ch10 39, ch11 23, ch12 21. The family edition carries the box with the families whose first place is in its story.
+- Every year and number in chapters 1 to 12 before the change is still there after it.
+- Report: /mnt/project-files/history/editorial/families_v135_report.md.
+
+## v136 — Cadora's pages are the printed pages (29 Nov 2026)
+
+David: "Yes" (re-pin every Cadora page). The book cited Cadora, *Remembering Ramallah* (2023), by the PDF page of the shelf copy. Wherever a note quotes him, the quotation was on the cited PDF page. That PDF scans printed pp. 48–49 twice (PDF 48–51) and pp. 62–63 twice (PDF 64–67). The printed page is the PDF page up to p. 49, two less from PDF 52 to 65, and four less from PDF 68 on; the page headers (PDF 60 = p. 58, PDF 93 = p. 89, PDF 125 = p. 121, PDF 160 = p. 156) confirm it. 61 page references (in the book and the Questions page) now give the printed page, and one more was corrected outright: the New York Young Men's Association of 1914 is on p. 76, not p. 81 (PDF 80). Left alone: pages up to 49 (the same either way), the Arabic edition of 1954, Cadora as cited by Shāhīn, al-Dabbāgh or Nayrūz, and the one note that already gave a printed page (p. 110, for 1561).
+
+## v135 — the families, first batch (29 Nov 2026)
+
+David: "Keep going" (plan lot 3, the families). The 30 family hand-offs of 29 November (AI-Memory) hold 581 history notes. Most are about the tree or the diaspora clubs, and many are already in the book. This first batch adds the ones that change the history, each read again on its page:
+- 1844: the two men killed at Bayt ʿŪr, named (Shaheen 2005, p. 94), and Sulaymān ʿAjlouny, "killed and burned" at Baytūniyā (Shāhīn 1982).
+- The divorce of 1837 and the Khalaf land deed of 1844, the oldest family papers Shaheen found (1992, pp. 253–256).
+- The first Latin Mass, said in the old Rayyān house; the first baptism, 26 July 1857 (Shaheen 2005, p. 31).
+- The first council's kerosene lamps and "four lanterns" (Cadora).
+- The Nahda's founder, Badīʿa Khūrī Salāmeh, and her Wednesday embroidery circle (Shaheen 2005, p. 107).
+- The Shannon air crash of 15 April 1948: Jacob Ziadeh Farḥāt and Yaʿqūb Shunnāra (*Hāthihi Rām Allāh*, 2024).
+- Dr Shawkī Ḥarb and the first open-heart operation, 24 January 1987, after twelve years of refusals (Shaheen 2005, p. 117).
+- The Ramzi Jaber house, sealed and blown up in 1987 (*Hāthihi Rām Allāh*, July–August 1987).
+
 ## v134 — chapters 1 to 6, every paragraph noted (29 Nov 2026)
 
 David approved the pass. Chapters 1 to 6 (the land, the Iron Age, Rome, Ghassān and Byzantium, early Islam, the Crusaders and Mamluks) now carry a note on every story paragraph, with its source and page, or URL and date read, or a plain "Our reading" where the sentence is ours. Notes were checked against the shelf texts where we hold them; the rest say they rest on an earlier report. The voice pass follows the chapter 12 and chapter 9/7 method: bold-label add-ons folded into the story, duplicates merged, no facts dropped. Chapters 7 to 12 and the "What was happening" boxes are not touched.
