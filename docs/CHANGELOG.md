@@ -1,5 +1,9 @@
 # Changelog
 
+## v129 — chapter 8 in one voice (29 Nov 2026)
+
+David: "Keep going" (the one-voice and citations plan, lot 1 and 2, one chapter at a time; chapter 12 is v128). Chapter 8, "The founding families": the sixteen bold-labelled add-on paragraphs now open as part of the story ("A decade before that feud, the town had sheltered a fugitive from Jerusalem…"), with every fact and note kept. The clan names gain their note (Shāhīn 1982, English text, p. 22, read on the page: the Sharaka "lived in the eastern (shark) part"; the Jaghab ox). One line no source supports ("a community that still organises its conventions in Detroit by these names") is softened to what can be said.
+
 ## v127.1 — more gaps filled from the shelf (28 Nov 2026)
 
 David: "Do what you can do from here", and "Always want citation and fact checking on every point". Built on v127; nothing here repeats it. Every quotation was read on the source page (shelf text, magazine page or fetched web page) before it went in.
