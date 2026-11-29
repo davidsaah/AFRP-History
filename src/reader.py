@@ -58,7 +58,7 @@ PULL = {
     'ch11': ('The future looked grim and the morale of the people was at its lowest ebb.',
              'Shāhīn, of 1951–52'),
     'ch12': ('The five lions represented the five Ramallah families who viewed '
-             'themselves as the city’s ‘original’ inhabitants.', None),
+             'themselves as the city’s ‘original’ inhabitants.', 'Adania Shibli, Jerusalem Quarterly 26'),
 }
 
 # The opener photograph of each chapter: a different picture from the chapter's own era.
