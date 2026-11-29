@@ -1,5 +1,9 @@
 # Changelog
 
+## v133 — a note on every box paragraph (29 Nov 2026)
+
+David: "Always want citation and fact checking on every point." The seven "What was happening" boxes from the Crusaders to Jordanian rule now carry a note on each of their three paragraphs, as chapter 12's do (v128): the UN's study *The Origins and Evolution of the Palestine Problem* (partition's 56 per cent to 32 per cent of the population; the measures of 1936–39), Rashid Khalidi (perhaps 5,000 killed in the revolt), Masalha, Pringle, Ḥammūdeh, Shaheen, Cadora, Nayrūz, Bawalsa (Banko), Keesing's and *Time*, each read on its page. Lines no source supports are reworded: Britain's army "took Jerusalem" (not "invaded from Egypt"); "locusts spared no crop and hunger followed" (no "requisitions"); planes "came from Sarafand" (not "bombed"); "about half" the Palestinian population (Shaheen's "one-half"); "the town marched" against the Baghdad Pact (no source says students); the WWII uniforms named as the sources name them.
+
 ## v130 — chapters 9 and 7 in one voice (29 Nov 2026)
 
 Chapter 9 (the Ottoman town) and chapter 7 (Karak and the road) are retold in one voice by the chapter 12 method. No facts were dropped. Every story paragraph now carries a note with its source and page, and the notes were checked against the shelf texts where we hold them. Nothing in chapters 8, 10, 11 or 12 changed except note numbers.
