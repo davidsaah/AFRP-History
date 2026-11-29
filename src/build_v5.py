@@ -1577,19 +1577,18 @@ ent('1099 → 1187', 'documents', False, 'Magna Mahumeria and the Franks',
 <p>The Franks are the exception to a pattern we will meet again. <b>They are the one arrival
 in four thousand years that truly left.</b> They left a short-lived trace of European ancestry. Of
 nine Crusader-era men buried in a pit at Sidon, only two had mixed European and local ancestry, and
-the trace was gone within a few generations{c('Haber et al., “A Transient Pulse of Genetic Admixture from the Crusaders in the Near East,” <i>AJHG</i> 104:5 (2019), DOI 10.1016/j.ajhg.2019.03.015. The study sequenced thirteen individuals from Lebanon across a thousand years, of whom <b>nine</b> are from the Sidon pit. <b>The negative result is Lebanese</b> — the same test has not been run on this ridge.')}.</p>
-<p>Everybody else whose ancestry has been studied stayed and married into the people here. In
+the trace was gone within a few generations{c('Haber et al., “A Transient Pulse of Genetic Admixture from the Crusaders in the Near East,” <i>AJHG</i> 104:5 (2019), DOI 10.1016/j.ajhg.2019.03.015. The study sequenced thirteen individuals from Lebanon across a thousand years, of whom <b>nine</b> are from the Sidon pit. <b>The negative result is Lebanese</b> — the same test has not been run on this ridge.')}. Everybody else whose ancestry has been studied stayed and married into the people here. In
 Lebanon, where the test has been run, the Frankish ancestry is simply gone. Our family’s own arrival,
-four centuries later, is of the second kind: we came, and we stayed.</p>"""),
+four centuries later, is of the second kind: we came, and we stayed{c('Our reading, from Haber and others (2019) as in the note before. Our family’s arrival is told in chapter 7.')}.</p>"""),
 
 ent('1182 · 1217/18 · 1321 · 14th c.', 'documents', False, 'The ridge and the plateau stay Christian',
  'Four dated traces show Christians still at both ends of our family’s road. They are in other people’s documents: none was written by anyone in our family, and all fall inside the blank our chart prints. There is <b>a Frankish charter of 1182 signed by one <i>Raymundus de Jafenia</i></b>. There is the pilgrim Thietmar at Shawbak on his journey of 1217–18, hosted and fed by a Frankish widow living in the suburb, where Christians and Muslims lived side by side. There is a Christian majority still at Shawbak in 1321, when Abū al-Fidāʾ wrote in his geography that “most of its inhabitants are Christians” (<span class="ar">وغالب ساكنيه النصارى</span>). And there is one Christian man, in a single contract of 1374 among the Jerusalem Ḥaram al-Sharīf documents, whose village the editors read, with a question mark, as a compound name beginning “Jifnā”{}.'.format(c('The Jifnā charter of 1182, signed by Raymundus de Jafenia, and the Jerusalem Ḥaram documents: the contract of 7 Ṣafar 776 AH (1374), in a collection mostly from 1391–92 (793–794 AH); see “One Christian, one debt” for the queried village name. No separate “Jifnā inscription of 1179” can be found, so that date is not printed. (Little, <i>A Catalogue of the Islamic Documents from al-Ḥaram aš-Šarīf</i>); Thietmar, <i>Peregrinatio</i>, the journey of 1217–18; the stop at Shawbak (Mons Regalis) is dated 1217 in the Transjordanian survey literature and 1218 elsewhere, so this book gives the journey rather than the year; the Christian majority at Shawbak in 1321 from the Mamluk-period record.')),
  f"""
 <div class="fix"><div class="fixhead">What the archaeologist sees on the plateau</div>
 <div style="font-size:.95rem;line-height:1.65;color:#46423B">
-<p style="max-width:none"><b>The family’s tradition asserts continuous Christian residence on the
+<p style="max-width:none">The family’s tradition asserts continuous Christian residence on the
 Shawbak–Karak–Maʿīn plateau from late antiquity to about 1500. The leading archaeologist of Christian
-southern Jordan says that is not what the ground shows.</b> Robert Schick finds that the plateau
+southern Jordan says that is not what the ground shows. Robert Schick finds that the plateau
 was solidly Christian in the sixth century, with some fifty churches and hundreds of Christian
 tombstones. Its churches, he says, <i>cease Christian use by the ninth or tenth century and often
 earlier</i>, and Christians are “scarcely attested in historical sources” from the eighth. In the
@@ -1597,18 +1596,17 @@ tenth to twelfth centuries, in his view, <b>the absence of evidence genuinely re
 decline rather than poor survival</b>. Christians reappear briefly with the Crusader presence and then
 largely vanish again{c('Robert Schick, <i>The Christian Communities of Palestine from Byzantine to Islamic Rule</i> (Princeton: Darwin Press, 1995), whose survey stops at 813; and his later and harder position in “The Decline of Christianity in Southern Jordan after the Muslim Conquest,” given at the Khalili Research Centre, Oxford. <b>Cited here against the family’s tradition, not for it.</b>')}.</p>
 <p style="max-width:none"><i>We print that, because it belongs in our story.</i> <b>What
-stands against it is not nothing:</b> a bishop of Karak about 800, a Latin cathedral there in 1167,
-a bishop at Shawbak in 1217 (not the pilgrim’s host), a church of St George at Karak in 1329, and a Christian community
-paying <i>jizya</i>, the poll tax on non-Muslims, at Shawbak in the register of 1596. <b>The fairest reading is a much-reduced and
+stands against it is not nothing:</b> a bishop of Karak said to have lived in the ninth century, a Latin cathedral there from 1167 or 1168,
+a Greek bishop at Karak in 1217 (not the pilgrim’s host at Shawbak), an Armenian church of St George at Karak given a Bible in 1329, and five Christian
+households, beside sixty-five Muslim ones, at Shawbak in the register of 1596. <b>The fairest reading is a much-reduced and
 possibly interrupted Christian presence, not an unbroken one — and a family tradition of continuous
-residence there is asserting more than the archaeology will carry.</b></p></div></div>
+residence there is asserting more than the archaeology will carry.</b>{c('The ninth-century bishop, named John, is “said to have lived there in the 9th century”: Wikipedia, “Kerak,” read 29 November 2026, citing Le Quien, <i>Oriens christianus</i> III, and Gams, <i>Series episcoporum</i>, p. 454; we have not seen either. Pringle, <i>The Churches of the Crusader Kingdom of Jerusalem</i>, I (1993), printed p. 287, for the Latin archbishop of Petra “appointed in 1168, with his pro-cathedral at Karak” (other accounts give 1167); p. 293 for the “Greek bishop, grey-haired,” who brought Thietmar bread and cheese at Karak in 1217, which Pringle quotes from Thietmar; p. 295 for the colophon recording the gift of a Bible “to the Armenian church of St George of Karak by King Leo IV of Cilicia, following his visit to Jerusalem in 1329.” Shawbak in 1596: “65 households who were Muslim, in addition to 5 Christian households,” Wikipedia, “Shoubak,” read 29 November 2026, citing Hütteroth and Abdulfattah (1977), p. 173, which we have not seen. The fairest reading is ours.')}</p></div></div>
 <p>These are not our family’s records, and they do not name our family. But they show <b>what our
 family’s tradition actually needs</b>. Between the last Ghassanid named in Greek and the first
 record of this community — the Kasābra of the register of 1553–54 — there were Christian populations, with the possible break Schick notes, at both ends of
 the road the tradition describes: the Karak–Shawbak plateau in the south, and this ridge in the
-north.</p>
-<p>A migration story needs a population at each end. Both ends are documented. The journey between
-them is not.</p>""" + FIX(
+north. A migration story needs a population at each end. Both ends are documented. The journey between
+them is not{c('Our reading. The Kasābra of 1553–54: Ḥammūdeh (2014), printed pp. 44–45, “the Ottoman records call them the ‘Christian Kasabra group.’” The last Ghassanid named in Greek is told in chapter 4.')}.</p>""" + FIX(
  'A grey-haired Greek bishop brings the pilgrim Thietmar bread and cheese at Karak in 1217.',
  'The pilgrim <b>Thietmar</b> was hosted at <b>Shawbak</b>, on his journey of <b>1217–18</b>, by <b>a Frankish widow</b> living in the suburb — <b>not by a bishop, and not at Karak</b>.',
  'Thietmar’s own <i>Peregrinatio</i> is explicit about the place and the person; they are two separate episodes. <b>The year is the one part still loose</b> — the Transjordanian survey literature dates the Shawbak stop to 1217, other accounts to 1218 — so this book prints the journey, 1217–18, rather than choosing. <b>The exact reading is weaker as an anecdote and stronger as evidence</b>: a resident Frankish widow, in a suburb where Christians and Muslims lived side by side, shows an ordinary settled population, where a visiting bishop would have shown only a visit.')),
@@ -1625,26 +1623,24 @@ the place-name for certain.''',
 <p>The editors read the scribe’s word as <span class="ar">جفنا الجوز</span>, and print it with a
 question mark, <span class="ar">جفنا الجوز؟</span>. They index it under that queried form. <b>It is not simply “Jifnā.”</b> It is a
 compound name, uncertainly read, and the catalogue’s own index of places keeps it separate from
-anything else.</p>
+anything else{c('Aljoumani, Bhalloo &amp; Hirschler (2024), as in the note before, for the reading and its index entry. This rests on an earlier report; the catalogue was not reopened for this note.')}.</p>
 {FIX('“Men of Jifnā in the Ḥaram registers in 1374,” listed among the dated records that fall inside the blank.',
  '<b>One man, not men</b> — a single named individual in a single contract. And <b>the village is a queried reading</b> of a compound place-name that the editors do not identify with Jifnā north of Ramallah.',
  'Autopsy of the published catalogue, which this project did not do when it first made the claim. The document is real, the man is real, the date is firm and the fact that he is a Christian is written on the page. <i>What is not firm is the one thing the claim rested on.</i> The entry is kept, and demoted from evidence about this district to evidence about the century.')}
 <p>We still keep this paper, and here is why. A Christian of the Jerusalem countryside, in 1374, is
 named with his father’s name. He buys goods on credit from a Muslim dealer, and the terms are written
-into a document good enough to survive six hundred and fifty years.</p>
-<p>Whatever village he walked in from, that is what an ordinary Christian life looked like in the
+into a document good enough to survive six hundred and fifty years. Whatever village he walked in from, that is what an ordinary Christian life looked like in the
 gap in the record of our people, the two centuries from about 1300 that we cannot yet cross. <b>It is exactly the kind of paper our own
-ancestors would have left, if anybody had kept theirs.</b></p>
+ancestors would have left, if anybody had kept theirs.</b>{c('Our reading. The six hundred and fifty years run from 1374 to today.')}</p>
 <p>We also searched the rest of the archive. McGill University has put the 1978 microfilm of the
-entire collection online: four rolls, some nine hundred documents, free to anyone{c('McGill University Library, <i>Islamic documents from al-Ḥaram al-Sharīf in Jerusalem</i>, four microfilm rolls digitised and open on archive.org, items <code>McGillLibrary-isl_al-haram-as-sarif_CD2019J47L571984_roll1-20453</code> through <code>roll4-20456</code>. The catalogue that makes them usable is Donald P. Little, <i>A Catalogue of the Islamic Documents from al-Ḥaram aš-Šarīf in Jerusalem</i>, Beiruter Texte und Studien 29 (Beirut, 1984), ISBN 3-515-03699-7 — print only.')}. <b>The machine-read text of it is of no use.</b></p>
-<p>In three hundred and ten thousand characters of Arabic read by computer, drawn from a religious
+entire collection online: four rolls, some nine hundred documents, free to anyone{c('McGill University Library, <i>Islamic documents from al-Ḥaram al-Sharīf in Jerusalem</i>, four microfilm rolls digitised and open on archive.org, items <code>McGillLibrary-isl_al-haram-as-sarif_CD2019J47L571984_roll1-20453</code> through <code>roll4-20456</code>. The catalogue that makes them usable is Donald P. Little, <i>A Catalogue of the Islamic Documents from al-Ḥaram aš-Šarīf in Jerusalem</i>, Beiruter Texte und Studien 29 (Beirut, 1984), ISBN 3-515-03699-7 — print only.')}. <b>The machine-read text of it is of no use.</b> In three hundred and ten thousand characters of Arabic read by computer, drawn from a religious
 archive in Jerusalem, the words
 <span class="ar">القدس</span>, <span class="ar">الحرم</span>, <span class="ar">الشريف</span> and
 <span class="ar">قرية</span> occur <b>not once</b>, and <span class="ar">محمد</span> occurs
 <b>once</b>. The commonest strings the software produced are <span class="ar">ااا</span> and
 <span class="ar">الا</span>. The software is reading the strokes and not the words. The handwriting
 of fourteenth-century government offices and courts, photographed on microfilm in 1978, defeats it
-completely.</p>
+completely{c('Our own test, run for this project on the machine-read text files that archive.org offers for the four rolls in the note before. This rests on an earlier report; the counts were not rerun for this edition.')}.</p>
 <p>So we searched <b>the published catalogue</b> instead, which any reader can check. Across the whole
 of it, the villages of our country, north and south of Jerusalem (Jifnā, ʿAbūd, Ṭaybeh, al-Bīra,
 Silwād, Bayt Jālā, and Ramallah itself), appear exactly twice. One is the queried <span class="ar">جفنا الجوز؟</span> above. The other is a
@@ -1654,7 +1650,7 @@ half centuries too late to help{c('#887, a letter of Jumādā I 1332 / 1914 from
 <i>published</i> part of it holds nothing of ours. The unpublished part cannot at present be read by
 anybody who is not sitting in a reading room with the originals, or working page by page through
 the catalogue Donald Little published of these papers. The gap remains, and the search is written down here so that nobody has to
-run it twice.</p>
+run it twice{c('Our reading of the two searches above. Little’s catalogue (Beirut, 1984) as in the note on the microfilm.')}.</p>
 <p><b>What we still don’t know.</b> The text of Sultan Qalāwūn’s deed is lost, and so its year is
 still argued. No document describes the journey itself, only the places where our people stood. The
 second word of the village on Niʿma ibn Bishāra’s contract is unread. The Ḥaram al-Sharīf papers that
@@ -1681,17 +1677,16 @@ the court in 1565. It does not survive today. A second court record, of 1644, da
 to 640 AH, 1242–43 (Rabāyiʿa 2008, p. 102).{c('Ḥammūdeh (2014), p. 40 and n. 17: “We do not have the text of Sultan Qalawun’s waqf, but court records (sijill 48, page 88) from the end of Dhu al-Qiʿda 972 AH (29 June 1565 CE) mention the waqf and date it back to 678 AH.” 678 AH runs 14 May 1279 – 3 May 1280. <b>The entry is one entry, not two: page 88 of the register, <i>ḥujja</i> 1, is printed on p. 54 of the IRCICA edition.</b> The edition’s summary dates it 23 Dhū al-Qaʿda 972, which is 22 June 1565; Ḥammūdeh, who may have read the folio itself, gives the end of the month, 29 June. We print the edition’s day and name his. The summary records a boundary dispute between Ramallah and al-Bīra over <span class="ar">قرية رام الله</span>, in which the overseer of the endowment produced the deed of 678 AH in court (<span class="ar">احضر … كتاب الوقف المؤرخ سنة ٦٧٨هـ</span>). Al-Dabbāgh, <i>Bilādunā Filasṭīn</i> viii/2, p. 235, also mentions the endowment, but his footnote is Cadora (1954), p. 26, so he is the same Arabic witness and not a second one. Ḥammūdeh, p. 40 and n. 18, also reports that Ibrāhīm Rabāyiʿa, from a court record of 1054 AH / 1644, dates the endowment earlier, to 640 AH (1242–43): Rabāyiʿa, “Wathāʾiq al-waqfiyyāt al-qadīma fī sijillāt al-Quds, 1054/1644,” in Muḥammad ʿAdnān al-Bakhīt (ed.), <i>al-Muʾtamar al-dawlī al-sābiʿ li-tārīkh Bilād al-Shām</i>, vol. 3 (Amman, 2008), p. 102. Ḥammūdeh prefers 678 AH, the year Qalāwūn became sultan. <b>What we print is the summary in the printed edition; the folio itself still wants an eye.</b>')}</p>
 <p>Two things follow. First, <b>our family did not name the hill.</b> The name is older than the
 settlement, and it is a place-name of the ordinary Semitic kind: <span class="ar">رام</span>, a
-height, joined to the divine name.</p>
+height, joined to the divine name{c('Al-Dabbāgh, <span class="ar">بلادنا فلسطين</span>, viii/2, on <span class="ar">رام</span>, as cited in chapter 1. That the name is older than the settlement follows from the charter of 1186 and the deed of 1279–80, as in the notes before.')}.</p>
 <p>Second, the legal status explains the archaeology. Land held in <i>waqf</i> could not be sold or
 given away. That is exactly the sort of ground that turns up in a sixteenth-century Ottoman register
-as cultivated but uninhabited. It is what the register of 1525–28 records for this hill.</p>
-<p>A waqf was not just a legal label. It was a working arrangement. A sultan does not endow Hebron’s
+as cultivated but uninhabited. It is what the register of 1525–28 records for this hill. A waqf was not just a legal label. It was a working arrangement. A sultan does not endow Hebron’s
 kitchen with bare rock. He endows it with a tithe, a share of the harvest, and a tithe means a crop,
-and a crop means hands.</p>
+and a crop means hands{c('Ḥammūdeh (2014), printed p. 41: in the register of 932–934 AH (1525–1528), “Ramallah is described as uninhabited agricultural land that is part of the Ibrahimi endowment, and that one-tenth of its output, reaching 3,000 uqja, is to be spent for the maintenance of the Ibrahimi Sanctuary.” That a tithe means people working the land is our reading.')}.</p>
 <p>Sāmiḥ Ḥammūdeh reads the Mamluk papers as showing a village on this hill, deserted by the end of
 that period, emptied by dry seasons, plague and heavier military taxes. The register of 1525–28 finds the land worked and nobody living on it. A register that runs
 to 1531–32 lists Ramallah as a village again, and four Muslim households are named here in 1538–39.
-<b>Our families, in 1561–62, were the first Christians to stay, and they made the village a town.</b></p>[[C27]]
+<b>Our families, in 1561–62, were the first Christians to stay, and they made the village a town.</b>{c('Ḥammūdeh (2014), printed p. 40: “it appears that Ramallah was deserted at the end of the Mamluk period,” with “several dry seasons, plague,” and “increased military taxes (al-tajarid)”; p. 41 for the registers of 1525–28, 1531–32 and 1538–39; pp. 46–48 for the Christian families of 1561 and 1562.')}</p>[[C27]]
 <p>The better Mamluk evidence is not the lost deed at all. Ramallah is named in documents that
 <i>do</i> survive. One group is the Ḥaram al-Sharīf documents of the fourteenth century, papers kept at the great
 mosque compound in Jerusalem. Among them village headmen pledge their crops to the endowments of
@@ -1705,7 +1700,7 @@ it</b>{c('Mujīr al-Dīn al-ʿUlaymī, <i>al-Uns al-jalīl bi-taʾrīkh al-Quds 
 with no residents in 1525–28. By 1538–39 there are four Muslim households: <b>Ḥasan bin Labūd,
 Khaṭṭāb bin Ḥasan, Rajab bin Yaʿqūb and Ibrāhīm bin Labūd</b>, the first people of this place whose
 names we have. By 1553–54 there are six. The deed and the registers say the same thing from opposite
-ends.</p>"""),
+ends{c('Ḥammūdeh (2014), printed p. 41: in 1538–39 “only four Muslim families – those of Hasan son of Labud, Khattab son of Hasan, Rajab son of Ya‘qub, and Ibrahim son of Labud – inhabited Ramallah”; p. 42: in 1553–54 “six Muslim families resided there.” The last sentence is our reading.')}.</p>"""),
 
 CH(10)
 
@@ -1768,7 +1763,7 @@ in the first years of the fifteenth century. Ghassān is in it, not as a memory 
 addresses: al-Balqāʾ, the Yarmūk, and Ḥimṣ{c('Al-Qalqashandī, <span class="ar">قلائد الجمان في التعريف بقبائل عرب الزمان</span>, ed. Ibrāhīm al-Ibyārī, 2nd ed. (Cairo/Beirut, 1402/1982), <b>p. 97</b>, closing the entry <span class="ar">البطن الثاني من الأزد: غسان</span> at pp. 94–97: <span class="ar">قال في مسالك الأبصار: وبالبلقاء طائفة من غسان. وباليرموك منهم الجمّ الغفير، وبحمص منهم جماعة</span>. The same notice stands in his <span class="ar">نهاية الأرب في معرفة أنساب العرب</span>, ed. Ibyārī, no. 1421, p. 388, where it is credited not to al-ʿUmarī but to <span class="ar">الحمداني</span> — <b>the two attributions together are the transmission chain, visible in one author’s two books.</b>')}.
 <i>Somebody in Mamluk service knew where to find them.</i>''',
  f"""
-<p><b>And we can name that somebody.</b> The chain runs back from al-Qalqashandī to a man whose job was
+<p>And we can name that somebody. The chain runs back from al-Qalqashandī to a man whose job was
 to know exactly this. Al-ʿUmarī wrote his <i>Masālik al-abṣār</i> in the 1340s. He opens his chapter
 “On the Arabs of our own time and their places” by saying where he got it: “I have relied
 for most of this on what the trustworthy amīr Badr al-Dīn Abū al-Maḥāsin Yūsuf ibn Zammākh, known as
@@ -1776,8 +1771,7 @@ Ibn Sayf al-Dawla al-Ḥamdānī, <span class="ar">المهمندار</span>, ha
 <p>A <span class="ar">مهمندار</span>, <i>mihmandār</i>, is not a collector of old stories. He is the
 officer who receives, lodges and feeds the tribal delegations that arrive at the sultan’s court. He
 has to know which tribes exist, how many they are and where they camp, because he answers for feeding
-them.</p>
-<p>Al-ʿUmarī gives Ibn Zammākh’s own account of hosting one such delegation for the sultan Aybak. Gifts
+them. Al-ʿUmarī gives Ibn Zammākh’s own account of hosting one such delegation for the sultan Aybak. Gifts
 worth thirty-six thousand dinars passed, he says, “all of it through my own hands”{c('<i>Masālik</i> iv.340. On the man: Ibn Ḥajar, <span class="ar">الدرر الكامنة</span> vi.227 no. 2605; Ibn Shākir al-Kutubī, <span class="ar">فوات الوفيات</span> iv.349 no. 589, calling him <span class="ar">مهمندار العرب</span>; Bakr Abū Zayd, <span class="ar">طبقات النسابين</span> no. 321, which names his <span class="ar">كتاب الأنساب</span>. <b>Born 602/1205–6; the death date is disputed and this book prints the dispute</b> — Ibn Ḥajar and Abū Zayd give 700/1300, al-Ziriklī (<span class="ar">الأعلام</span> viii.233) and Kaḥḥāla give about 670/1272, balking at an age of ninety-eight.')}.
 <i>This is an official’s record that happens to have survived inside a work of literature.</i></p>
 {NUMTABLE('THE CHAIN, END TO END',
@@ -1793,19 +1787,18 @@ worth thirty-six thousand dinars passed, he says, “all of it through my own ha
  '<b>To about 1300, and quite possibly to about 1400.</b> Ghassān is entered as a currently existing people, with three locations, in a Mamluk chancery handbook, on the authority of the officer whose duty was receiving Arab delegations.',
  'Al-Qalqashandī, <i>Qalāʾid al-jumān</i> (ed. Ibyārī), p. 97, and <i>Nihāyat al-arab</i>, no. 1421, p. 388; al-ʿUmarī, <i>Masālik al-abṣār</i>, iv.243 and iv.358–59. <b>The 890 date stands as the last notice in Transjordan specifically; what changes is the last notice anywhere.</b>')}
 <p>This is good news for the tradition, and that is exactly when we should slow down. Three
-cautions follow.</p>
-<p><b>One: the places are east and north, not here.</b> Al-Balqāʾ, the Yarmūk and Ḥimṣ are all across
+cautions follow. The first is that the places are east and north, not here. Al-Balqāʾ, the Yarmūk and Ḥimṣ are all across
 the Jordan or beyond. <i>This record shortens the gap. It does not move Ghassān to our ridge.</i> And,
 as we show in chapter 7, From Karak to Ramallah, every Arab authority who names a
-place puts them east.</p>
-<p><b>Two: al-Qalqashandī is copying, not observing.</b> The fact is Ibn Zammākh al-Ḥamdānī’s, from about 1300.
+place puts them east{c('Al-Qalqashandī, <i>Qalāʾid al-jumān</i>, p. 97, and al-ʿUmarī, <i>Masālik al-abṣār</i>, iv.358–59, as cited above, for the three places. That this shortens the gap and does not move it is our reading.')}.</p>
+<p>The second is that al-Qalqashandī is copying, not observing. The fact is Ibn Zammākh al-Ḥamdānī’s, from about 1300.
 Al-ʿUmarī passes it on about 1340, and al-Qalqashandī writes it out about 1400. To say that
 al-Qalqashandī saw Ghassān at the Yarmūk in his own lifetime would claim four generations more than
-the page supports.</p>
-<p><b>Three: he also changed a word, and it is the word that matters.</b> Al-ʿUmarī wrote that at the
+the page supports{c('Al-Qalqashandī, p. 97, opens the passage <span class="ar">قال في مسالك الأبصار</span>, “he said in <i>Masālik al-abṣār</i>”; al-ʿUmarī, iv.243, names Ibn Zammākh as his source; both as cited above. The four generations are our reckoning of the century from about 1300 to about 1400.')}.</p>
+<p>The third is that he also changed a word, and it is the word that matters. Al-ʿUmarī wrote that at the
 Yarmūk there were <span class="ar">صليبة من غسان</span>. Al-Qalqashandī replaced that with
 <span class="ar">الجمّ الغفير</span>, “a great multitude.” <i>The multitude is al-Qalqashandī’s. The
-word underneath it is al-ʿUmarī’s, and it explains the whole silence, as the next part shows.</i></p>"""),
+word underneath it is al-ʿUmarī’s, and it explains the whole silence, as the next part shows.</i>{c('Our comparison of the two texts as quoted in the notes above: al-Qalqashandī, p. 97, against al-ʿUmarī, iv.358–59. This rests on an earlier report.')}</p>"""),
 
 ent('about 1340', 'documents', False,
     'The word underneath',
@@ -1819,13 +1812,11 @@ houses”</b>{c('<i>Masālik al-abṣār</i>, ed. al-Majmaʿ al-Thaqāfī, <b>iv
 register records, because they stopped moving.</i>''',
  f"""
 <p>This explains how a people can be present and yet go unrecorded. <b>The man compiling the list
-says it himself, in the fourteenth century.</b></p>
-<p>A register of tribes records tribes. A village of farmers is not a tribe. When a family line
+says it himself, in the fourteenth century.</b> A register of tribes records tribes. A village of farmers is not a tribe. When a family line
 settles, it does not vanish. It moves into a new category, and nobody was keeping a list of that
-category.</p>
-<p><i>So the silence in the record is not the silence of a people dying out. It is the silence of a
+category. <i>So the silence in the record is not the silence of a people dying out. It is the silence of a
 people who were no longer written down, because the officials who wrote people down were counting
-those who moved.</i></p>
+those who moved.</i>{c('Our reading of <i>Masālik al-abṣār</i>, iv.358, as quoted in the note before.')}</p>
 <p>Then there is the list itself, which surprised us. Al-ʿUmarī names where these settled Arabs of
 pure descent live, and the places are not in Transjordan. They are <b>here</b>{c('<i>Masālik al-abṣār</i>, iv.358–59: <span class="ar">فبمدينة غزة وبلد الخليل … معمور بني تميم الداريّ. وبوادي بني زيد فرقة من بني جعفر بن أبي طالب، وفرقة من بني عمر بن الخطاب، وبالقدس منهما، وبنابلس كثير من قحطان وطائفة من مضر بن نزار، وبجينين وبلادها أقوام من حارثة ومن بكر بن وائل</span>; then, further on, <span class="ar">وبالبلقاء منهم ومن بني أمية ومن غسّان … وباليرموك صليبة من غسان … وبحمص قوم من غسّان</span>. The Ghassān notice that al-Qalqashandī later abridged sits <b>inside this same section</b>.')}:</p>
 {NUMTABLE('AL-ʿUMARĪ’S SETTLED ARABS OF SYRIA, c. 1340 — the Palestinian entries',
@@ -1839,35 +1830,33 @@ pure descent live, and the places are not in Transjordan. They are <b>here</b>{c
  '<b>Wādī Banī Zayd is this district.</b> It is the nāḥiya that contains Dayr Ghassāna, and it begins a few hours’ walk north of our hill. <i>Al-ʿUmarī is not naming our family — he names two lineages, and neither is ours.</i> But he is doing something few fourteenth-century sources do: <b>naming settled Arab lineages of claimed pure descent, by name, in the Ramallah hills, a hundred and sixty years before Rāshid.</b> The category the family belongs to is in the record. Only the family is not.')}
 <p><i>We can put it plainly.</i> <b>The gap is not a gap in the world. It is a gap in one column of one
 kind of document.</b> And al-ʿUmarī, who kept that column, wrote down in so many words why the people
-he describes had begun to drop out of it.</p>"""),
+he describes had begun to drop out of it{c('Our reading, from <i>Masālik al-abṣār</i>, iv.358–59, as in the two notes before.')}.</p>"""),
 
 ent('900 / 1495', 'documents', False,
     'The man who should have known',
- f'''<b>Now the evidence on the other side, at full strength.</b> Mujīr al-Dīn al-ʿUlaymī finished
+ f'''Now the evidence on the other side, at full strength. Mujīr al-Dīn al-ʿUlaymī finished
 <i>al-Uns al-jalīl</i> at Jerusalem in 900 AH, which is 1495. That is within a few years of the time
 Rāshid lived, in the city our ridge belongs to, in a book about the country of Jerusalem and Hebron
 and its people. He mentions the Ghassanids exactly once, in the usual list of the Prophet’s letters to
 foreign kings: al-Ḥārith the Ghassanid at Damascus. He mentions them nowhere else{c('Mujīr al-Dīn al-ʿUlaymī, <span class="ar">الأنس الجليل بتاريخ القدس والخليل</span>, searched complete in <b>two independent printed editions</b> (the Dandīs and the Najaf texts). <span class="ar">غسان</span> and every inflected form return nothing; <span class="ar">الغساني</span> returns one hit in each, the same sentence: <span class="ar">وأرسل إلى الحارث الغساني بدمشق</span>. <span class="ar">الغساسنة</span>, <span class="ar">الأيهم</span>, <span class="ar">تنوخ</span> and <span class="ar">لخم</span> return nothing at all. <b>Controls prove the search reaches the text</b>: <span class="ar">القدس</span> 363 and 307, <span class="ar">غزة</span> 62 and 55. <i>It is once, formulaically, and anybody can check it in five seconds.</i>')}.''',
  f"""
 <p>Mujīr al-Dīn wrote in our forefather Rāshid’s own generation, so his silence deserves a careful
-look, from both sides.</p>
-<p><b>First side.</b> Mujīr al-Dīn is a qāḍī, a judge, of Jerusalem, writing local history and the
+look, from both sides. On the first side, Mujīr al-Dīn is a qāḍī, a judge, of Jerusalem, writing local history and the
 lie of the land for local readers. Suppose a people in his hills called itself Ghassān, or was called
 so by its neighbours. He was better placed than anyone in the world to say so, and he had every
-reason to. <i>He does not.</i> Nor does he name Jafna, or al-Ayham, or Tanūkh, or Lakhm.</p>
-<p><b>Other side.</b> <i>Al-Uns al-jalīl</i> is a history of two holy places with a village list on the
+reason to. <i>He does not.</i> Nor does he name Jafna, or al-Ayham, or Tanūkh, or Lakhm{c('The searches of <i>al-Uns al-jalīl</i> as in the note before; the four other names rest on the same searches, an earlier report. That he was better placed than anyone to say so is our reading.')}.</p>
+<p>On the other side, <i>al-Uns al-jalīl</i> is a history of two holy places with a village list on the
 side. It is not a census and not a register of tribes. The same book has no Ramallah in it either, at
 a time when the registers prove there were households on the hill. <b>An argument from its silence
-proves less than it seems to.</b></p>
+proves less than it seems to.</b>{c('For the missing Ramallah, the note on Mujīr al-Dīn in “The name appears in 1186”; for the households, Ḥammūdeh (2014), printed pp. 41–42.')}</p>
 <p>So we set both pages side by side. The Mamluk government’s records say Ghassān is a living people,
 at al-Balqāʾ and the Yarmūk and Ḥimṣ, in about 1300. The qāḍī of Jerusalem, two centuries later and
-thirteen kilometres away, says nothing of them as a living people.</p>
-<p>Both are true. Neither cancels the other. A family history that gave only the first would be
-poorer than one that gives the second beside it.</p>"""),
+fourteen kilometres away, says nothing of them as a living people. Both are true. Neither cancels the other. A family history that gave only the first would be
+poorer than one that gives the second beside it{c('Our reading. The fourteen kilometres are the distance from Ramallah to Jerusalem measured in chapter 3.')}.</p>"""),
 
 ent('828 / 1424', 'attested', False,
     'The tradition’s own word: <span class="ar">نسب القطع</span>',
- f'''<b>Arab genealogists did not pretend a chain was unbroken when it was not.</b> They had a term for
+ f'''Arab genealogists did not pretend a chain was unbroken when it was not. They had a term for
 it, and Ibn ʿInaba defines it in his chapter on the words of the trade: “when there is a group in some
 region of whom no report has come, and of whom the genealogists know no trace, they say —
 <span class="ar">هم في نسب القطع</span> — their lineage is cut off from connection, <i>even if they
@@ -1881,9 +1870,8 @@ record in just this way: “they are in <i>nasab al-qaṭʿ</i>; <span class="ar
 remoteness from us and our not being informed of their circumstances”{c('<span class="ar">عمدة الطالب</span>, p. 161: <span class="ar">وبنو إدريس كثيرون وهم في نسب القطع يحتاج من يعتزى إليهم إلى زيادة وضوح في حجته لبعدهم عنا وعدم وقوفنا على أحوالهم</span>. <b>Said of the Idrīsids specifically, not as a general maxim</b> — but the reasoning is general, and it is the reasoning this book has been applying without knowing there was a name for it.')}.</p>
 <p>This sentence is not a modern doubter holding an old claim to a foreign
 standard. It is the old standard itself, in the old words, set out by a working genealogist of
-the generations just before Rāshid. <b>Where the record is cut, the person making the claim has more to prove.</b></p>
-<p>Throughout our story we have raised that burden and met what can be met. It turns out we were
-following a rule that already existed.</p>
+the generations just before Rāshid. <b>Where the record is cut, the person making the claim has more to prove.</b> Throughout our story we have raised that burden and met what can be met. It turns out we were
+following a rule that already existed{c('Our reading of <span class="ar">عمدة الطالب</span>, p. 161, as in the note before.')}.</p>
 <p>And the greatest of the Arab historians names our people in the very next paragraph. Ibn Khaldūn
 argues that pure lineage survives only among Arabs who stayed in the desert. He lists those who did
 not: “the Lakhm, the Judhām, <span class="ar">وغسّان</span>, the Ṭayy, the Quḍāʿa and the
@@ -1893,20 +1881,19 @@ houses”{c('Ibn Khaldūn, <span class="ar">المقدمة</span>, Book Two, cha
 <p>So the two greatest authorities of the generations just before Rāshid both say, in their own words, that a
 claim like ours is hard to prove. They also say that <b>Ghassān is one of the lines where it is
 hardest</b>. <i>Our family’s tradition does not fall short of a modern standard. It falls short of a
-fourteenth-century one, and it is open about that.</i></p>"""),
+fourteenth-century one, and it is open about that.</i>{c('Our reading of Ibn ʿInaba and Ibn Khaldūn, as quoted in the notes before.')}</p>"""),
 
 ent('the neighbours’ word for us', 'attested', False,
     'What the other archive calls them',
- f'''<b>A second body of writing ought to have our people in it, and it is in Syriac</b>, the language of
+ f'''A second body of writing ought to have our people in it, and it is in Syriac, the language of
 the eastern churches. Six Syriac chronicles were searched for our family’s history, and <b>Ghassān
 appears in none of them</b>. But the chronicles are not silent about Arab Christians. After the Islamic
 conquest they name living Arab Christian peoples, in the same country. There are the
 <b>Tanūkhāyē</b>, five thousand of whom were forced to give up their faith at Aleppo in 778–9; the
 chronicle names the martyr Layth among them. There are the Tuʿāyē, and the ʿĀqōlāyē. They appear at
-Aleppo and Boṣrā, the very ground the Jafnids held.''',
+Aleppo and Boṣrā, the very ground the Jafnids held{c('That the caliph al-Mahdī “forced the men of the Tanukaye around Aleppo, who were all Christian, to become Muslims,” in the Seleucid year 1090, AD 778–9: Bar Hebraeus, <i>Chronography</i>, p. 117, as given by the Prosopography of the Byzantine Empire, pbe.kcl.ac.uk, entry “al-Mahdi 1,” read 29 November 2026. The number five thousand, the martyr Layth, the Tuʿāyē and the ʿĀqōlāyē, and the search of six chronicles rest on an earlier report; we have not found them in a text read for this edition.')}.''',
  f"""
-<p>This part asks why the name “Ghassanid” may be nobody’s word but ours.</p>
-<p><b>The Syriac writers had words for these people, and the words were not ours.</b> They say
+<p>This part asks why the name “Ghassanid” may be nobody’s word but ours. The Syriac writers had words for these people, and the words were not ours. They say
 <span class="ar">ܛܝܝܐ</span> <i>Ṭayyāyē</i>, “Arabs”. When they mean a ruling family, they build its
 name on the ruler’s name: <i>Bēth Ḥārith</i>, the house of al-Ḥārith, and <i>Bēth Mundhir</i>, the
 house of al-Mundhir{c('Robert G. Hoyland, “Insider and Outsider Sources: Historiographical Reflections on Late Antique Arabia,” in J. H. F. Dijkstra &amp; G. Fisher (eds), <i>Inside and Out: Interactions between Rome and the Peoples on the Arabian and Egyptian Frontiers in Late Antiquity</i> (Leuven: Peeters, 2014), p. 269; and Greg Fisher &amp; Philip Wood, “Writing the History of the ‘Persian Arabs’,” <i>Iranian Studies</i> 49:2 (2016), 247–90, at 250. <b>Neither states that a form</b> Bēth Ghassān <b>never occurs</b>, and this book will not claim a universal negative it has not proved; what is established is that the form is unattested in the corpus these scholars survey.')}.
@@ -1919,9 +1906,8 @@ either ‘Ghassanid’ or ‘Jafnid’”</b>{c('Fergus Millar, “Rome’s ‘A
 <p>The state these people served, in all four of its written languages,
 never once called them by the name their descendants now carry. “Ghassanid” comes from the Arabic
 family-tree tradition. Later writers, and then modern ones, laid it back over a frontier power of
-Roman times.</p>
-<p>That does not make the Jafnids imaginary. They are in Procopius, in the inscriptions and in the
-ruins at Ruṣāfa. <b>It makes the <i>name</i> a reconstruction.</b></p>
+Roman times. That does not make the Jafnids imaginary. They are in Procopius, in the inscriptions and in the
+ruins at Ruṣāfa. <b>It makes the <i>name</i> a reconstruction.</b>{c('Our reading, from Millar (2010) and Hoyland (2014) as in the notes before. Procopius, the inscriptions and Ruṣāfa are cited in chapter 4.')}</p>
 {FIX('“Chabot supplies ‘Ghassanide’ in a nineteenth-century footnote to a text that says <i>Ṭayyāyē</i>” — offered as a worked example of an editor becoming a source.',
  '<b>Withdrawn. The footnote is not there.</b> Chabot’s French translation of Michael the Syrian was searched in full: <b>“Ghassan” and its derivatives occur zero times across all three translated volumes, against 593 occurrences of <i>Taiyayé</i>.</b>',
  'Text and footnotes sit in the same searchable stream, and the vocabulary is plainly being read, so a repeated editorial gloss would have surfaced. <b>The general point survives on Millar, Hoyland and Fisher–Wood; the specific anecdote does not, and is removed rather than softened.</b> <i>The Chronicle of 1234, also edited by Chabot, has not been checked and is where anyone wanting the instance should look.</i>')}
@@ -1935,14 +1921,14 @@ al-Qasṭal in the Balqāʾ. Only one thread, which runs from Anatolia to the Ci
 Ibn Khaldūn alone, and Shahîd says so himself{c('Irfan Shahîd, <i>Byzantium and the Arabs in the Sixth Century</i> I.2 (Dumbarton Oaks, 1995), p. 893, on John “de Djaulan” (684) and Ḥabīb, “évêque de la région de Djaulan” (after 793), from Michael the Syrian; II.1 (2002), p. 188 (Jarīr and Kuthayyir on Dayr al-Qasṭal), p. 347 (al-Yaʿqūbī on Ghassān at ʿArandal) and p. 354 (Ibn Khaldūn alone for the Anatolian line); II.2 (2010), p. 108 n. 144 (al-Balādhurī on Yazīd’s Ghassanid wife). The whole set is open access from Dumbarton Oaks. '+D('1995_Shahid_Byzantium_and_the_Arabs_6th_Century_v1p2.pdf')+', '+D('2002_Shahid_Byzantium_and_the_Arabs_6th_Century_v2p1.pdf')+'.')}.</p>
 <p>Two cautions keep this honest. Shahîd presents the bishopric as a presumption, partly from the Arabic
 names of its bishops. And it is in the Golan, far north of Moab. <b>It shows that some Ghassanids stayed
-Christian after the conquest. It does not show that any of them were at Karak.</b></p>
+Christian after the conquest. It does not show that any of them were at Karak.</b>{c('Shahîd, BASIC I.2, p. 893, as in the note before, for the bishopric and the Arabic names of its bishops. This rests on an earlier report. The second caution and the conclusion are ours.')}</p>
 {FIX('“We have not been able to obtain his volumes … We cannot say whether his case rests entirely on Arabic literature of the eleventh to fourteenth centuries.”',
  '<b>The volumes are held and read.</b> His case for Ghassanid survival rests on Syriac church records of 684 and 793, on ninth-century Arabic writers and on Umayyad verse. Only the thread from Anatolia to the Mamluks depends on Ibn Khaldūn alone.',
  'Shahîd, BASIC I.2, p. 893; II.1, pp. 188, 347 and 354; II.2, p. 108 n. 144, read from the volumes themselves in November 2026. An earlier edition of this book claimed the opposite, then withdrew it as unchecked; now it is checked, and it was wrong.')}"""),
 
 ent('the name, tested', 'none', False,
     'Six searches and what they prove',
- 'We searched for our family’s name, our town’s name and our neighbours’ names in al-Maktaba al-Shāmila, a large digital library of early Arabic writing. <b>We give the results with their controls</b>, test searches for words that must appear. Without a control, a search shows nothing.',
+ 'We searched for our family’s name, our town’s name and our neighbours’ names in al-Maktaba al-Shāmila, a large digital library of early Arabic writing. <b>We give the results with their controls</b>, test searches for words that must appear. Without a control, a search shows nothing' + c('Our searches of al-Maktaba al-Shāmila, run for this project; the counts are in the table below. This rests on an earlier report; the searches were not rerun for this edition.') + '.',
  f"""
 {NUMTABLE('AGAINST AL-MAKTABA AL-SHĀMILA',
  ['term', 'hits', 'what it means'],
@@ -1953,17 +1939,16 @@ ent('the name, tested', 'none', False,
   ['<span class="ar">دير غسانة</span>', '<b>0</b>', 'confirmed twice, independently'],
   ['<span class="ar">رام الله</span>', '<b>none pre-modern</b>', 'no attestation of the town in the corpus at all']],
  '<b>Read the controls first.</b> Ḥalḥūl and Nūbā return freely, so the corpus does contain Palestinian villages and the search finds them. <i>Then read Dayr Ghassāna: zero — for a large, real, continuously inhabited throne-village.</i> <b>That single line is the proof that these zeroes are a property of the library, not of the country.</b> Shāmila is a corpus of law, ḥadīth, literature and chronicle. It is not a gazetteer and not a tax register, and a Christian hamlet in the Jerusalem hills is exactly what it would never contain.')}
-<p><b>So the three zeroes tell us about the library, not about our family.</b>
+<p>So the three zeroes tell us about the library, not about our family.
 Missing from it means missing from one kind of writing, the kind that was never going to record
 families like ours. <i>To read these blanks as evidence against our family would be to mistake the
-shape of a library for the shape of the past.</i></p>
-<p><b>The first line is different, and it does matter.</b> The word <span class="ar">الحدادين</span>,
+shape of a library for the shape of the past.</i>{c('Our reading of the table above.')}</p>
+<p>The first line is different, and it does matter. The word <span class="ar">الحدادين</span>,
 Ḥaddādīn, appears five hundred and fifty-three times. In almost all of them it does the same job: it
-means the men who work iron, the smiths.</p>
-<p>So any argument that finds “Ḥaddādīn” in an early Arabic text and reads it as our family is
+means the men who work iron, the smiths. So any argument that finds “Ḥaddādīn” in an early Arabic text and reads it as our family is
 reading the name of a trade. The register of 1553–54 calls the group the Kasābra. Together these
 support what the next entry shows: <b>the family name is late</b>, and we
-will not claim it any earlier than we can show it.</p>"""),
+will not claim it any earlier than we can show it{c('Our count, in the table above. The Kasābra of 1553–54: Ḥammūdeh (2014), printed pp. 44–45.')}.</p>"""),
 
 ent('the clock', 'none', False,
     'The generation length nobody measured',
@@ -2020,30 +2005,28 @@ to build a body of data that does not yet exist, not to confirm a marker that do
 is said to mean.</i>{c('Our reading and our advice, from the studies cited in this entry.')}</p>"""),
 
 ent('the shape of the hole', 'documents', False, 'The gap is not our family’s failure',
- 'One more thing must be said about the nine hundred years, and it changes what they mean. <b>Our family is recorded right down to the floor of the archive.</b> The registers and court papers that name our people, the Kasābra households whom Ḥammūdeh takes to be Rāshid’s grandchildren, in 1553–54, 1561, 1562, 1565 and 1596, are the <i>first generation of records in which a family of this kind could appear at all</i>, anywhere in Palestine.',
+ 'One more thing must be said about the nine hundred years, and it changes what they mean. <b>Our family is recorded right down to the floor of the archive.</b> The registers and court papers that name our people, the Kasābra households whom Ḥammūdeh takes to be Rāshid’s grandchildren, in 1553–54, 1561, 1562, 1565 and 1596, are the <i>first generation of records in which a family of this kind could appear at all</i>, anywhere in Palestine' + c('Ḥammūdeh (2014), printed pp. 44–45 for 1553–54, pp. 47–48 for 1561, p. 46 for 1562 and p. 48 for 1596; the court record of 1565 is sijill 48, as cited in “The name appears in 1186.” He concludes, printed pp. 48–49, that the group from Bayt Jālā “are the grandchildren of Rashid and not his sons.” That these are the first records in which such a family could appear is our reading.') + '.',
  f"""
-<p><b>Think about what would have to exist to fill the gap.</b> Ordinary village families in Bilād
+<p>Think about what would have to exist to fill the gap. Ordinary village families in Bilād
 al-Shām, the lands of greater Syria, have no recorded descent before the sixteenth century. The
 families that do are not ordinary. They are noble houses with waqf deeds, the papers of religious
 endowments. They are church families with the patriarchs’ archives, or monks with notes written into
 their manuscripts, or the Jewish merchants of the Cairo Genizah, a store of old papers in a Cairo
-synagogue.</p>
+synagogue{c('Our reading. Burhān al-Dīn’s papers, the fifth kind, are cited in the note that follows.')}.</p>
 <p>There is now a fifth kind, and it is the closest comparison we have. It is the Jerusalem household
 of <b>Burhān al-Dīn</b>, a scholar of middling rank in the 1390s. His books and papers survived in the
 store of documents at the Ḥaram al-Sharīf, and they can be pieced back together almost item by item:
-a library, a list of his estate, a family.</p>
-<p><i>He lived a morning’s walk from our ridge, in the very century our own line is silent.</i> What
+a library, a list of his estate, a family. <i>He lived a morning’s walk from our ridge, in the very century our own line is silent.</i> What
 separates his family from ours is not distance, class or reading and writing. It is that somebody
 put his papers in a mosque, and somebody else never threw them away{c('Said Aljoumani &amp; Konrad Hirschler, <i>Owning Books and Preserving Documents in Medieval Jerusalem: The Library of Burhān al-Dīn</i>, Edinburgh Studies in Classical Islamic History and Culture (Edinburgh University Press, 2023) — open access. Same corpus, and largely the same team, as the 2024 study of the Ḥaram documents already cited in this book. '+D('2023_Aljoumani_Hirschler_Owning_Books_Medieval_Jerusalem_EUP.pdf')+'.')}.</p>
 <p>For a Christian farming family on a hill ridge, the earliest records we can hope for are the
-Ottoman tax surveys. <b>Our family is in them within a generation of the first.</b></p>
-<p><i>So the true sentence is not “our line goes dark for nine hundred years.” It is this: the
+Ottoman tax surveys. <b>Our family is in them within a generation of the first.</b> <i>So the true sentence is not “our line goes dark for nine hundred years.” It is this: the
 writing that could have carried our line does not begin until 1525, and we are in it by
-1553.</i> <b>The gap is not a gap in our family’s history. It is the depth of the archive.</b></p>[[C29]]
+1553.</i> <b>The gap is not a gap in our family’s history. It is the depth of the archive.</b>{c('Ḥammūdeh (2014), printed p. 41, for the first register, of 1525, and pp. 44–45 for 1553–54. The summing up is ours.')}</p>[[C29]]
 <div class="fix"><div class="fixhead">And the hardest thing the record says about the name</div>
 <div style="font-size:.95rem;line-height:1.65;color:#46423B">
-<p style="max-width:none"><b>The earliest document that records this community does not call it
-al-Ḥaddādīn.</b> The register of 1553–54 that finds the group at Bayt Jālā calls them the
+<p style="max-width:none">The earliest document that records this community does not call it
+al-Ḥaddādīn. The register of 1553–54 that finds the group at Bayt Jālā calls them the
 <b>Kasābra</b>, and lists thirty-six heads of household by first name and father’s name only. <b>No
 occurrence of <span class="ar">الحدادين</span> as a family or clan name anywhere in Bilād al-Shām
 has been found before the nineteenth century</b>{c('The 1553–54 register of Bayt Jālā names the group <span class="ar">الكسابرة</span> and lists 36 Christian heads of household by given name and patronymic — Ḥammūdeh (2014), 44–45. On the wider search: no pre-1800 occurrence of <span class="ar">الحدادين</span> as a Levantine Christian family name has been established. The earliest documented naming of a Ḥaddādīn clan at Karak reachable in this project is Latin Patriarchate material of the 1870s–80s; the earliest scholarly records are Dissard (1905) and Jaussen (1908), then Peake (1934). Earlier than all of these, Seetzen met Greek Christians from Karak at Ḥumaymāt on 24 March 1806 who “call themselves Ḥaddādīn” (Seetzen 1854, vol. I, p. 411). <b>Corpora still unsearched, and named here so the negative can be tested:</b> the Jerusalem sharīʿa <i>sijillāt</i> from 1529 onward beyond register 48; <b>the unpublished folios of the ʿAjlūn <i>mufaṣṣal</i> behind Hütteroth and Abdulfattah’s summary lines</b>; the Ḥaram al-Sharīf corpus; Franciscan and Greek Orthodox parish registers; and Christian Arabic manuscript colophons at Sinai, Jerusalem, Balamand and Dayr al-Mukhalliṣ. <i>A caution: <span class="ar">الحدادين</span> is not a unique name — there is an unrelated group among the Banū Asad in Iraq — so any hit must be shown to be Levantine and Christian before it counts.</i>')}.</p>
@@ -2052,17 +2035,15 @@ family names of this kind — <span class="ar">الحدّاد</span>, the smith 
 inherited surnames late, and a register that lists men by father’s name is not a register that would
 record a clan name even if one existed. <b>But we will not print “the family name, in a tax
 register, in the sixteenth century”, because the sixteenth-century register uses a different
-name.</b></p></div></div>
+name.</b>{c('Our reading, from the register as in the note before.')}</p></div></div>
 <p>One more caution comes from our family’s own Arabic books. Two clan histories exist in Arabic that
 we do not yet hold: <span class="ar">عشائر الحدادين حتى عام ١٩٩١م</span>, and a later
 <span class="ar">عشائر الحدادين</span> launched in Amman. The first <b>rejects the blacksmith
 meaning of the name</b>. It offers two other origins: <span class="ar">تحديد</span>, the marking
-out of the clan’s land in the Shawbak–Karak country, and the Yemeni port of al-Ḥudayda{c('<span class="ar">خلف خليل حدادين ومنير جريس حدادين وعواد جريس حدادين، عشائر الحدادين حتى عام ١٩٩١م</span>, as reported in <span class="ar">الرأي</span>, 27 November 2007. The book is said to reject the blacksmith derivation and to offer <span class="ar">تحديد</span> — the demarcation of the clan’s land at Shawbak and Karak — and descent from the Yemeni port of al-Ḥudayda. The same article records a Karak tradition of <b>two brothers, Ṣabra and Rāshid</b>, which does not appear in the Ramallah tradition and is worth chasing. <i>This project has not obtained either book; both should be acquired.</i> <b>The full citation of the first is in Géraldine Chatelard’s thesis on the Christians of Mādabā</b>: Kh. Ḥaddādīn, M. Ḥaddādīn and ʿO. Ḥaddādīn, <i>ʿAshāʾir al-Ḥaddādīn ḥattā ʿām 1991</i> (Amman: privately printed, 1991). Chatelard says it traces the clan’s origin “to Yemen, via the Ghassanids,” and Zahran (2006) cites its p. 854, so it is a long book. '+D('2000_Chatelard_Briser_la_mosaique_Chretiens_de_Madaba_1870-1997_these.pdf')+', bibliography and PDF p. 236.')}.</p>
-<p><i>The first is a strained reading of the word, but at least it puts the name on the plateau. The
+out of the clan’s land in the Shawbak–Karak country, and the Yemeni port of al-Ḥudayda{c('<span class="ar">خلف خليل حدادين ومنير جريس حدادين وعواد جريس حدادين، عشائر الحدادين حتى عام ١٩٩١م</span>, as reported in <span class="ar">الرأي</span>, 27 November 2007. The book is said to reject the blacksmith derivation and to offer <span class="ar">تحديد</span> — the demarcation of the clan’s land at Shawbak and Karak — and descent from the Yemeni port of al-Ḥudayda. The same article records a Karak tradition of <b>two brothers, Ṣabra and Rāshid</b>, which does not appear in the Ramallah tradition and is worth chasing. <i>This project has not obtained either book; both should be acquired.</i> <b>The full citation of the first is in Géraldine Chatelard’s thesis on the Christians of Mādabā</b>: Kh. Ḥaddādīn, M. Ḥaddādīn and ʿO. Ḥaddādīn, <i>ʿAshāʾir al-Ḥaddādīn ḥattā ʿām 1991</i> (Amman: privately printed, 1991). Chatelard says it traces the clan’s origin “to Yemen, via the Ghassanids,” and Zahran (2006) cites its p. 854, so it is a long book. '+D('2000_Chatelard_Briser_la_mosaique_Chretiens_de_Madaba_1870-1997_these.pdf')+', bibliography and PDF p. 236.')}. <i>The first is a strained reading of the word, but at least it puts the name on the plateau. The
 second cannot carry a sixth-century origin.</i></p>
-<p>Al-Ḥudayda did exist before the Ottomans reached Yemen. The Yemeni chronicler <b>Ibn al-Dayba’</b> (d. 944/1537) has a lord of al-Ḥudayda in <b>Shawwāl 859 / September 1455</b>, and in <b>868/1464</b> its lord, its qāḍī and its resident ascetic ride out together to meet the Ṭāhirid sultan. But it was a small place: it had no strategic importance when the Mamluks raided it in 1516, stayed second to Mocha for two more centuries, and rose only in the nineteenth. <b>And the name does not fit anyway: a man from al-Ḥudayda is a Ḥudaydī, not a Ḥaddād.</b>{c('Ibn al-Dayba’, <span class="ar">قرة العيون بأخبار اليمن الميمون</span>, ed. Muḥammad b. ʿAlī al-Akwaʿ, pp. 407 and 413; the second notice reads <span class="ar">فتوجه إليه صاحب الحديدة وقاضيها وزاهدها الشيخ إدريس الجبرتي</span>, with a plural verb for three separate men. Al-Akwaʿ’s note on the 1455 passage calls the place a cluster of huts of reed, straw and brushwood. <i>EI</i>² III, 539, gives the same 859/1454–5 notice as the town’s first appearance, citing al-Dayba’ and Abū Makhrama, and says al-Ḥudayda “had not yet any strategic importance” in 1516.')}</p>
-<p> Our family’s own historians disagree with each other about where its name comes from,
-and that disagreement belongs in our history.</p>
+<p>Al-Ḥudayda did exist before the Ottomans reached Yemen. The Yemeni chronicler <b>Ibn al-Dayba’</b> (d. 944/1537) has a lord of al-Ḥudayda in <b>Shawwāl 859 / September 1455</b>, and in <b>868/1464</b> its lord, its qāḍī and its resident ascetic ride out together to meet the Ṭāhirid sultan. But it was a small place: it had no strategic importance when the Mamluks raided it in 1516, stayed second to Mocha for two more centuries, and rose only in the nineteenth. <b>And the name does not fit anyway: a man from al-Ḥudayda is a Ḥudaydī, not a Ḥaddād.</b>{c('Ibn al-Dayba’, <span class="ar">قرة العيون بأخبار اليمن الميمون</span>, ed. Muḥammad b. ʿAlī al-Akwaʿ, pp. 407 and 413; the second notice reads <span class="ar">فتوجه إليه صاحب الحديدة وقاضيها وزاهدها الشيخ إدريس الجبرتي</span>, with a plural verb for three separate men. Al-Akwaʿ’s note on the 1455 passage calls the place a cluster of huts of reed, straw and brushwood. <i>EI</i>² III, 539, gives the same 859/1454–5 notice as the town’s first appearance, citing al-Dayba’ and Abū Makhrama, and says al-Ḥudayda “had not yet any strategic importance” in 1516.')} Our family’s own historians disagree with each other about where its name comes from,
+and that disagreement belongs in our history{c('Our reading, from the two clan histories and Ibn al-Dayba’ as in the notes before.')}.</p>
 <p><b>What we still don’t know.</b> The Syriac Chronicle of 1234 has been read only in its English
 parts, where the word Ghassān does not occur; its Syriac text has still to be searched. We do not yet hold the two Arabic histories of
 the Ḥaddādīn clans: the first, <i>ʿAshāʾir al-Ḥaddādīn ḥattā ʿām 1991</i>, we know only through the scholars who cite it. No published ancestry study has ever sampled Palestinian Christians as a group,

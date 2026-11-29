@@ -1,5 +1,17 @@
 # Changelog
 
+## v134 — chapters 1 to 6, every paragraph noted (29 Nov 2026)
+
+David approved the pass. Chapters 1 to 6 (the land, the Iron Age, Rome, Ghassān and Byzantium, early Islam, the Crusaders and Mamluks) now carry a note on every story paragraph, with its source and page, or URL and date read, or a plain "Our reading" where the sentence is ours. Notes were checked against the shelf texts where we hold them; the rest say they rest on an earlier report. The voice pass follows the chapter 12 and chapter 9/7 method: bold-label add-ons folded into the story, duplicates merged, no facts dropped. Chapters 7 to 12 and the "What was happening" boxes are not touched.
+- Story paragraphs without a note, before and after: chapter 1, 23 to 0; chapter 2, 11 to 0; chapter 3, 13 to 0; chapter 4, 44 to 0; chapter 5, 23 to 0; chapter 6, 52 to 4 (the four lines of the "What was happening" box, left to the box-notes branch).
+- Story paragraphs opening with a bold label, before and after: 4 to 2, 2 to 1, 4 to 1, 23 to 2, 6 to 3, 18 to 3 (what remains are stressed opening sentences of the story, not labels, and, in chapter 6, the three lines of the "What was happening" box).
+- Duplicates merged: the Ḥātim al-Ṭāʾī story is told once, in chapter 4, and chapter 5 points to it; the two chart paragraphs of chapter 1 are one.
+- Softened: Ṭaybeh is "often described as" the last entirely Christian town; "Nobody rebuilt this landscape" (chapter 3) is replaced by the luminescence dating of standing terraces; "Nobody can date the terraces" is now "nobody has yet dated a terrace wall around our town"; the Syriac numbers of 778–9 are labelled as resting on an earlier report.
+- Chapter 6, the Schick box, checked against Pringle I (1993), pp. 287, 293 and 295: the bishop of Karak is "said to have lived in the ninth century" (was "about 800"); the Latin cathedral is "from 1167 or 1168" (Pringle gives 1168); the bishop of 1217 is the Greek bishop at Karak whom Thietmar met; the church of St George of 1329 is the Armenian church given a Bible by Leo IV; Shawbak in 1596 is five Christian households beside sixty-five Muslim (the jizya wording was unsourced).
+- Chapter 6: "thirteen kilometres" from Jerusalem is now "fourteen", the distance measured in chapter 3.
+- Israeli authors cited in these chapters are labelled in their notes as cited for context.
+- Report: /mnt/project-files/history/editorial/ch1_6_notes_v133_report.md.
+
 ## v130 — chapters 9 and 7 in one voice (29 Nov 2026)
 
 Chapter 9 (the Ottoman town) and chapter 7 (Karak and the road) are retold in one voice by the chapter 12 method. No facts were dropped. Every story paragraph now carries a note with its source and page, and the notes were checked against the shelf texts where we hold them. Nothing in chapters 8, 10, 11 or 12 changed except note numbers.
