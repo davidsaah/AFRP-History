@@ -5244,6 +5244,7 @@ html = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
         '<style>' + CSS + '</style></head><body>' + ''.join(html_parts) + '</body></html>')
 
 html = modern.finish(html)   # v83
+import family_index; html = family_index.apply(html); print("family index:", family_index.apply.counts)   # v135.1: "Families in this chapter" (src/family_index.py)
 from restyle import restyle
 html = restyle(html)
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
