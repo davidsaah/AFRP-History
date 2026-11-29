@@ -202,7 +202,7 @@ def _P(text, note=None):
 
 ADD70 = {
  'The highlands fill up': [lambda: _P(
-  "<b>Khirbet Raddana, a closer look.</b> The village on the edge of our town was lived in only in these two centuries. It had clusters of pillared houses, cisterns and terraces, and a jar handle from it carries one of the early alphabetic inscriptions of the hill country. It was dug in a hurry from 1969 to 1974, in its excavator’s words “before the encroachments of modern civilization destroyed or covered the ancient remains.” Today it is almost wholly built over{n}.",
+  "Khirbet Raddana, the village on the edge of our town, was lived in only in these two centuries. It had clusters of pillared houses, cisterns and terraces, and a jar handle from it carries one of the early alphabetic inscriptions of the hill country. It was dug in a hurry from 1969 to 1974, in its excavator’s words “before the encroachments of modern civilization destroyed or covered the ancient remains.” Today it is almost wholly built over{n}.",
   "Joseph Callaway, the excavator, in his 1983 account of the dig, for the quotation; he dated the village to about 1200–1050 BC. The summary of the finds follows Klaus Koenen, “Khirbet Raddana,” <i>Das wissenschaftliche Bibellexikon</i> (2014). Both were read online and want a check against the printed reports.")],
  '“A city called Ephraim”': [lambda: _P(
   "One caution about the old witnesses. Eusebius, about AD 300, lists a village Aphra “five miles to the east” of Bethel, which fits Ṭaybeh. He is also reported to place an Ephraim twenty Roman miles north of Jerusalem, which is too far for it. The Madaba map takes its caption from Eusebius, so the map and Eusebius are one tradition, not two witnesses{n}.",
@@ -631,15 +631,13 @@ ent('—', 'scripture', 'shared', 'Adam and Eve',
  f"""
 <p>First, it helps to know what kind of claim a line like this is. In the Middle Ages, peoples on
 three continents traced their descent back to a universal ancestor. The House of Wessex traced theirs
-to Woden and then to Noah, the Irish kings to Míl, and the Georgian kings, through Kartlos, to Noah’s son Japheth{c('<i>The Anglo-Saxon Chronicle</i>, s.a. 855, the genealogy of Æthelwulf; the Irish Milesian genealogies; the Georgian royal genealogies from Kartlos.')}.</p>
-<p>A line like this says that a family <b>belongs to the human story</b>. It is not a chain of
-checked fathers, and it would be a mistake to read it as one and then find it wanting.</p>
+to Woden and then to Noah, the Irish kings to Míl, and the Georgian kings, through Kartlos, to Noah’s son Japheth{c('<i>The Anglo-Saxon Chronicle</i>, s.a. 855, the genealogy of Æthelwulf; the Irish Milesian genealogies; the Georgian royal genealogies from Kartlos.')}. A line like this says that a family <b>belongs to the human story</b>. It is not a chain of
+checked fathers, and it would be a mistake to read it as one and then find it wanting{c('Our reading of what a line to a universal ancestor is for, set beside the Wessex, Irish and Georgian genealogies.')}.</p>
 <p>Our family has its own guide to the line:
 <b>John Aziz Mogannam’s chart of thirty-six named generations</b>, from Adam to Rāshid, in Arabic
 and English. John is one of the two of us writing this history, and the chart is his own earlier
 work. We do not treat it as a source. Instead we build the line from the texts and documents
-themselves: Genesis, the Arabic genealogists, Procopius and the Ottoman registers.</p>
-<p>The chart is printed in the appendix for what it is: our family’s own working guide, and a very
+themselves: Genesis, the Arabic genealogists, Procopius and the Ottoman registers. The chart is printed in the appendix for what it is: our family’s own working guide, and a very
 good one, which the sources are allowed to correct{c('John Aziz Mogannam, chart of thirty-six named generations, Adam and Eve to Rāshid, in Arabic and English; the deep lineage compiled after al-Suwaydī, <i>Sabāʾik al-dhahab</i>, and Wüstenfeld’s tables, both in the family library. Printed in full in the appendix to this book, with the points at which it diverges from the sources. <b>Its compiler is a co-author of this book. Where the sources correct it, we say so in our own voice.</b>')}. Where the two differ, we show the
 difference and do not smooth it over.</p>
 <p>One text is still a key to everything: <b>ʿAzīz Shāhīn’s history of 1982</b>{c('ʿAzīz Shāhīn, <span class="ar">كشف النقاب عن تاريخ رام الله والأنساب</span> (1982), [6], 807 and 77 pp. (894 page images in the Birzeit scan), OCR’d in full for this project; the English edition read complete. '+D('1982_Shahin_Kashf_al-Niqab_OCR_TEXT.txt')+'.')}. It is a
@@ -649,7 +647,7 @@ line by line. Where Shāhīn and the chart each carry an entry on their own, it 
 <span class="w2 sh">ONE TRADITION</span> instead.</p>"""),
 
 ent('—', 'scripture', False, 'The three Bibles and the date of creation',
- 'They differ by as much as <b>1,366 years</b>. From creation to Abraham is 1,948 years in the Masoretic text (the standard Hebrew Bible), 3,314 in the Septuagint (the ancient Greek translation) and 2,249 in the Samaritan (the Samaritans’ own books of Moses).',
+ 'They differ by as much as <b>1,366 years</b>. From creation to Abraham is 1,948 years in the Masoretic text (the standard Hebrew Bible), 3,314 in the Septuagint (the ancient Greek translation) and 2,249 in the Samaritan (the Samaritans’ own books of Moses)' + c('Genesis 5 and 11:10–26 in the three texts. The totals are our own sums of each father’s age at the birth of the next named son, counting the two years from the Flood to Arpachshad (Genesis 11:10). The Septuagint total takes Methuselah at 167 and Nahor at 79, and counts Kainan; its manuscripts differ on some of these ages, so its total varies between copies. The gap, 3,314 less 1,948, is our subtraction.') + '.',
  f"""
 {fig(R.fig_chron(),'A line to Adam implies a date for Adam',
  'The three surviving forms of the Old Testament give systematically different ages for the patriarchs. Which text you follow depends on your church, and our family, as a Rūm Orthodox house, follows the Septuagint.',
@@ -666,7 +664,7 @@ ent('—', 'scripture', False, 'Joktan’s thirteen sons and their homeland',
 {fig(F4.fig_branch(),'The branch at ʿĀbir — where this line leaves Abraham’s',
  'Genesis 10:25 gives ʿĀbir (Eber) two sons and says so in a pun: <i>Peleg</i>, “because in his days the earth was divided” — <i>niplegāh</i>, from the same root as the name. Peleg’s line runs on through Reu, Serug, Nahor and Terah to <b>Abraham</b>, and from Abraham through Isaac, Jacob, Levi, Kohath and Amram to <b>Moses</b>. Joktan’s line is ours. <b>The two branches part three generations after the Flood — four in the Septuagint, which inserts Kainan — and six generations before Abraham</b>. So if we ask “where do we split from Abraham?”, the answer is that we never joined him. We share Noah, Shem and ʿĀbir with that line, and part company at ʿĀbir’s two sons.',
  'Genesis 5; 10:21–29; 11:10–26; Exodus 6:16–20. The Septuagint reading of Genesis 11:12–13 and Luke 3:36 for Kainan.')}
-<p><b>Where Moses sits.</b> Counting inclusively, Moses is the seventh name from Abraham: Abraham,
+<p>Counting inclusively, Moses is the seventh name from Abraham: Abraham,
 Isaac, Jacob, Levi, Kohath, Amram, Moses. He stands on the far branch, not on ours{c('Genesis 11:26 for Abraham; Exodus 6:16–20 for Levi, Kohath, Amram and Moses; the same line at Numbers 26:57–59 and 1 Chronicles 6:1–3.')}.</p>
 <p>That short chain is a known puzzle inside the text. The three generations from Levi to Moses,
 Kohath and Amram between them, cannot span the four hundred and thirty years the same book gives to the stay in Egypt. The usual explanation is that the
@@ -676,9 +674,9 @@ either.</p>
 <p>There is also a difference worth showing. The family chart counts <b>thirteen</b> names from Adam
 to ʿĀbir. Genesis in the Masoretic text gives fourteen. The Septuagint gives fifteen, adding Kainan
 between Arpachshad and Shelah, and Luke follows the Septuagint{c('Masoretic Genesis 5:3–32 and 11:10–14 give fourteen names from Adam to Eber. The Septuagint inserts Kainan at Genesis 11:12–13, and again at LXX Genesis 10:24 and LXX 1 Chronicles 1:18; Jubilees 8:1–5 has him too. Luke 3:36 follows the Septuagint, though the name is absent from Codex Bezae. Fourteen names in the Masoretic text against fifteen in the Septuagint.')}.</p>
-<p>The difference is one or two names in a list nobody can check, and it changes nothing that matters
+ The difference is one or two names in a list nobody can check, and it changes nothing that matters
 here. We show it because a chart our family uses as a guide should be measured against the text it
-comes from, not the other way round.</p>"""),
+comes from, not the other way round{c('Our reading. The counts are those of the note before: thirteen in the chart, fourteen in the Masoretic text, fifteen in the Septuagint.')}.</p>"""),
 
 
 sect('What the ground says', 'The other account of how this started — and it begins in this governorate')
@@ -698,17 +696,15 @@ Palestinian place-name{c('Alexis Mallon, “Quelques stations préhistoriques de
 <p>The Natufians are often called the first settled people in the world. That is more than the
 evidence carries. Brush huts with prepared floors and bedding at Ohalo II, on the Sea of Galilee, are
 some eight thousand years older, and scholars still argue over how settled the Natufians really
-were{c('Chronology after L. Grosman, “The Natufian Chronological Scheme — New Insights and their Implications,” in Bar-Yosef &amp; Valla (eds), <i>Natufian Foragers in the Levant</i> (2013), 622–37: roughly 13,050–9,550 cal BC, conventionally split into an Early and a Late phase — though T. Richter et al., <i>Scientific Reports</i> 7 (2017), 17025, show the two overlap. For the earlier huts: D. Nadel et al., “Stone Age hut in Israel yields world’s oldest evidence of bedding,” <i>PNAS</i> 101:17 (2004), 6821–26. For the sceptical case on sedentism: Brian Boyd, “On ‘sedentism’ in the Later Epipalaeolithic (Natufian) Levant,” <i>World Archaeology</i> 38:2 (2006), 164–78.')}.</p>
-<p>What we can say is narrower, and still remarkable. <b>They were the first here to build in stone
+were{c('Chronology after L. Grosman, “The Natufian Chronological Scheme — New Insights and their Implications,” in Bar-Yosef &amp; Valla (eds), <i>Natufian Foragers in the Levant</i> (2013), 622–37: roughly 13,050–9,550 cal BC, conventionally split into an Early and a Late phase — though T. Richter et al., <i>Scientific Reports</i> 7 (2017), 17025, show the two overlap. For the earlier huts: D. Nadel et al., “Stone Age hut in Israel yields world’s oldest evidence of bedding,” <i>PNAS</i> 101:17 (2004), 6821–26. For the sceptical case on sedentism: Brian Boyd, “On ‘sedentism’ in the Later Epipalaeolithic (Natufian) Levant,” <i>World Archaeology</i> 38:2 (2006), 164–78.')}. What we can say is narrower, and still remarkable. <b>They were the first here to build in stone
 as a matter of course</b>, and the first to keep base camps lived in through much or all of the year,
 before farming began.</p>
 <p>The best single clue is not a building at all. The house mouse pushes out its wild cousin only
 where people stay put long enough to feed it, and <b>the house mouse appears at Natufian
-sites</b>{c('L. Weissbrod, F. B. Marshall, F. R. Valla, H. Khalaily, G. Bar-Oz, J.-C. Auffray, J.-D. Vigne &amp; T. Cucchi, “Origins of house mice in ecological niches created by settled hunter-gatherers in the Levant 15,000 y ago,” <i>PNAS</i> 114:16 (2017), 4099–4104. Cited here as strong but not unchallenged; it drew a published comment and reply in the same journal.')}.</p>
+sites</b>{c('L. Weissbrod, F. B. Marshall, F. R. Valla, H. Khalaily, G. Bar-Oz, J.-C. Auffray, J.-D. Vigne &amp; T. Cucchi, “Origins of house mice in ecological niches created by settled hunter-gatherers in the Levant 15,000 y ago,” <i>PNAS</i> 114:16 (2017), 4099–4104. Cited here as strong but not unchallenged; it drew a published comment and reply in the same journal. Several of its authors are Israeli; cited for context.')}.</p>
 <p>Below the Natufian floor of the same cave lay something older still. Garrod found a single tooth
 in the Mousterian layer beneath, the layer of the Neanderthal-age stone tools. It is a child’s
-<b>permanent</b> lower first molar, from someone about seven to twelve years old.</p>
-<p>In 2021 a fresh study by micro-CT scan identified the tooth as <b>Neanderthal, the southernmost
+<b>permanent</b> lower first molar, from someone about seven to twelve years old. In 2021 a fresh study by micro-CT scan identified the tooth as <b>Neanderthal, the southernmost
 Neanderthal yet securely identified</b>. On the excavators’ reading, which is disputed, it was found
 with Nubian Levallois stone-working, a technique once treated as a mark of
 <i>Homo sapiens</i>{c('J. Blinkhorn, C. Zanolli, T. Compton, H. S. Groucutt, E. M. L. Scerri, L. Crété, C. Stringer, M. D. Petraglia &amp; S. Blockley, “Nubian Levallois technology associated with southernmost Neanderthals,” <i>Scientific Reports</i> 11 (2021), 2869, DOI 10.1038/s41598-021-82257-6. The specimen is NHMUK PA EM 3869, a lower right first molar of a child from Layer D; it should not be confused with the Natufian burials Garrod found in Layer B above it, and there is still no direct chronometric date on Layer D. <b>The Nubian association was rebutted the following year in the same journal</b> — Hallinan, Barzilai, Bicho, Cascalheira, Demidenko, Goder-Goldberger, Hovers, Marks, Oron &amp; Rose, “No direct evidence for the presence of Nubian Levallois technology and its association with Neanderthals at Shukbah Cave,” <i>Scientific Reports</i> 12 (2022), DOI 10.1038/s41598-022-05072-7 — on the grounds that Layer D is a brecciated palimpsest that cannot be treated as one undisturbed deposit. <b>The tooth is Neanderthal. What it was found with is still argued.</b>')}. The cave is eighteen kilometres from Ramallah, in our own governorate,
@@ -722,30 +718,27 @@ continuously inhabited town in the world”. The tell has known
 gaps. There are several centuries between the Pre-Pottery Neolithic A and B
 (the early farming ages before pottery), more in the Pottery Neolithic, abandonment around 1950 BC,
 and near-abandonment after the Iron Age. The modern town also sits <i>beside</i> the mound, not on
-it.</p>
-<p>Nor is it safely the oldest walled town. <b>The round towers at Tell Qaramel in northern Syria are
+it. Nor is it safely the oldest walled town. <b>The round towers at Tell Qaramel in northern Syria are
 some two thousand years older</b>, and Jericho’s wall has never been traced around the whole
 settlement{c('On the occupation gaps and the making of the “oldest city” claim, see Rachael Sparks, Bill Finlayson, Bart Wagemakers &amp; Josef Briffa (eds), <i>Digging Up Jericho: Past, Present and Future</i> (Oxford: Archaeopress, 2020) — the best single volume on the evidence and its historiography. For the older towers: R. F. Mazurowski &amp; Y. Kanjou (eds), <i>Tell Qaramel 1999–2007</i> (Warsaw: PCMA, 2012), with radiocarbon in Mazurowski et al., <i>Radiocarbon</i> 51:2 (2009), 771–81: the earliest tower c. 10,900–9,670 cal BC.')}.</p>
 <p>UNESCO inscribed the site in 2023 under the State of Palestine. It calls Jericho a sizeable
 permanent settlement and ties it to the shift to a settled way of life. <b>We follow UNESCO’s
 wording</b>, not the tourist one{c('UNESCO World Heritage List no. 1687, “Ancient Jericho/Tell es-Sultan,” inscribed 2023 at the extended 45th session of the World Heritage Committee, Riyadh, under the State of Palestine, on criteria (iii) and (iv). The statement of Outstanding Universal Value describes deposits “dating back to about 10,500 BC” and a “sizeable permanent settlement.” <a href="https://whc.unesco.org/en/list/1687/">whc.unesco.org/en/list/1687</a>.')}.</p>
 <p>What the tower was for is still unresolved. Kathleen Kenyon, who found it in 1952, read the tower
-and wall as fortification. Ofer Bar-Yosef argued they were defences against floods and mudflows.</p>
-<p>Bar-Yosef made the strongest single point in the debate. <b>There is no evidence of burnt
+and wall as fortification. Ofer Bar-Yosef argued they were defences against floods and mudflows. Bar-Yosef made the strongest single point in the debate. <b>There is no evidence of burnt
 settlements, mass casualties or comparable fortifications anywhere in the Levant before the sixth
 millennium BC</b>, some three thousand years later. Anyone who reads the tower as a defence has to
 explain that absence. Others have read the tower as a monument of political power over a prime
-spring, or as a solstice marker{c('Kenyon &amp; Holland (1981) for the defensive reading; Ofer Bar-Yosef, “The Walls of Jericho: An Alternative Interpretation,” <i>Current Anthropology</i> 27:2 (1986), 157–62, for flood defence and the absence-of-warfare argument; Danny Naveh, “PPNA Jericho: A Socio-Political Perspective,” <i>Cambridge Archaeological Journal</i> 13:1 (2003), 83–96; Ran Barkai &amp; Roy Liran, “Midsummer Sunset at Neolithic Jericho,” <i>Time and Mind</i> 1:3 (2008), 273–83.')}. No explanation is agreed, and we set out the disagreement
+spring, or as a solstice marker{c('Kenyon &amp; Holland (1981) for the defensive reading; Ofer Bar-Yosef (an Israeli author, as are Naveh, Barkai and Liran; cited for context), “The Walls of Jericho: An Alternative Interpretation,” <i>Current Anthropology</i> 27:2 (1986), 157–62, for flood defence and the absence-of-warfare argument; Danny Naveh, “PPNA Jericho: A Socio-Political Perspective,” <i>Cambridge Archaeological Journal</i> 13:1 (2003), 83–96; Ran Barkai &amp; Roy Liran, “Midsummer Sunset at Neolithic Jericho,” <i>Time and Mind</i> 1:3 (2008), 273–83.')}. No explanation is agreed, and we set out the disagreement
 rather than pick a side.</p>
 <p>One caution on dates. The figure “8000 BC”, still common in books, is an <b>uncalibrated</b>
 radiocarbon date from Kenyon’s samples, that is, one not yet corrected against the known record of
 the past. Calibrated, the Pre-Pottery Neolithic A at Tell es-Sultan runs roughly 9700/9600 to
 8600/8500 BC, and the tower is about eleven thousand years old, around 9000 BC. We use the calibrated
-figures throughout.</p>
+figures throughout{c('Ofer Bar-Yosef, “The Walls of Jericho: An Alternative Interpretation,” <i>Current Anthropology</i> 27:2 (1986), 157–62, Table 1: the tower’s radiocarbon date is 8300 ± 200 BC (BM-105), which “may mean around 8000 B.C. as estimated by Kenyon”; read online (dash.harvard.edu, 29 November 2026). Lorenzo Nigro, “Tell es-Sultan 2015: A Pilot Project for Archaeology in Palestine,” <i>Near Eastern Archaeology</i> 79:1 (2016), Table 1, gives the Pre-Pottery Neolithic A as 8500/8300–7500 BC on the same radiocarbon scale; read online (iris.uniroma1.it, 29 November 2026). The calibrated range, 9700/9600 to 8600/8500 BC, is the one in general use; we have not found it printed for this site in a page we have read, and it rests on the earlier notes to this entry.')}.</p>
 <p>Who did the digging matters too. Every excavator named so far is European or Israeli, and Jericho
 is usually told only through them. That is not how the mound has actually been dug for
-the last thirty years.</p>
-<p>Since <b>1997</b> Tell es-Sultan has been dug by a joint expedition of the Palestinian Department
+the last thirty years. Since <b>1997</b> Tell es-Sultan has been dug by a joint expedition of the Palestinian Department
 of Antiquities and Cultural Heritage, under the Ministry of Tourism and Antiquities, and Rome «La
 Sapienza». It is directed by Hamdan Taha and Lorenzo Nigro, with Nicolò Marchetti in the early
 seasons. The work is still running, and Lorenzo Nigro and Jehad Yasine have published an interim
@@ -753,11 +746,10 @@ report on the Bronze and Iron Age towns, covering the seasons of 2019–2023{c('
 <p>It is their work, not Kenyon’s, that now describes the <i>town</i> around the tower. By
 <b>Early Bronze II, about 3000–2700 BC</b>, it had an urban plan and a massive system of
 fortification. A double city wall has been traced at the southern and south-western edges of the
-mound. Early Bronze III saw a society centred on a palace, and later settlement spread outside the
-Middle Bronze wall.</p>
+mound. Early Bronze III saw a society centred on a palace, and, by the expedition’s later reports, settlement spread outside the
+Middle Bronze wall{c('Lorenzo Nigro, “Tell es-Sultan/ancient Jericho in the Early Bronze Age II–III,” Sapienza research catalogue (research.uniroma1.it/node/26833, read 29 November 2026): “the organisation of the urban layout and the erection of a massive fortification system during the Early Bronze II” and “the emergence of a palatial society in the following Early Bronze III.” Nigro (2016), as above, for Early Bronze II “3000–2700 b.c.e.”, the double fortification wall at the south-western corner (which he dates to Early Bronze III) and Palace G (Early Bronze IIIB, 2500–2350 BC). Settlement outside the Middle Bronze wall rests on the earlier notes; we did not find it in the pages we read.')}.</p>
 <p>The file on which UNESCO inscribed the site in 2023 <b>was prepared by a Palestinian team</b>
-under that same ministry{c('Hamdan Taha, “Tell es-Sultan, Ancient Jericho,” <i>This Week in Palestine</i>: “Following the transfer of authority to the Palestinian Authority in 1994, the Palestinian Department of Antiquities, working jointly with La Sapienza University of Rome, resumed the work at Tell es-Sultan,” and the nomination file was “being prepared by a team of experts under the auspices of the Ministry of Tourism and Antiquities.” Inscribed 2023 as World Heritage no. 1687, under the State of Palestine.')}.</p>
-<p>The tower is still Kenyon’s find, and what it was for is still unresolved. But the town around it
+under that same ministry{c('Hamdan Taha, “Tell es-Sultan, Ancient Jericho,” <i>This Week in Palestine</i>: “Following the transfer of authority to the Palestinian Authority in 1994, the Palestinian Department of Antiquities, working jointly with La Sapienza University of Rome, resumed the work at Tell es-Sultan,” and the nomination file was “being prepared by a team of experts under the auspices of the Ministry of Tourism and Antiquities.” Inscribed 2023 as World Heritage no. 1687, under the State of Palestine.')}. The tower is still Kenyon’s find, and what it was for is still unresolved. But the town around it
 has been dug again, dated again and published by the people whose town it is, and we cite them
 for it.</p>
 {FIX('Jericho told entirely through Sellin and Watzinger, Garstang, Kenyon and Bar-Yosef — every excavator named in the entry European or Israeli.',
@@ -765,7 +757,7 @@ for it.</p>
         'Not a factual correction but a correction of attribution, and the book’s own standard requires it: <i>Palestinian and Arab scholarship is cited as the source, and the foreign partner as the route.</i> The Neolithic tower remains Kenyon’s discovery and is still credited to her; what changes is that the Bronze Age town, the fortifications and the site’s present interpretation are credited to the expedition that produced them.')}"""),
 
 ent('the whole of it', 'attested', False, 'What this land is made of',
- 'Before the story starts moving, here is one picture of the whole of it. It shows <b>fifteen thousand years of people living on this ridge and around it</b>, drawn as a cut through a tell, a mound built up from layer upon layer of settlement. Our own family walks in at the third layer from the top.',
+ 'Before the story starts moving, here is one picture of the whole of it. It shows <b>fifteen thousand years of people living on this ridge and around it</b>, drawn as a cut through a tell, a mound built up from layer upon layer of settlement. Our own family walks in at the third layer from the top' + c('The figure below is our own drawing. Each of its layers rests on the entries that carry the sources: Shuqba, Jericho and the first villages in this chapter, and the later layers in the chapters after it. The fifteen thousand years run from the Natufians, about 13,000 BC, to the present.') + '.',
  fig(F4.fig_layers(),'The land, drawn as a tell — fifteen thousand years of layering',
   'Read it from the bottom up, the way a section is dug. <b>Nothing in this column replaces the layer beneath it.</b> Arrivals are absorbed; only the Franks, in the thin purple band, come and go again. Our family arrives in the Ottoman layer, three from the top, into a land that had already been lived in continuously for more than eleven thousand years. <i>The layers are drawn thick enough to read, not to scale in time; every date in the column is calibrated and sourced in the entries around this figure.</i>',
   'Our own entries throughout: the deep layers from the entries that follow in this chapter, the later ones from the chapters after it.')),
@@ -792,15 +784,14 @@ begun about 256 BC, are still running today{c('UNESCO World Heritage List no. 10
 terms: <i>“There was for Sabaʾ, in their dwelling-place, a sign: two gardens, on the right hand and
 on the left”</i>{c('Qurʾān 34 (Sūrat Sabaʾ):15. The chapter takes its name from the kingdom.')}.</p>
 <p>So the pieces fit together. Genesis puts Joktan’s sons in this country. Arab tradition knows
-Joktan as Qaḥṭān, father of the southern Arabs, and counts the Azd among his descendants: Qaḥṭān’s son is Yaʿrub, Yaʿrub’s grandson is Sabaʾ, and six generations below Sabaʾ comes al-Azd (al-Azd son of al-Ghawth son of Nabt son of Mālik son of Zayd son of Kahlān son of Sabaʾ son of Yashjub son of Yaʿrub son of Qaḥṭān, as Ḥaddādīn, <i>Dawlat al-Ghasāsina</i> (2024), p. 9, gives it). The Qurʾān describes its
+Joktan as Qaḥṭān, father of the southern Arabs, and counts the Azd among his descendants: Qaḥṭān’s son is Yaʿrub, Yaʿrub’s grandson is Sabaʾ, and six generations below Sabaʾ comes al-Azd (al-Azd son of al-Ghawth son of Nabt son of Mālik son of Zayd son of Kahlān son of Sabaʾ son of Yashjub son of Yaʿrub son of Qaḥṭān, as Ḥaddādīn, <i>Dawlat al-Ghasāsina</i> (2024), p. 9, gives it){c('Ḥaddādīn (2024), printed p. 9: “al-Azd ibn al-Ghawth ibn Nabt ibn Malik ibn Zayd ibn Kahlan ibn Saba’ ibn Yashjub ibn Ya’rub ibn Qahtan,” with the Arabic beside it. Genesis 10:25–29 for Joktan’s sons and Qurʾān 34:15 for the gardens, as cited above. That Arab tradition knows Joktan as Qaḥṭān is the genealogists’ own equation, which we print as theirs.')}. The Qurʾān describes its
 gardens. <b>Our family’s 1953 manuscript dates the dam’s monumental phase to the seventh century
 BC</b>, and the inscriptions put the dam’s first works in that period.</p>
 <p>Three cautions belong here. Genesis says nothing at all about a dam: it is a witness to the
 <i>country</i>, not to the structure. And a 1953 Arabic manuscript that gives a date as “the 7th
 century B.C.” is far more likely to be repeating published European scholarship on Maʾrib than
 remembering anything. <b>It is the one-tradition problem in small, and it applies to our family’s own
-text.</b></p>
-<p>The men who surveyed the oasis do not all give the same date. Ueli Brunner puts the first
+text.</b>{c('Our reading.')} The men who surveyed the oasis do not all give the same date. Ueli Brunner puts the first
 continuous Great Dam in the sixth century BC, and flood irrigation at the Wadi Dhana as far back as the
 third millennium BC{c('Brunner (2014): the Sabaeans closed the wadi with one continuous barrier in the sixth century BC, “the hour of birth of the Great Dam,” where irrigation had begun in the third millennium BC, and the design held for about a thousand years. Kohler (1994) gives about 600 BC. Earlier printings of this book put the first dam-building at 1750–1700 BC; no specialist source we have read gives that date.')}. So “as early as the 7th century B.C.” is close for the
 dam, and late by two thousand years about the site.</p>[[C11]]"""),
@@ -810,17 +801,16 @@ CH(2)
 sect('What the ground says', 'The first people of this land, and the layers they left')
 ent('about 3500–2400 BC', 'attested', False, 'The first villages of this district',
  f"""These are not general claims about “the region”. They are <b>named, excavated and dated sites within a few kilometres of our town</b>. Tell en-Naṣba, on the edge of al-Bīra and about two kilometres from the centre of Ramallah, was a village of about 3500–3300 BC, in the Late Chalcolithic (the Copper Age) and Early Bronze I{c('Tell en-Naṣba, identified with biblical Mizpah, on the edge of al-Bīra. Excavated in five seasons, 1926–1935, by William Frederic Badè for the Pacific School of Religion. The Late Chalcolithic / Early Bronze I village is Stratum 5, c. 3500–3300 BC, after which the site was long abandoned.')}. et-Tell, five kilometres east, was an Early Bronze town lived in from 3200 to 2400 BC{c('et-Tell, generally identified with biblical Ai, 5.3 km east of Ramallah. Excavated by John Garstang (1928), Judith Marquet-Krause (1933–35), Joseph Callaway (1964–70) and Hani Nur el-Din (2005–07). Occupation runs from Early Bronze I through Early Bronze III, c. 3200–2400 BC.')}. ʿAin Samiya, fifteen and a half kilometres north-east, holds a cemetery of shaft tombs from the Intermediate Bronze Age, the time between the Early and Middle Bronze Ages, 2300–2000 BC. The famous ʿAin Samiya goblet came from it{c('ʿAin Samiya and the neighbouring Dhahr Mirzbaneh, east of Kafr Malik. <b>The distance is now checked:</b> the spring and valley of ʿAin Samiya lie at about 31.988° N, 35.333° E (Palestine grid 181/155), some 15.5 km in a straight line north-east of al-Manāra square in Ramallah (31.904° N, 35.203° E). The site: Intermediate Bronze Age (Early Bronze IV) shaft-tomb cemeteries, c. 2300–2000 BC. Paul Lapp excavated Dhahr Mirzbaneh in 1963; Zvi Yeivin excavated ʿAin Samiya in 1970–71. The ʿAin Samiya goblet is an Intermediate Bronze piece, not a Chalcolithic one.')}.""",
- """
+ f"""
 <p>Two mistakes are common in local writing, and we put them right here. ʿAin Samiya is often
 called Chalcolithic. <b>It is Intermediate Bronze Age</b>, some fifteen hundred years later. And
 et-Tell has no Chalcolithic phase at all: its earliest settlement is Early Bronze I, about
-3200 BC.</p>
-<p>We name these places for a simple reason. When we say the people of these hills were never
+3200 BC. We name these places for a simple reason. When we say the people of these hills were never
 replaced, we are not arguing from a general theory about the Levant. <b>We are speaking of ground you
-can walk to from Ramallah in an afternoon</b>, ground that has been dug, dated and published.</p>"""),
+can walk to from Ramallah in an afternoon</b>, ground that has been dug, dated and published{c('For ʿAin Samiya, Yeivin’s excavation of 1970–71 and Lapp’s at Dhahr Mirzbaneh, Intermediate Bronze Age, about 2300–2000 BC; for et-Tell, the excavations of Marquet-Krause and Callaway, from Early Bronze I. Both as cited for the opening of this entry. The second half of the paragraph is our reading.')}.</p>"""),
 
 ent('about 1500 BC', 'attested', False, 'The Canaanite population of these highlands',
- f"""Everything that comes later is added to this people. <b>Lebanese today draw more than ninety per cent of their ancestry from the Bronze Age Canaanite population.</b> People of the southern Levant today, our town among them by inference, carry a large Bronze Age share of the same kind, alongside later mixing{c('Haber et al., “Continuity and Admixture in the Last Five Millennia of Levantine History,” <i>AJHG</i> 101:2 (2017), 274–82 — the >90% figure is measured for <b>present-day Lebanese</b> against Bronze Age Sidon, and it does not stand for “Levantine ancestry” in general. For the southern Levant: Agranat-Tamir et al., <i>Cell</i> 181:5 (2020), 1146–57.')}.""",
+ f"""Everything that comes later is added to this people. <b>Lebanese today draw more than ninety per cent of their ancestry from the Bronze Age Canaanite population.</b> People of the southern Levant today, our town among them by inference, carry a large Bronze Age share of the same kind, alongside later mixing{c('Haber et al., “Continuity and Admixture in the Last Five Millennia of Levantine History,” <i>AJHG</i> 101:2 (2017), 274–82 — the >90% figure is measured for <b>present-day Lebanese</b> against Bronze Age Sidon, and it does not stand for “Levantine ancestry” in general. For the southern Levant: Agranat-Tamir et al. (Israeli lead authors; cited for context), <i>Cell</i> 181:5 (2020), 1146–57.')}.""",
  f"""
 {fig(F.fig_confluence(),'How a people is made',
  'Ten arrivals and one people. Each bar begins when that group enters the record and fades into the common green as it is absorbed. Only the Samaritans keep their own colour to the present; only the Franks stop. Our family’s own stream — Arabs, and Ghassān — is the ninth bar. It was absorbed like the rest, and that is our whole story in one picture.',
@@ -829,14 +819,13 @@ ent('about 1500 BC', 'attested', False, 'The Canaanite population of these highl
 The Philistines, as Chapter 2 shows, are the case that can be measured.{c('Feldman et al., “Ancient DNA sheds light on the genetic origins of early Iron Age Philistines,” <i>Science Advances</i> 5:7 (2019), eaax0061.')}</p>
 <p>They were not driven out. They married their neighbours. The Idumaeans were absorbed by AD 70.
 The Nabataeans’ kingdom became a Roman province in 106 while its people stayed put. <b>The country
-turned Christian, then largely Muslim, by conversion and not by replacement</b>{c('Michael Ehrlich, <i>The Islamization of the Holy Land, 634–1800</i> (Arc Humanities, 2022); Milka Levy-Rubin on Arabization versus Islamization.')}.</p>
+turned Christian, then largely Muslim, by conversion and not by replacement</b>{c('Michael Ehrlich, <i>The Islamization of the Holy Land, 634–1800</i> (Arc Humanities, 2022); Milka Levy-Rubin on Arabization versus Islamization. Both are Israeli authors, cited for context.')}.</p>
 <p>The Samaritans, who never merged, are still on Mount Gerizim, a living point of comparison. The
 Franks, who really did leave, prove the rule by breaking it. <b>They left a trace in the DNA, and
-even that trace faded</b>{c('Haber et al., “A Transient Pulse of Genetic Admixture from the Crusaders in the Near East,” <i>AJHG</i> 104:5 (2019): “present-day populations derive most of their ancestry from local people who preceded the Crusades.”')}.</p>
-<p>So a Christian family claiming descent through Ghassān from Yemen, a Muslim family in the next
+even that trace faded</b>{c('Haber et al., “A Transient Pulse of Genetic Admixture from the Crusaders in the Near East,” <i>AJHG</i> 104:5 (2019): “present-day populations derive most of their ancestry from local people who preceded the Crusades.”')}. So a Christian family claiming descent through Ghassān from Yemen, a Muslim family in the next
 village claiming the Ḥijāz, and the Samaritans of Nablus claiming to have gone nowhere are not making
 rival claims. <b>They are describing different arrivals into the same people.</b> Our own family’s
-arrival is the ninth bar in the chart.</p>"""),
+arrival is the ninth bar in the chart{c('Our reading. That the families of the district descend from one people is what the studies cited above show in general; none has sampled Ramallah’s own families.')}.</p>"""),
 
 ent('nobody can date it, and it is still in use', 'attested', False,
     'The terraces and their stone towers',
@@ -853,24 +842,21 @@ watchtowers over some three thousand dunums</b>{c('Salah Hussein Al-Houdalieh &a
  'A hillside above Ramallah drawn in section. Every riser is a dry-stone wall; every tread is a field; the small domed hut on the third terrace is one of the hundred and sixty-seven. The cutaway shows how the roof closes — each course of stone oversailing the one below until the last two meet, with nothing binding them. <b>The strip along the bottom is the year:</b> the tower is occupied for grain in May and June, for figs and grapes from July to September, and for the olives in October and November.',
  'Al-Houdalieh &amp; Ghadban, <i>International Journal of Architectural Heritage</i> 7:5 (2013), 509–35, for the count and the survey; Ghadban (2012, 2015) for the construction and the seasons.')}
 <p>The roofs of the huts are corbelled. Each course of stone juts out a little over the one below,
-until the last two meet at the top, with nothing binding them.</p>
-<p><b>Nobody can date the terraces.</b> Corbelled dry-stone building is old in this region, probably
-Early Bronze Age in origin. But a terrace wall is not a monument. It is a machine, and a machine in
-use gets repaired.</p>
-<p>The stone that fell out last winter went back in this spring, and the stone beside it may have
+until the last two meet at the top, with nothing binding them. Corbelled dry-stone building is old in this region, probably
+Early Bronze Age in origin. But nobody has yet dated a terrace wall around our town. A terrace wall is not a monument. It is a machine, and a machine in
+use gets repaired. The stone that fell out last winter went back in this spring, and the stone beside it may have
 been set by a Canaanite. A wall that has never been allowed to fall down has no layers to date. The
 survey says so plainly: there is no concrete evidence for when the dry-stone structures of Palestine
 first appeared{c('Ghadban (2015), 37 and 39: corbelled structures “originated mainly in the Near East of the Mediterranean Basin probably at the beginning of the Early Bronze Age,” but there is “no concrete evidence regarding when exactly the dry-stone structures first appeared” in Palestine. <b>This book therefore gives the terraces no date at all rather than an invented one.</b>')}.</p>
 <p>What we can date is the work, because the work follows the seasons and has not changed. The tower
 is used when there is something in the field worth losing: the grain and early fruit in May and June,
 the figs and grapes from July through September, and the olives in October and November. <b>For seven
-months of the year, somebody from the household is sleeping out on the land.</b></p>
-<p>The huts were built together, several men to a tower, and the owner of the ground fed them while
+months of the year, somebody from the household is sleeping out on the land.</b> The huts were built together, several men to a tower, and the owner of the ground fed them while
 they built it{c('Ghadban (2015), 40 and 43, on the three harvest seasons — “early fruit and grain harvest… May and June,” “figs and grape-vines… July through September,” “olive harvesting… October and November” — and on cooperative building: “peasants would mostly collaborate in building the structures,” with the owner providing food. Also Ghadban, “The Architecture of the Palestinian Dry-Stone Hut — Al-mantarah,” <i>Journal of Comparative Cultural Studies in Architecture</i> 6 (2012), 16–25.')}.</p>
 <p>This is our district’s own technology. <b>Of everything in these early pages, it is the one thing
 our own ancestors certainly made with their hands.</b> Later, churches were built by patrons,
 registers were written by clerks, and the armies belonged to somebody else. The terraces were built by
-whoever was going to eat from them. They are still there, and people are still eating from them.</p>
+whoever was going to eat from them. They are still there, and people are still eating from them{c('Our reading. The churches, registers and armies are those of the chapters that follow.')}.</p>
 <p>They are also disappearing. Ghadban’s parallel survey of the walls themselves found roughly
 <b>eighty-seven per cent of them partly collapsed</b>. The causes are land confiscation and settlement
 expansion, the separation wall cutting farmers off from their own plots, the town spreading up its own
@@ -896,15 +882,14 @@ not complaining about an invasion. He is complaining that his neighbours are not
 the whole gang on that field is his. He is filing a labour return.</p>
 <p>This letter is not about our ridge, and we should not make it so. Shunama is Shunem, in the
 Jezreel valley, some eighty kilometres north. The ridge above Ramallah lay in the land the king of
-Jerusalem wrote about.</p>
+Jerusalem wrote about{c('Šunama of EA 365 is the biblical Shunem, as in Moran (1992), cited above; the eighty kilometres are our measure from the map. The letters of the king of Jerusalem are in the same archive and edition.')}.</p>
 <p>We quote it for a different reason. Every document in our story from here to the Ottoman registers
 is written by somebody counting other people: a mayor, a scribe, a bishop, a tax clerk. In every one
 of them, the people being counted are the same people, the ones in the field. <b>The archive names the
-mayors. The corvée is everybody else, and everybody else is our ancestors.</b></p>
-<p>Three thousand years later a qāḍī, a judge of the Islamic court in Jerusalem, will write down six
-men from the village of Ramallah who have promised to plough a hill, and he will name all six. That is
+mayors. The corvée is everybody else, and everybody else is our ancestors.</b> Three thousand years later a qāḍī, a judge of the Islamic court in Jerusalem, will write down six
+men from the village of Ramallah who have promised to farm its land, and he will name all six. That is
 the whole difference between the two ends of our story. It is not who was working, but whether anyone
-wrote down their names.</p>
+wrote down their names{c('Ḥammūdeh (2014), pp. 47–48: the record of 16 Rajab 968 (1 April 1561) names ʿAlī ibn Ḥasan, his brother ʿUmar, Aḥmad ibn Muḥammad Qarʿala, Ghunaym son of Sālim, Mūsā son of Baraka and Isḥāq son of Yaʿqūb, “all of them from the village of Ramallah,” who “swore an oath that from that day on they will develop the lands of the same village.” See chapter 7. The comparison with the Amarna letters is our reading.')}.</p>
 <p><b>What we still don’t know.</b> No terrace wall around our town has yet been dated directly. We
 don’t know what the great tower at Jericho was for: Kathleen Kenyon saw a fortress, and others see a
 work against floods, a monument of the people who held the spring, or a marker of the summer solstice.
@@ -916,7 +901,7 @@ CH(3)
 sect('What the ground says', 'Who else was on this coast and this plateau — and what became of every one of them')
 ent('about 1200 → 1000 BC', 'attested', False,
     'The highlands fill up',
- f'''Around 1200 BC the Late Bronze order of city-states came apart, and the whole region reorganised itself. In the two centuries that followed, the central hill country went from roughly <b>twenty-five settlements to roughly two hundred and fifty</b>, and from a scatter of people to something near forty-five thousand. The new villages were small, unwalled and farming, founded on hilltops nobody had bothered with before{c('The figures are from the archaeological surveys of the central hill country, summarised in Israel Finkelstein, <i>The Archaeology of the Israelite Settlement</i> (Jerusalem: Israel Exploration Society, 1988), and revisited in Finkelstein &amp; Neil Asher Silberman, <i>The Bible Unearthed</i> (New York: Free Press, 2001). For the population estimate and the ethnogenesis models, Ann E. Killebrew, <i>Biblical Peoples and Ethnicity</i> (Atlanta: SBL, 2005). <b>These are survey counts, not excavation counts</b> — the great majority of the 250 sites have been walked and sherded, not dug.')}. Nothing like it happened on the coast, in the Jordan valley, or anywhere a migration would have had to come from.''',
+ f'''Around 1200 BC the Late Bronze order of city-states came apart, and the whole region reorganised itself. In the two centuries that followed, the central hill country went from roughly <b>twenty-five settlements to roughly two hundred and fifty</b>, and from a scatter of people to something near forty-five thousand. The new villages were small, unwalled and farming, founded on hilltops nobody had bothered with before{c('The figures are from the archaeological surveys of the central hill country, summarised by Israeli authors, cited here for context: Israel Finkelstein, <i>The Archaeology of the Israelite Settlement</i> (Jerusalem: Israel Exploration Society, 1988), and revisited in Finkelstein &amp; Neil Asher Silberman, <i>The Bible Unearthed</i> (New York: Free Press, 2001). For the population estimate and the ethnogenesis models, Ann E. Killebrew, <i>Biblical Peoples and Ethnicity</i> (Atlanta: SBL, 2005). <b>These are survey counts, not excavation counts</b> — the great majority of the 250 sites have been walked and sherded, not dug.')}. Nothing like it happened on the coast, in the Jordan valley, or anywhere a migration would have had to come from.''',
  f"""
 {fig(F4.fig_highland_fill(), 'The highlands fill up, and nowhere else empties out',
  'One dot for every settlement the surveys found. <b>The jump is real and it is local.</b> A tenfold increase in two centuries is a great deal of people — but they appear in the hills without appearing to leave anywhere else, and they arrive carrying the same cooking pots as the country they are already in.',
@@ -926,12 +911,12 @@ destruction</b>: the highland villages are new foundations on empty ground, not 
 over. They find no new pottery tradition: the cooking pots carry on the local Late Bronze styles, and
 people arriving from outside bring their own kitchen. And they find no matching emptying-out
 elsewhere. If these tens of thousands had walked in from the coast or the valley, the coast and the
-valley would show it, and they do not{c('On the absence of a destruction horizon and the continuity of the ceramic repertoire, William G. Dever, <i>Who Were the Early Israelites and Where Did They Come From?</i> (Grand Rapids: Eerdmans, 2003); Avraham Faust, <i>Israel’s Ethnogenesis</i> (London: Equinox, 2006), which argues for a distinct highland identity forming <i>in situ</i> rather than arriving; and Killebrew (2005) for the multi-origin model — local Canaanites, sedentarising pastoralists, and marginal groups the Egyptian records call <i>ʿapiru</i> and <i>Shasu</i>.')}.</p>
+valley would show it, and they do not{c('On the absence of a destruction horizon and the continuity of the ceramic repertoire, William G. Dever, <i>Who Were the Early Israelites and Where Did They Come From?</i> (Grand Rapids: Eerdmans, 2003); Avraham Faust, <i>Israel’s Ethnogenesis</i> (London: Equinox, 2006; an Israeli author, cited for context), which argues for a distinct highland identity forming <i>in situ</i> rather than arriving; and Killebrew (2005) for the multi-origin model — local Canaanites, sedentarising pastoralists, and marginal groups the Egyptian records call <i>ʿapiru</i> and <i>Shasu</i>.')}.</p>
 <p>So where did they come from? <b>From the country itself.</b> The evidence points to a people
 forming in place: highland farmers already there, herders settling down, and people moving up off the
 failing lowland city-states. There was no single origin. It was
 the ordinary churn of a region reorganising itself after a collapse, and every strand of it was
-already local.</p>
+already local{c('Killebrew (2005), as in the note before, for the model of many local origins: Canaanites of the lowlands, herders settling down, and the groups the Egyptian records call ʿapiru and Shasu. The wording is ours.')}.</p>
 {fig(F4.fig_iron_ridge(), 'The ridge in the Iron Age, and the gap in the middle',
  'Every excavated Iron Age site within a morning’s walk. <b>Khirbet Raddana lies on the edge of Ramallah and al-Bīra</b>, about 800 metres north of al-Manāra (its excavators placed it “in Bireh”) — a village of the twelfth and eleventh centuries BC, on Ramallah’s doorstep, excavated over four salvage seasons between 1969 and 1974 and since built over by the town’s own growth. The dashed ring is Ramallah, which is not there yet and will not be for two and a half thousand years.',
  'Callaway and Cooley at Khirbet Raddana and et-Tell; Badè at Tell en-Naṣbeh; al-Houdalieh &amp; Sauders (2009) on what urban growth has since done to these sites.')}
@@ -946,7 +931,7 @@ then Israelite and Judaean, then Hellenised (Greek in language and ways), then C
 conversion, then in large part Muslim by conversion, then Palestinian. <b>These are names taken by a
 people, not peoples replacing one another.</b> Our family is inside that continuity, and so is everyone
 else who ever farmed these terraces. Nobody on this ridge is a newcomer, and nobody on it is the only
-one who was here.</p>"""),
+one who was here{c('Our reading. Each stage of it is told, with its sources, in the chapter that belongs to it.')}.</p>"""),
 
 ent('the names on the ground', 'documents', False,
     'The Bible as a map of our district',
@@ -970,18 +955,17 @@ the ground say the same thing. Whoever named that hill knew what was on it.</p>
 It is the ground between al-Bīra and Ṭaybeh. <b>Its names were kept by the people who farmed those
 hills and went on saying the words</b>, not in a library, not by a church, not by a state. When we say
 the people of this ridge were never replaced, the map of the Bible is part of the evidence. A replaced
-people forgets the names.</p>"""),
+people forgets the names{c('Our reading, from the identifications in this entry and its notes.')}.</p>"""),
 
 ent('about 1175–840 BC', 'attested', False, 'The neighbours, near and across the Jordan',
- 'While the highland villages went on terracing the same slopes, the coast and the plateau filled up with peoples whose names are still in the language. The Philistines lived at Gaza, Ashkelon and Ashdod, the Phoenicians at Tyre and Sidon, and the Arameans inland at Damascus. Across the river were Moab, Ammon and Edom. <b>Every one of them was in time absorbed into the people of this region, and not one of them replaced it.</b>',
+ 'While the highland villages went on terracing the same slopes, the coast and the plateau filled up with peoples whose names are still in the language. The Philistines lived at Gaza, Ashkelon and Ashdod, the Phoenicians at Tyre and Sidon, and the Arameans inland at Damascus. Across the river were Moab, Ammon and Edom. <b>Every one of them was in time absorbed into the people of this region, and not one of them replaced it.</b>' + c('For the peoples of the coast and the plateau in these centuries, Killebrew (2005), as cited for the highlands. That they were absorbed and replaced no one is our reading of the ancient-DNA studies cited in chapter 1 and in this entry.'),
  f"""
 <p>One of these neighbours matters directly to our family. The plateau our tradition names as its
 road out, Karak and Shawbak, is ancient Moab and ancient Edom. <b>Karak itself is generally identified
-with the Kir of Moab of the Hebrew Bible.</b></p>
+with the Kir of Moab of the Hebrew Bible.</b>{c('Isaiah 15:1 names “Kir of Moab”; 2 Kings 3:25 has Kir-hareseth in the same war as the Mesha Stele. The identification with Karak is the usual one and rests on the name and the place; no inscription found at Karak confirms it.')}</p>
 <p>And Moab left a document. The Mesha Stele, a stone cut about 840 BC and found at Dhībān in 1868,
 is the longest Iron Age inscription anyone has recovered from this landscape. It is written in
-Moabite, a language so close to Hebrew that it can be read straight off the stone.</p>
-<p>It can also be checked against scripture, because both sides wrote the war down. The stele is King
+Moabite, a language so close to Hebrew that it can be read straight off the stone. It can also be checked against scripture, because both sides wrote the war down. The stele is King
 Mesha’s account of throwing off Israelite overlordship. <b>2 Kings 3 is the same war from the other
 side</b>, and names the same king: <i>“Mesha king of Moab was a sheep-master”</i>{c('2 Kings 3:4–27, and the Mesha Stele (the Moabite Stone), Louvre AO 5066, found at Dhībān in 1868. The stele names <span class="he">מלך ישראל</span> — the king of Israel — and the god <span class="he">יהוה</span>, the earliest occurrence of the divine name in an inscription outside the Bible. The two accounts agree on the participants and the shape of the conflict and disagree, as one would expect, about who won.')}. So we have
 two accounts of one campaign, one on stone and one in scripture, each of them the enemy’s version of
@@ -991,7 +975,7 @@ about itself for nearly three thousand years.</p>
 southern-European-related ancestry whose source population is not yet pinned down, and the arrival is
 visible in the ancient DNA at Ashkelon. Then, within no more than two centuries, the signal is gone.
 They did not leave. They married their neighbours. <b>That is what happens in this country to
-everybody who comes</b>, and it is what happened to our family too, three thousand years later.</p>""" + fig(R.fig_peoples(),
+everybody who comes</b>, and it is what happened to our family too, three thousand years later{c('Feldman et al., <i>Science Advances</i> 5:7 (2019), eaax0061, as cited in chapter 1. The authors, in the Max Planck Institute’s release of 3 July 2019: “a European derived ancestry was introduced in Ashkelon around the time of the Philistines’ estimated arrival,” and “within no more than two centuries, this genetic footprint introduced during the early Iron Age is no longer detectable.” The date of about 1175 BC is the usual date for the arrival, not the paper’s own. The last sentence is our reading.')}.</p>""" + fig(R.fig_peoples(),
  'The peoples of this land do not replace one another — they overlap',
  'Each band is a language and an identity, not a population. They run into and over one another for four thousand years, and the genetics now say the population underneath them is largely continuous. <b>Only the Samaritans kept a separate identity to the present; only the Franks genuinely left.</b> The gold line is 1562, the year the family arrives on the ridge — into a landscape that has been continuously inhabited since long before the first band on this chart.',
  'Haber et al. (2017, 2019); Feldman et al. (2019); Agranat-Tamir et al. (2020) (Israeli authors; cited for context); Killebrew (2005); the Amarna correspondence; Samaritan census figures.')),
@@ -1005,8 +989,7 @@ ent('745–681 BC', 'documents', False, 'Assyria writes the land down',
 <p>At the other end of our family’s story, <b>the incense road was already running</b> in these
 centuries. Pliny, writing much later, in the first century AD, describes it in detail. The frankincense of South Arabia was gathered at Sabota,
 which is Shabwa, in Ḥaḍramawt. Ḥaḍramawt is the land of Hazarmaveth, one of Joktan’s thirteen sons in
-the Genesis list we met in Chapter 1. At Sabota a tenth of the incense was tithed to the god at a single gate.</p>
-<p>From Sabota the incense was carried on to Thomna, capital of the Gebbanites, a neighbouring
+the Genesis list we met in Chapter 1. At Sabota a tenth of the incense was tithed to the god at a single gate. From Sabota the incense was carried on to Thomna, capital of the Gebbanites, a neighbouring
 people, and from there it went <b>1,487½ miles by camel to Gaza
 on the Palestinian coast, in sixty-five stages</b>. Pliny even totals the bill. Water, fodder, lodging
 and tolls came to 688 denarii (Roman silver coins) a camel, before a single Roman customs officer was
@@ -1016,13 +999,13 @@ two thousand years before Rāshid crossed the Jordan, <b>a permanent, tolled, ma
 joined the country scripture gives our family to the country our family now lives in</b>. It ended at
 Gaza, some eighty kilometres south-west of the ridge. The migration our tradition remembers did not
 need to invent a route. It only needed to use one that had been open, in both directions, for the
-better part of a thousand years.</p>"""),
+better part of a thousand years{c('Our reading. The road is Pliny’s, as above. The dam’s first recorded breach is dated 455 (chapter 4), and Rāshid’s crossing belongs to the sixteenth century (chapter 7). The eighty kilometres from the ridge to Gaza are our measure from the map.')}.</p>"""),
 
 CH(5)
 
 sect('What the ground says', 'Five empires in five centuries, and a village that does not move')
 ent('539–63 BC', 'documents', False, 'Six sovereigns over one ridge',
- 'Cyrus took Babylon in 539, and the edict of return is usually dated 538. Alexander came in 332. Then came the Ptolemies, the Seleucids and the Hasmoneans, a Judaean royal house, and Pompey in 63 BC. <b>Five changes of sovereign in five centuries, and no change of population.</b> The district around Jifnā, the Roman Gophna, began in the Hellenistic age of the Greek kings. Rome would inherit it, and Pliny would write it down. Rome did not invent this landscape; it took delivery of it.',
+ 'Cyrus took Babylon in 539, and the edict of return is usually dated 538. Alexander came in 332. Then came the Ptolemies, the Seleucids and the Hasmoneans, a Judaean royal house, and Pompey in 63 BC. <b>Five changes of sovereign in five centuries, and no change of population.</b> The district around Jifnā, the Roman Gophna, began in the Hellenistic age of the Greek kings. Rome would inherit it, and Pliny would write it down. Rome did not invent this landscape; it took delivery of it' + c('The reign dates are the ones conventionally given, as in the figure in this entry: Cyrus at Babylon in 539 BC, the edict of return usually dated 538, Alexander in 332, Pompey in 63 BC. That the toparchy of Gophna is Hellenistic in origin and was inherited by Rome: Pliny and Josephus, as cited in “Rome writes the district down” and “Life on the ridge in AD 30”. “No change of population” is our reading; no census of these centuries exists.') + '.',
  f"""
 <p>The period left ordinary paperwork, which is the best kind of evidence there is. The Zenon papyri
 are the working letters of an agent of Ptolemy II’s finance minister. <b>He was travelling through
@@ -1047,14 +1030,14 @@ ent('63 BC → AD 77', 'documents', False, 'Rome writes the district down',
  'Pliny, NH V.70; Josephus, BJ III.54–55; Eusebius, Onomasticon; the Madaba mosaic; Tappy, NEA 75 (2012); al-Houdalieh on Khirbet et-Tireh.')}
 <p>The hills our family would one day reach were not a wilderness. They were an imperial district with
 a paved highway down the middle. This was the road from Aelia Capitolina, as Rome called Jerusalem, to
-Neapolis, today’s Nablus, milestoned and measured.</p>
-<p>Eusebius later used this road as his surveyor’s baseline. Bethel, he writes, is <i>“twelve miles
+Neapolis, today’s Nablus, milestoned and measured{c('Nur Masalha, <i>Palestine: A Four Thousand Year History</i> (2018), p. 89, for Aelia Capitolina, Hadrian’s name for Jerusalem. The road and its milestones as in the note that follows.')}. Eusebius later used this road as his surveyor’s baseline. Bethel, he writes, is <i>“twelve miles
 from Jerusalem, to the right of the road going to Neapolis.”</i>{c('Eusebius, <i>Onomasticon</i>, s.vv. Baithel, Silo; ed. Klostermann (1904); Notley &amp; Safrai (Brill, 2005). The road’s milestones catalogued by Thomsen, <i>ZDPV</i> 40 (1917).')} <b>When our family walks up
 this ridge in 1562, and when the first emigrants ride down it in 1901, they are using a road Rome
 paved.</b></p>
 <p>Two kilometres from the future town centre lies Khirbet et-Tireh (a khirbet is a ruined site). It
 has two churches, a monastery and an oil press, excavated by Salah al-Houdalieh, and it shows the
-ground itself was lived on from the Hellenistic and Roman periods into the early Islamic, and its oil press stayed in use into late Ottoman times{c('Salah al-Houdalieh (al-Quds University), excavations at Khirbet et-Tireh from 2013 — two contemporaneous churches, a monastery and an oil press (S. H. Al-Houdalieh, “The Byzantine Church of Khirbet et-Tireh,” <i>Journal of Eastern Mediterranean Archaeology &amp; Heritage Studies</i> 2:3 (2014), 188–208, doi:10.5325/jeasmedarcherstu.2.3.0188, on the western church; and <i>Archaeological Discovery</i> 4 (2016), 48–67, doi:10.4236/ad.2016.41005, on the eastern church and the two churches’ common dates, fourth–fifth century to the end of the Umayyad period), two kilometres west of the present town centre; the settlement covers some thirty thousand square metres. Hamdan Taha at ʿAbūd. See the bibliography, §XVIII and §XXIX. The excavation does not show an unbroken occupation, and the press was not abandoned after the earthquake of 749. Al-Houdalieh’s publication of it says: <b>“we believe that the press facility itself was maintained in continuous use from the Byzantine through the late Ottoman periods.”</b> Salah Hussein al-Houdalieh, “The Oil Press Complex of Khirbat al-Tira,” <i>Jerusalem Quarterly</i> 62 (2015), 84–96.')}. Al-Quds University dug the eastern church between 2013 and 2015. Its floor was a mosaic of birds, fish, animals and people; in the first half of the eighth century every figure was picked out and filled with plain white stones, and about 749 an earthquake brought the church down. Its coins run from the Byzantine emperor Constantius II to the Umayyad caliphs, so Christians prayed here under Christian and then Muslim rulers{c('Salah Hussein al-Houdalieh, “The Byzantine Eastern Church of Khirbet et-Tireh,” <i>Archaeological Discovery</i> 4 (2016), 48–67, DOI 10.4236/ad.2016.41005: the dig was “carried out during the summers of 2013 to 2015”; the figures “were picked out and replaced crudely with white tesserae”; the earthquake of “ca. 749 A.D.”; coins of Constantius II and of the Umayyad period.')}. Only the name Ramallah is missing from every text. The neighbours are Roman, the
+ground itself was lived on from the Hellenistic and Roman periods into the early Islamic, and its oil press stayed in use into late Ottoman times{c('Salah al-Houdalieh (al-Quds University), excavations at Khirbet et-Tireh from 2013 — two contemporaneous churches, a monastery and an oil press (S. H. Al-Houdalieh, “The Byzantine Church of Khirbet et-Tireh,” <i>Journal of Eastern Mediterranean Archaeology &amp; Heritage Studies</i> 2:3 (2014), 188–208, doi:10.5325/jeasmedarcherstu.2.3.0188, on the western church; and <i>Archaeological Discovery</i> 4 (2016), 48–67, doi:10.4236/ad.2016.41005, on the eastern church and the two churches’ common dates, fourth–fifth century to the end of the Umayyad period), two kilometres west of the present town centre; the settlement covers some thirty thousand square metres. Hamdan Taha at ʿAbūd. See the bibliography, §XVIII and §XXIX. The excavation does not show an unbroken occupation, and the press was not abandoned after the earthquake of 749. Al-Houdalieh’s publication of it says: <b>“we believe that the press facility itself was maintained in continuous use from the Byzantine through the late Ottoman periods.”</b> Salah Hussein al-Houdalieh, “The Oil Press Complex of Khirbat al-Tira,” <i>Jerusalem Quarterly</i> 62 (2015), 84–96.')}.</p>
+<p>Al-Quds University dug the eastern church between 2013 and 2015. Its floor was a mosaic of birds, fish, animals and people; in the first half of the eighth century every figure was picked out and filled with plain white stones, and about 749 an earthquake brought the church down. Its coins run from the Byzantine emperor Constantius II to the Umayyad caliphs, so Christians prayed here under Christian and then Muslim rulers{c('Salah Hussein al-Houdalieh, “The Byzantine Eastern Church of Khirbet et-Tireh,” <i>Archaeological Discovery</i> 4 (2016), 48–67, DOI 10.4236/ad.2016.41005: the dig was “carried out during the summers of 2013 to 2015”; the figures “were picked out and replaced crudely with white tesserae”; the earthquake of “ca. 749 A.D.”; coins of Constantius II and of the Umayyad period.')}. Only the name Ramallah is missing from every text. The neighbours are Roman, the
 ground is Byzantine, and the name will come with the Crusader records, in 1186.</p>"""),
 
 ent('about AD 30', 'documents', False, '“A city called Ephraim”',
@@ -1068,9 +1051,8 @@ Madaba{c('Avi-Yonah, <i>The Madaba Mosaic Map</i> (1954), no. 41; Donner no. 43;
 going up to the festivals take their journeys through the country of the Samaritans</b>{c('Josephus, <i>Antiquitates</i> XX.118; cf. <i>BJ</i> II.232. The Gospels assume both routes: Luke 9:51–53 and John 4:3–5 the ridge, Mark 10:1 the Jordan valley.')}. That is the ridge route, past the site of Ramallah.</p>
 <p>In 451, at the Council of Chalcedon, Jerusalem became a Patriarchate, the seat of one of the
 church’s senior bishops. The church our family belongs to took the form it still
-has{c('The see of Jerusalem elevated to patriarchal rank at the Council of Chalcedon, 451; on the continuity of its structures through the early Islamic period, Milka Levy-Rubin, <i>ARAM</i> 15 (2003).')}.</p>
-<p><b>Our family’s faith did not arrive with us in 1562.</b> It was already here, and it is one of the
-things that never left.</p>"""),
+has{c('The see of Jerusalem elevated to patriarchal rank at the Council of Chalcedon, 451; on the continuity of its structures through the early Islamic period, Milka Levy-Rubin (an Israeli author; cited for context), <i>ARAM</i> 15 (2003).')}. Our family’s faith did not arrive with us in 1562. It was already here, and it is one of the
+things that never left{c('Our reading; chapter 4 tells how the hills became Christian.')}.</p>"""),
 
 ent('about AD 27–30', 'scripture', False, 'The roads Jesus used',
  f'''The Gospels are not set <i>near</i> our district. <b>They are set in it.</b> Put every place they name at its real position, and the whole of it fits inside a day’s walk of the hill on which Ramallah now stands. Jerusalem is fourteen kilometres away, Bethany fifteen, Jericho twenty-three, and Ephraim eleven{c('Distances are great-circle measurements from the centre of present-day Ramallah (31.8996° N, 35.2042° E) to the accepted site of each place. Every distance printed on a plate in this book is now computed from that point and the site’s own plotted coordinates, so a label cannot drift away from the dot it belongs to. <b>Eṭ-Ṭaybeh measures 10.7 km, printed as eleven.</b>')}.''',
@@ -1078,24 +1060,23 @@ ent('about AD 27–30', 'scripture', False, 'The roads Jesus used',
 {fig(F4.fig_jesus_road(), 'The roads he used, and the ridge they run along',
  'Left, the country: the two roads between Galilee and Jerusalem, and where this ridge sits on one of them. Centre, the district within a day’s walk. Right, what the Gospels say is at each place. <b>Every marker is graded on the identification of the site, never on the verse.</b> Green is named in the Gospels at a securely identified place; grey is named in the Roman record but not in the Gospels; the dashed violet rings are medieval pilgrim tradition, printed and labelled as tradition.',
  'John 11:54; Luke 2:41–46, 10:30, 19:1, 24:13; Josephus, Ant. XX.118 and BJ IV.550–51, VI.113–15; Robinson &amp; Smith (1841); Pringle, Churches of the Crusader Kingdom.')}
-<p><b>Start with the road, because the road is the part that is certain.</b> There were two ways from
+<p>Start with the road, because the road is the part that is certain. There were two ways from
 Galilee to Jerusalem: down the Jordan valley and up through Jericho, or straight down the watershed,
-the high spine of the hills, through Samaria.</p>
-<p>Josephus says plainly which one Galilean pilgrims used: <i>“It was the custom of the Galileans,
+the high spine of the hills, through Samaria. Josephus says plainly which one Galilean pilgrims used: <i>“It was the custom of the Galileans,
 when they came to the holy city at the festivals, to take their journeys through the country of the
 Samaritans”</i>{c('Josephus, <i>Antiquitates</i> XX.118; the same episode at <i>BJ</i> II.232. The Gospels assume both routes are available: Luke 9:51–53 and John 4:3–5 take the ridge, Mark 10:1 the valley.')}. The watershed road runs along the top of our ridge, within sight of the
 future town, and Rome later paved it and set milestones along it{c('Eusebius uses the Jerusalem–Neapolis road as his surveyor’s baseline in the <i>Onomasticon</i>, locating Bethel “twelve miles from Jerusalem, to the right of the road going to Neapolis”; the milestones were catalogued by Thomsen, <i>ZDPV</i> 40 (1917).')}.</p>
-<p><b>Three times a year, at Passover, Pentecost and Tabernacles, the pilgrims of Galilee came down
-past this hill.</b> That is not a claim of faith. It rests on a road, a custom recorded by a
-witness of the time, and a count of milestones.</p>
+<p>Three times a year, at Passover, Pentecost and Tabernacles, the pilgrims of Galilee came down
+past this hill. That is not a claim of faith. It rests on a road, a custom recorded by a
+witness of the time, and a count of milestones{c('Deuteronomy 16:16 for the three feasts at which every man was to appear in Jerusalem; the custom of the Galileans and the milestones as in the two notes before. That the pilgrims passed this hill is our reading of the road’s line.')}.</p>
 <p>Now to the one town on this ridge the Gospels actually name. John says that when it became unsafe
 for Jesus near Jerusalem he <i>“went thence unto a country near to the wilderness, into a city called Ephraim,
 and there continued with his disciples”</i>{c('John 11:54 (King James Version): <span class="gk">εἰς Ἐφραὶμ λεγομένην πόλιν</span>. The identification with eṭ-Ṭaybeh is standard from Robinson (1841) and the <i>Survey of Western Palestine</i>, and is supported by the sixth-century Madaba mosaic, which captions the place <span class="gk">Εφρων ἡ Εφραια ἔνθα ἦλθεν ὁ Κ(ύριο)ς</span> — “Ephron, also Ephraia, where the Lord went.”')}.</p>
 <p>Ephraim is generally taken to be today’s Ṭaybeh. Look at where it sits on the map. It is on the last inhabited edge of the ridge, and east of
 it the land falls away into the wilderness of the Jordan rift. <b>The verse describes this place
 accurately</b>: a town at the end of the settled country, with the desert starting at its feet, which
-is exactly what a man withdrawing from Jerusalem would want. And it is still, today, the last entirely
-Christian town in Palestine.</p>
+is exactly what a man withdrawing from Jerusalem would want. And today it is often described as the last entirely
+Christian town in Palestine{c('Our reading of the map, with the identification of Ephraim as in the note before. That Ṭaybeh is the last entirely Christian town in Palestine is how the town is usually described; we have not checked it against a census.')}.</p>
 <p>Two more places on this map belong to the beliefs of the neighbours rather than to the evidence,
 and we mark them that way. At <b>al-Bīra</b>, one and a half kilometres from the centre of Ramallah,
 there is a Crusader church. It is in the record by 1128, and the German pilgrim Theodoric described it
@@ -1107,23 +1088,21 @@ century, and the Franciscans adopted it in 1335{c('Al-Qubeiba is one of four can
 <p>Neither place is evidence about the first century. What they show is worth saying: <b>for eight
 hundred years the people living beside this ridge have believed the Gospel happened at their own
 door.</b> That belief is itself a dated, documented, physical fact, with a church and foundations. We
-mark the two places violet and dashed on the map, and leave the reader to weigh them.</p>"""),
+mark the two places violet and dashed on the map, and leave the reader to weigh them{c('Our reading. The eight hundred years run from the al-Bīra church in the record by 1128 and the Emmaus of al-Qubeiba from the thirteenth century, as in the two notes before.')}.</p>"""),
 
 ent('about AD 30', 'documents', False, 'Life on the ridge in AD 30',
  f'''A tax district, a highway and a harvest. <b>The people on these hills in the year of the Gospels were villagers of the Gophna toparchy</b>, one of the ten districts of Judaea, with its capital at Jifnā, about seven kilometres from the future town{c('Pliny, <i>Naturalis Historia</i> V.70, listing Gophna among the ten toparchies of Judaea; Josephus, <i>BJ</i> III.54–55, where Gophna heads the list after Jerusalem. The toparchy is Hellenistic in origin and was inherited, not invented, by Rome.')}. They grew olives and vines on terraces their grandparents had built, pressed oil, and paid it to Rome.''',
  f"""
 <p><b>We cannot name one person who stood on Ramallah’s own hill in AD 30.</b> There is no Ramallah
 yet. The excavations at Khirbet et-Tireh, two kilometres away, show the ground was worked and prayed on
-from the Roman period onward, but no text names a soul on it{c('Salah al-Houdalieh’s excavations at Khirbet et-Tireh, from 2013: two contemporaneous churches, a monastery and an oil press, in use from the Roman period onward; al-Houdalieh’s publication of the press finds it in continuous use into the late Ottoman period, so it was not abandoned after the earthquake of 749 (see the note on the excavation above). The Roman-period phase is the relevant one here; the churches are later.')}.</p>
-<p>What we can name is everything around a person: the district, the road, the crop, the press and the
+from the Roman period onward, but no text names a soul on it{c('Salah al-Houdalieh’s excavations at Khirbet et-Tireh, from 2013: two contemporaneous churches, a monastery and an oil press, in use from the Roman period onward; al-Houdalieh’s publication of the press finds it in continuous use into the late Ottoman period, so it was not abandoned after the earthquake of 749 (see the note on the excavation above). The Roman-period phase is the relevant one here; the churches are later.')}. What we can name is everything around a person: the district, the road, the crop, the press and the
 tax. That is more than most families can say about their ground in any century, let alone the
 first.</p>
 <p>The terraces are the strongest single piece of it. They are the same system we described in Chapter
 1: dry-stone walls with no mortar of any kind, built to hold soil and water on a slope, and worked
-for so long that no one can date their beginning{c('On the dry-stone technique and its continuity: Shadi Ghadban, “Palestinian Dry Stone Structures — An Endogenous Expression of Cultural Landscape,” <i>Journal “Sustainable Development, Culture, Traditions”</i> 1b (2015), 34–46.')}.</p>
-<p>The terraces on the hills Jesus walked through are the terraces our family would one day farm.
-Nobody rebuilt this landscape between the two dates. <b>It was kept up, wall by wall, by whoever was
-living on it.</b></p>
+for so long that no one can date their beginning{c('On the dry-stone technique and its continuity: Shadi Ghadban, “Palestinian Dry Stone Structures — An Endogenous Expression of Cultural Landscape,” <i>Journal “Sustainable Development, Culture, Traditions”</i> 1b (2015), 34–46.')}. The terraces on the hills Jesus walked through are the same system our family would one day farm.
+<b>It was kept up, wall by wall, by whoever was
+living on it</b>, and many of the walls standing today were rebuilt in the last five or six centuries{c('Where standing terraces in the hills near Jerusalem have been dated by luminescence, “all extant terraces were constructed in the past 550-200 years, in the Ottoman period” (Porat and others, European Geosciences Union abstract EGU2015-5473; Israeli authors, cited for context). This rests on an earlier report. None of that dating was done on Ramallah’s own slopes.')}.</p>
 <p>The road was busy, and dangerous. Josephus records Galilean pilgrims attacked at the Samaritan
 village of Ginae on their way up to a festival (one man killed in his first telling, many in his second), and the reprisals and Roman hearings that
 followed{c('Josephus, <i>Antiquitates</i> XX.118–136; <i>BJ</i> II.232–246. Under the procurator Cumanus, c. 51 CE. The affair reached the emperor Claudius.')}. The episode only makes sense if the ridge route carried heavy, regular, mixed
@@ -1137,23 +1116,22 @@ ent('AD 69 → 70', 'documents', False, 'Rome returns, AD 69–70',
 says Jesus withdrew to. <b>They lie four kilometres and eleven kilometres from the centre of today’s
 Ramallah</b>, and they are the two places the Roman army thought worth garrisoning on its way to
 besiege Jerusalem. The Gospel map of this ridge and the Roman army’s map are the same map: the same
-small towns, on the same road, forty years apart.</p>
+small towns, on the same road, forty years apart{c('Our reading. The distances are those of the note before; the forty years run from about AD 30 to the campaign of 69.')}.</p>
 <p>Then the district is used one more time, in the most human detail in this chapter. During the
 siege, Titus took the surrender of a group of Jerusalem’s notables, among them the high priests
 <b>Joseph and Jesus</b>, and the sons of leading families. He <i>“sent them to Gophna, and desired
 them to remain there for the present,”</i> promising that when the war was over he would restore every
-man his property.</p>
-<p>The rebels inside the city then put about that the Romans had killed them, to stop anyone else
+man his property. The rebels inside the city then put about that the Romans had killed them, to stop anyone else
 deserting. So Titus <b>brought the same men back from Gophna</b> and walked them round the walls with
 Josephus, alive, where the defenders could see them{c('Josephus, <i>BJ</i> VI.113–115 (Whiston VI.2.2). Gophna is Jifnā, about 7 km in a straight line from al-Manāra square, the centre of Ramallah.')}.</p>
 <p>So in the summer of AD 70, the surrendered priesthood of Jerusalem was being housed in a village about seven
 kilometres from a hilltop that had no name yet. <b>After the life of Jesus, this ridge was
-the last stage of the road to Jerusalem, and then the place Jerusalem’s survivors were put.</b></p>
+the last stage of the road to Jerusalem, and then the place Jerusalem’s survivors were put.</b>{c('Josephus, <i>BJ</i> VI.113–115, as in the note before. The summing up is our reading.')}</p>
 <p>And then, as we read the evidence, nothing happened to the population. The villages of the Gophna toparchy were not destroyed
 and not emptied. The terraces were not abandoned, and the same names went on being used. Within three
 centuries these hills were Christian, and in the next chapter we show it happened <b>by conversion, not by
 replacement</b>. The people who watched the pilgrims pass in AD 30, and the legions pass in AD 69, are
-the people who were still on this ridge when sixty-three Christian households and eight single men walked up it in 1562.</p>
+the people who were still on this ridge when sixty-three Christian households and eight single men walked up it in 1562{c('Our reading, as the paragraph says. We have read no settlement survey of the Gophna district after AD 70 or 135 that tests it. The count of 1562 is Ḥammūdeh (2014), printed p. 46: the Bayt Jālā families “inhabited Ramallah, accompanied by an additional 27 Christian families also from Bayt Jala and eight unmarried Christian men”, sixty-three households in all with the thirty-six of 1553–54; see chapter 7.')}.</p>
 <p><b>What we still don’t know.</b> We cannot yet name anyone who lived on Ramallah’s own hill in
 these centuries, because no text names a soul there. Within the range given above, the exact date of
 the first sanctuary on Mount Gerizim is still argued. If you know of a
