@@ -1,5 +1,14 @@
 # Changelog
 
+## v137 — the families, second batch (29 Nov 2026)
+
+David: "Keep going". These are the hand-off notes that v135 and v135.1 left out and that belong in the history. Each was read on its page.
+- Chapter 10, the 1930s: Wadīʿa Mitrī Shaṭāra, the first woman from Ramallah to study in Beirut, ran the Children's Corner on the Palestine Broadcasting Station, 1936–43 (Shaheen 1992, p. 242; *Hāthihi Rām Allāh*, September 1964).
+- Chapter 10, the professions: Mughannam Ilyās Mughannam headed the Arab lawyers' syndicate in Jerusalem, and was secretary of the National Defence Party, founded at Jaffa on 4 November 1934 (Nayrūz, pp. 275–276).
+- Chapter 10, the first council: the house of Ghannām Ṭūṭaḥ, roofed in 1907, still stood at 1 Liberty Street when Shaheen wrote (1992, p. 36).
+- Chapter 10, the Women's Union: Shaheen's 1962 for the home for old women, and its first rooms in the Elias Ṭūṭaḥ building (2005, p. 158), printed beside Shāhīn's 1961.
+- Left out: the Totah hand-off's "his home was taken over in 1948", which Hilden (*JQ* 32, p. 7) says of Nicola Ziadeh, not Khalīl Ṭūṭaḥ; the Ritz Hotel of 1954, for which no page was found. The 1946 election, the Salāmeh brothers in Manila and the town's firsts were already in the book.
+
 ## v135.1 — the families, woven into their chapters (29 Nov 2026)
 
 David approved lot 3, the families: weave each clan's stories into the era chapter where they happened, and give each era chapter a short index of the families in it. This is the second batch, on top of v135 and v136 (Cadora's printed pages). Of the 256 notes in section 7 of the 28 clan hand-offs, 67 were already in the book (v135's eight among them), 29 are added and 23 merged into existing paragraphs or notes, and 137 are held, each with its reason, in /mnt/project-files/history/editorial/families_v135_notes.csv. Every added fact was read on its page, except five Hathihe points, whose notes say they rest on the clan thread's check. The new prose lives in src/families_v135.py.
