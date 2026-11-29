@@ -1,5 +1,9 @@
 # Changelog
 
+## v132 — chapter 10 in one voice (29 Nov 2026)
+
+Chapter 10, "Emigration and the Mandate": the 43 bold-labelled add-on paragraphs now open as part of the story ("Their money rebuilt the town.", "Some did not come home.", "Behind the fifth candidate lay a quarrel."), with every fact and note kept. The 1932 conference of Orthodox Arab priests at Ramallah was printed twice, from two research rounds; it is now one paragraph, with both notes. The twelve "What was happening" box paragraphs keep their labels, as in chapter 12.
+
 ## v127.1 — more gaps filled from the shelf (28 Nov 2026)
 
 David: "Do what you can do from here", and "Always want citation and fact checking on every point". Built on v127; nothing here repeats it. Every quotation was read on the source page (shelf text, magazine page or fetched web page) before it went in.
