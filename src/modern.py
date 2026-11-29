@@ -469,9 +469,7 @@ def apply(g):
              'On 26, 27 and 29 May aircraft bombed the town, and above all the refugees at Baṭn al-Hawā. Jiryis Rayyān remembered a pedlar at al-Manāra killed by a shard, and the town sleeping more than a week under the olive trees{}.'.format(
             c(NIR + ', p. 99, from Jiryis Rayyān, born 1920 (interview, 23 July 2003).'))))
 
-    add_body('The peasants’ revolt of 1834', _p(
-        'Nayrūz keeps a place name from that year. <i>Maḥaṭṭ al-madāfiʿ</i>, “where the guns stood,” is the ground where the Friends Boys School stands today. '
-        'There, he writes, Ibrāhīm Pasha’s army set its cannon in 1834 and fired on the men of al-Bīra, who held Rās al-Ṭāḥūna in defence of their town{}.'.format(c(NIR + ', p. 93.'))))
+    # v130: the Maḥaṭṭ al-madāfiʿ paragraph is now told inside 'The peasants’ revolt of 1834' (build_v5.py).
 
     add_body('Elihu Grant writes the town down', _p(
         'Grant saw older Ramallah too. Nayrūz reports his account of rock-cut tombs in the garden of Dr Saʿdallāh al-Qassīs, near the Friends Girls School, reached by a horizontal passage and finely carved: '
