@@ -184,7 +184,7 @@ ANSWERS = {
    'hid in the vineyards. The family tree names five who died in Ottoman service, among them Khalīl Manṣūr '
    'and Buṭrus Ibrāhīm al-Saah, and about seven more who died in the war, place unstated. So the dead in arms '
    'were between five and twelve named men and about thirty remembered.',
-   'Shāhīn (1982), English, chronology; Shaheen (1992), p. 160; Nayrūz (2004), p. 56; Cadora (1954), p. 53; '
+   'Shāhīn (1982), English, chronology; Shaheen (1992), p. 160; Nayrūz (2004), p. 56; Cadora (1954), p. 51; '
    'Ramallah Family Tree Book v117.'),
   ('When were our Christians first conscripted?', 'range',
    'The law came first and the call-up later. Christians were made liable by the law of 1909, though Shāhīn '
@@ -207,7 +207,7 @@ ANSWERS = {
    'Kharja square. Of those killed in the fighting of 1 October 1938 we have counts, not names: two women '
    'and three men in the vineyards, and from more than twenty to about eighty fighters, as the witnesses tell it. After the '
    'searches the British left food stores ruined and some houses burned.',
-   'Nayrūz (2004), pp. 95–96, 113, 260–61; McDowell (1939), pp. 28, 45–47; Cadora (1954), p. 57.'),
+   'Nayrūz (2004), pp. 95–96, 113, 260–61; McDowell (1939), pp. 28, 45–47; Cadora (1954), p. 55.'),
   ('Who brought the election case of 1946?', 'resolved',
    'It was a petition against the election of Jalīl Ḥarb, the fourth winner, brought by men of the Jābir '
    'side. Saʿīd Buluṣ Jābir, a voter in the district, gave evidence as petitioner, the lawyer Mughannam '
@@ -219,7 +219,7 @@ ANSWERS = {
    'Yes. Yūsuf Jiryis Qaddūra was mayor from 1943 to 1947, as he tells it himself and as Nayrūz and Shaheen '
    'record. He stood in the Ḥaddāda district in April 1946, was elected second, served again as acting mayor '
    'in 1948, and in New York in 1954 published the town’s first history.',
-   'Cadora (1954), pp. 69–72; Nayrūz (2004), p. 387 and n. 65; Shaheen (2005), p. 17.'),
+   'Cadora (1954), pp. 65–68; Nayrūz (2004), p. 387 and n. 65; Shaheen (2005), p. 17.'),
   ('Are the Ḥasāsna of the 1946 lists the Hasasneh?', 'resolved',
    'Yes. The column is headed <span class="ar">الحساسنه</span>, al-Ḥasāsna: the Hasasneh, the house of '
    'Ḥassān son of Rāshid. In court the chairman counted the same five men “from Haasassneh”.',

@@ -333,11 +333,29 @@ def build(h):
                 if which == 'story':
                     story = story[:f] + story[bp.block_end(story, f):]
                 break
+        # v135.1: "Families in this chapter" closes the chapter, after the open questions
+        famidx = ''
+        for which in ('evidence', 'story'):
+            seg = evidence if which == 'evidence' else story
+            f = seg.find('<div class="famidx">')
+            if f >= 0:
+                famidx = seg[f:bp.block_end(seg, f)]
+                if which == 'story':
+                    story = story[:f] + story[bp.block_end(story, f):]
+                break
         photos_s, story = pull_photos(story, leave_srcpages=True)
         photos_e, _ = pull_photos(evidence, keep_srcpages=True)
         story = strip_story(story)
         story = drop_figures(story, {'Table', 'Diagram', 'Chart'}, keep=KEEP_FIGS)
         close = strip_story(close)
+        if famidx:
+            # this edition prints the story only: keep the families whose first place is in it
+            keep = set(re.findall(r'\sid="([^"]+)"', story))
+            links = [a for a in re.findall(r'<a href="#([^"]+)">([^<]+)</a>', famidx) if a[0] in keep]
+            if links:
+                famidx = re.sub(r'<p class="fnames">.*?</p>', '<p class="fnames">%s</p>' % '\u00a0· '.join(
+                    '<a href="#%s">%s</a>' % a for a in links), famidx, count=1, flags=re.S)
+                close += famidx
 
         # family panels, where their passages stand in the story
         if cid == 'ch8':
