@@ -202,7 +202,7 @@ def _P(text, note=None):
 
 ADD70 = {
  'The highlands fill up': [lambda: _P(
-  "<b>Khirbet Raddana, a closer look.</b> The village on the edge of our town was lived in only in these two centuries. It had clusters of pillared houses, cisterns and terraces, and a jar handle from it carries one of the early alphabetic inscriptions of the hill country. It was dug in a hurry from 1969 to 1974, in its excavator’s words “before the encroachments of modern civilization destroyed or covered the ancient remains.” Today it is almost wholly built over{n}.",
+  "Khirbet Raddana, the village on the edge of our town, was lived in only in these two centuries. It had clusters of pillared houses, cisterns and terraces, and a jar handle from it carries one of the early alphabetic inscriptions of the hill country. It was dug in a hurry from 1969 to 1974, in its excavator’s words “before the encroachments of modern civilization destroyed or covered the ancient remains.” Today it is almost wholly built over{n}.",
   "Joseph Callaway, the excavator, in his 1983 account of the dig, for the quotation; he dated the village to about 1200–1050 BC. The summary of the finds follows Klaus Koenen, “Khirbet Raddana,” <i>Das wissenschaftliche Bibellexikon</i> (2014). Both were read online and want a check against the printed reports.")],
  '“A city called Ephraim”': [lambda: _P(
   "One caution about the old witnesses. Eusebius, about AD 300, lists a village Aphra “five miles to the east” of Bethel, which fits Ṭaybeh. He is also reported to place an Ephraim twenty Roman miles north of Jerusalem, which is too far for it. The Madaba map takes its caption from Eusebius, so the map and Eusebius are one tradition, not two witnesses{n}.",
@@ -214,7 +214,10 @@ ADD70 = {
   "What followed al-Mundhir’s arrest is told by Theodor Nöldeke from the Greek and Syriac writers. His sons rose in revolt. Al-Nuʿmān was taken in his turn, and the Arabs of the frontier split into fifteen groups. Greg Fisher adds that Arab forces “remained in imperial service” after 582. Any later return of the family to power is inference, and we do not claim one{n}.",
   "Th. Nöldeke, <i>Die Ghassânischen Fürsten aus dem Hause Gafna’s</i> (Berlin, 1887), pp. 29–33, read in the project library. Greg Fisher, “Arabia and the Late Antique East,” p. 12, read in extract.")],
  'al-Yaʿqūbī finds Ghassān in Transjordan': [lambda: _P(
-  "We should say plainly what this is and what it is not. After the conquest Ghassān lives on in the Arab writers as the name of a tribe: here about 890, and “in the Balqāʾ,” “at the Yarmūk” and “at Ḥimṣ” in a notice of the Mamluk period. None of these writers states their faith, and no medieval source we have found ties Karak itself to Ghassān. Two older texts come close. About 600 the poet Ḥātim al-Ṭāʾī found the Ghassanid king “from Maʾāb to Zughar,” that is, from Rabba to the south end of the Dead Sea, with Karak between them; Karak is not named, so the link is our inference. And Syriac church records of 684 and 793 name a bishop for the Ghassanid Christians who stayed after the conquest, though in the Golan, far to the north. Mark Whittow notes that they “supported the Umayyads during the first century of Islam.” Our family’s memory of a Christian Ghassān at Karak stays what it is: a tradition, honestly held{n}.",
+  "We should say plainly what this is and what it is not. After the conquest Ghassān lives on in the Arab writers as the name of a tribe: here about 890, and “in the Balqāʾ,” “at the Yarmūk” and “at Ḥimṣ” in a notice of the Mamluk period. None of these writers states their faith, and no medieval source we have found ties Karak itself to Ghassān{n}.",
+  "ʿUmar Riḍā Kaḥḥāla, <span class='ar'>معجم قبائل العرب</span>, vol. 3, s.v. Ghassān, citing al-Ḥamdānī through al-Qalqashandī. Read online. This rests on an earlier report."),
+  lambda: _P(
+  "Two older texts come close. One is the poet Ḥātim al-Ṭāʾī, who about 600 found the Ghassanid king on the road from Rabba to the south end of the Dead Sea, as we told in chapter 4; Karak lies on that road but is not named, so the link is our inference. And Syriac church records of 684 and 793 name a bishop for the Ghassanid Christians who stayed after the conquest, though in the Golan, far to the north. Mark Whittow notes that they “supported the Umayyads during the first century of Islam.” Our family’s memory of a Christian Ghassān at Karak stays what it is: a tradition, honestly held{n}.",
   "ʿUmar Riḍā Kaḥḥāla, <span class='ar'>معجم قبائل العرب</span>, vol. 3, s.v. Ghassān, citing al-Ḥamdānī through al-Qalqashandī. Mark Whittow (2013), p. 2. Both read online. Shahîd, BASIC II.1 (2002), pp. 247–248 and p. 112 n. 137, for Ḥātim and the Karak road (“This was the Ghassānid territory, visited by the poet Ḥātim ca. 600”); I.2 (1995), p. 893, for the Golan bishopric. " + D('2002_Shahid_Byzantium_and_the_Arabs_6th_Century_v2p1.pdf'))],
  'The name appears in 1186': [lambda: _P(
   "The register that runs to 1531–32 gives Ramallah a revenue of 500 akçe; Ḥammūdeh reports no count of households from it. So the hill was settled again between 1528 and 1532. In all these registers no lord of Ramallah is ever named. Its revenue stayed with the two sanctuaries and was managed by their officers: Ḥammūdeh names Muḥammad ibn Mūsā al-Kurdī, “the endowment collector for the two sites,” and Muḥammad Jalabī, “overseer of the two holy sanctuaries.” Al-Bīra next door was different. In the court case of 1565 it is the <i>tīmār</i>, the military fief, of one Muṣṭafā Bey. <b>Ramallah had no lord, and its neighbour did</b>{n}.",
@@ -498,10 +501,10 @@ ADD75 = {
   '<b>Jabala is a historical man</b>, named by al-Balādhurī at the Yarmūk. <b>The conversion, the broken nose and the flight are the legend.</b>',
   'Irfan Shahîd, <i>Byzantium and the Arabs in the Sixth Century</i> I.1 (1995), pp. 647–648, and I.2, p. 948 n. 20. He agrees that no source of Jabala’s own time names him (I.1, p. 647 n. 44). Arab scholarship decides here, and the wording follows it.')],
  'Al-Ḥārith ibn Jabala, named in Greek': [lambda: _P(
-  "<b>Three things the scholarship adds on the family itself.</b> Al-Ḥārith’s brother, Abū Karib son of Jabala, was the Jafnid for the south: Procopius calls him “captain over the Saracens in Palestine,” about 528. Ḥamza al-Iṣfahānī says al-Ḥārith’s own “residence was in the Balqāʾ,” and Shahîd places buildings of his at al-Ḥafīr, on a tributary of the Arnon, and at al-Maṣna, three kilometres north-east of Rabba, which is a short ride north of Karak. Their father Jabala is linked to Adhruḥ, which Shahîd says was “taken over by the Ghassānids,” and Adhruḥ is where the Ḥaddādīn road begins. None of this names our family. It does put the Jafnid house on the plateau our family remembers{n}.",
+  "The scholarship adds three things on the family itself. Al-Ḥārith’s brother, Abū Karib son of Jabala, was the Jafnid for the south: Procopius calls him “captain over the Saracens in Palestine,” about 528. Ḥamza al-Iṣfahānī says al-Ḥārith’s own “residence was in the Balqāʾ,” and Shahîd places buildings of his at al-Ḥafīr, on a tributary of the Arnon, and at al-Maṣna, three kilometres north-east of Rabba, which is a short ride north of Karak. Their father Jabala is linked to Adhruḥ, which Shahîd says was “taken over by the Ghassānids,” and Adhruḥ is where the Ḥaddādīn road begins. None of this names our family. It does put the Jafnid house on the plateau our family remembers{n}.",
   "Irfan Shahîd, <i>Byzantium and the Arabs in the Sixth Century</i> I.1 (1995), pp. 125–126, for Abū Karib; II.1 (2002), pp. 327–329, for al-Ḥafīr, al-Maṣna and Adhruḥ. " + D('1995_Shahid_Byzantium_and_the_Arabs_6th_Century_v1p1.pdf') + ', ' + D('2002_Shahid_Byzantium_and_the_Arabs_6th_Century_v2p1.pdf') + '.')],
  'The silence starts later than the chart': [lambda: _P(
-  "<b>The king on the Karak road, about 600.</b> Shahîd gives one more text from after the restoration. The poet Ḥātim al-Ṭāʾī, about 600, found the Ghassanid king “south of the Sharāt … from Maʾāb to Zughar,” that is, from Rabba to the south end of the Dead Sea. Shahîd writes of “the road that leads from Karak to the Dead Sea and south to Zogar … This was the Ghassānid territory, visited by the poet Ḥātim ca. 600.” Karak lies on that road between the two places. The poet does not name it, so tying Karak itself to the king is our inference{n}.",
+  "About 600 the Ghassanid king was on the Karak road. Shahîd gives one more text from after the restoration. The poet Ḥātim al-Ṭāʾī, about 600, found the Ghassanid king “south of the Sharāt … from Maʾāb to Zughar,” that is, from Rabba to the south end of the Dead Sea. Shahîd writes of “the road that leads from Karak to the Dead Sea and south to Zogar … This was the Ghassānid territory, visited by the poet Ḥātim ca. 600.” Karak lies on that road between the two places. The poet does not name it, so tying Karak itself to the king is our inference{n}.",
   "Shahîd, BASIC II.1 (2002), pp. 247–248, and p. 112 n. 137. " + D('2002_Shahid_Byzantium_and_the_Arabs_6th_Century_v2p1.pdf') + '.')],
  'New families arrive': [lambda: _P(
   "For the Ḥishmeh there is a second road. Peake’s Arabic volume of 1935 gives another origin. Under al-Sawāqir of Shaṭnā he tells of four brothers from a village in Jabal ʿAjlūn. One “settled at the village of Burqīn in Palestine, then moved to Ramallah: he is the ancestor of Dār Ḥishmeh.” Another went to al-Reina, as ancestor of Dār al-Sakrān. So there are two accounts: the family’s, through Safad and the Saah daughter, and Peake’s, through ʿAjlūn and Burqīn. We print both by name{n}.",
@@ -628,15 +631,13 @@ ent('—', 'scripture', 'shared', 'Adam and Eve',
  f"""
 <p>First, it helps to know what kind of claim a line like this is. In the Middle Ages, peoples on
 three continents traced their descent back to a universal ancestor. The House of Wessex traced theirs
-to Woden and then to Noah, the Irish kings to Míl, and the Georgian kings, through Kartlos, to Noah’s son Japheth{c('<i>The Anglo-Saxon Chronicle</i>, s.a. 855, the genealogy of Æthelwulf; the Irish Milesian genealogies; the Georgian royal genealogies from Kartlos.')}.</p>
-<p>A line like this says that a family <b>belongs to the human story</b>. It is not a chain of
-checked fathers, and it would be a mistake to read it as one and then find it wanting.</p>
+to Woden and then to Noah, the Irish kings to Míl, and the Georgian kings, through Kartlos, to Noah’s son Japheth{c('<i>The Anglo-Saxon Chronicle</i>, s.a. 855, the genealogy of Æthelwulf; the Irish Milesian genealogies; the Georgian royal genealogies from Kartlos.')}. A line like this says that a family <b>belongs to the human story</b>. It is not a chain of
+checked fathers, and it would be a mistake to read it as one and then find it wanting{c('Our reading of what a line to a universal ancestor is for, set beside the Wessex, Irish and Georgian genealogies.')}.</p>
 <p>Our family has its own guide to the line:
 <b>John Aziz Mogannam’s chart of thirty-six named generations</b>, from Adam to Rāshid, in Arabic
 and English. John is one of the two of us writing this history, and the chart is his own earlier
 work. We do not treat it as a source. Instead we build the line from the texts and documents
-themselves: Genesis, the Arabic genealogists, Procopius and the Ottoman registers.</p>
-<p>The chart is printed in the appendix for what it is: our family’s own working guide, and a very
+themselves: Genesis, the Arabic genealogists, Procopius and the Ottoman registers. The chart is printed in the appendix for what it is: our family’s own working guide, and a very
 good one, which the sources are allowed to correct{c('John Aziz Mogannam, chart of thirty-six named generations, Adam and Eve to Rāshid, in Arabic and English; the deep lineage compiled after al-Suwaydī, <i>Sabāʾik al-dhahab</i>, and Wüstenfeld’s tables, both in the family library. Printed in full in the appendix to this book, with the points at which it diverges from the sources. <b>Its compiler is a co-author of this book. Where the sources correct it, we say so in our own voice.</b>')}. Where the two differ, we show the
 difference and do not smooth it over.</p>
 <p>One text is still a key to everything: <b>ʿAzīz Shāhīn’s history of 1982</b>{c('ʿAzīz Shāhīn, <span class="ar">كشف النقاب عن تاريخ رام الله والأنساب</span> (1982), [6], 807 and 77 pp. (894 page images in the Birzeit scan), OCR’d in full for this project; the English edition read complete. '+D('1982_Shahin_Kashf_al-Niqab_OCR_TEXT.txt')+'.')}. It is a
@@ -646,7 +647,7 @@ line by line. Where Shāhīn and the chart each carry an entry on their own, it 
 <span class="w2 sh">ONE TRADITION</span> instead.</p>"""),
 
 ent('—', 'scripture', False, 'The three Bibles and the date of creation',
- 'They differ by as much as <b>1,366 years</b>. From creation to Abraham is 1,948 years in the Masoretic text (the standard Hebrew Bible), 3,314 in the Septuagint (the ancient Greek translation) and 2,249 in the Samaritan (the Samaritans’ own books of Moses).',
+ 'They differ by as much as <b>1,366 years</b>. From creation to Abraham is 1,948 years in the Masoretic text (the standard Hebrew Bible), 3,314 in the Septuagint (the ancient Greek translation) and 2,249 in the Samaritan (the Samaritans’ own books of Moses)' + c('Genesis 5 and 11:10–26 in the three texts. The totals are our own sums of each father’s age at the birth of the next named son, counting the two years from the Flood to Arpachshad (Genesis 11:10). The Septuagint total takes Methuselah at 167 and Nahor at 79, and counts Kainan; its manuscripts differ on some of these ages, so its total varies between copies. The gap, 3,314 less 1,948, is our subtraction.') + '.',
  f"""
 {fig(R.fig_chron(),'A line to Adam implies a date for Adam',
  'The three surviving forms of the Old Testament give systematically different ages for the patriarchs. Which text you follow depends on your church, and our family, as a Rūm Orthodox house, follows the Septuagint.',
@@ -663,7 +664,7 @@ ent('—', 'scripture', False, 'Joktan’s thirteen sons and their homeland',
 {fig(F4.fig_branch(),'The branch at ʿĀbir — where this line leaves Abraham’s',
  'Genesis 10:25 gives ʿĀbir (Eber) two sons and says so in a pun: <i>Peleg</i>, “because in his days the earth was divided” — <i>niplegāh</i>, from the same root as the name. Peleg’s line runs on through Reu, Serug, Nahor and Terah to <b>Abraham</b>, and from Abraham through Isaac, Jacob, Levi, Kohath and Amram to <b>Moses</b>. Joktan’s line is ours. <b>The two branches part three generations after the Flood — four in the Septuagint, which inserts Kainan — and six generations before Abraham</b>. So if we ask “where do we split from Abraham?”, the answer is that we never joined him. We share Noah, Shem and ʿĀbir with that line, and part company at ʿĀbir’s two sons.',
  'Genesis 5; 10:21–29; 11:10–26; Exodus 6:16–20. The Septuagint reading of Genesis 11:12–13 and Luke 3:36 for Kainan.')}
-<p><b>Where Moses sits.</b> Counting inclusively, Moses is the seventh name from Abraham: Abraham,
+<p>Counting inclusively, Moses is the seventh name from Abraham: Abraham,
 Isaac, Jacob, Levi, Kohath, Amram, Moses. He stands on the far branch, not on ours{c('Genesis 11:26 for Abraham; Exodus 6:16–20 for Levi, Kohath, Amram and Moses; the same line at Numbers 26:57–59 and 1 Chronicles 6:1–3.')}.</p>
 <p>That short chain is a known puzzle inside the text. The three generations from Levi to Moses,
 Kohath and Amram between them, cannot span the four hundred and thirty years the same book gives to the stay in Egypt. The usual explanation is that the
@@ -673,9 +674,9 @@ either.</p>
 <p>There is also a difference worth showing. The family chart counts <b>thirteen</b> names from Adam
 to ʿĀbir. Genesis in the Masoretic text gives fourteen. The Septuagint gives fifteen, adding Kainan
 between Arpachshad and Shelah, and Luke follows the Septuagint{c('Masoretic Genesis 5:3–32 and 11:10–14 give fourteen names from Adam to Eber. The Septuagint inserts Kainan at Genesis 11:12–13, and again at LXX Genesis 10:24 and LXX 1 Chronicles 1:18; Jubilees 8:1–5 has him too. Luke 3:36 follows the Septuagint, though the name is absent from Codex Bezae. Fourteen names in the Masoretic text against fifteen in the Septuagint.')}.</p>
-<p>The difference is one or two names in a list nobody can check, and it changes nothing that matters
+ The difference is one or two names in a list nobody can check, and it changes nothing that matters
 here. We show it because a chart our family uses as a guide should be measured against the text it
-comes from, not the other way round.</p>"""),
+comes from, not the other way round{c('Our reading. The counts are those of the note before: thirteen in the chart, fourteen in the Masoretic text, fifteen in the Septuagint.')}.</p>"""),
 
 
 sect('What the ground says', 'The other account of how this started — and it begins in this governorate')
@@ -695,17 +696,15 @@ Palestinian place-name{c('Alexis Mallon, “Quelques stations préhistoriques de
 <p>The Natufians are often called the first settled people in the world. That is more than the
 evidence carries. Brush huts with prepared floors and bedding at Ohalo II, on the Sea of Galilee, are
 some eight thousand years older, and scholars still argue over how settled the Natufians really
-were{c('Chronology after L. Grosman, “The Natufian Chronological Scheme — New Insights and their Implications,” in Bar-Yosef &amp; Valla (eds), <i>Natufian Foragers in the Levant</i> (2013), 622–37: roughly 13,050–9,550 cal BC, conventionally split into an Early and a Late phase — though T. Richter et al., <i>Scientific Reports</i> 7 (2017), 17025, show the two overlap. For the earlier huts: D. Nadel et al., “Stone Age hut in Israel yields world’s oldest evidence of bedding,” <i>PNAS</i> 101:17 (2004), 6821–26. For the sceptical case on sedentism: Brian Boyd, “On ‘sedentism’ in the Later Epipalaeolithic (Natufian) Levant,” <i>World Archaeology</i> 38:2 (2006), 164–78.')}.</p>
-<p>What we can say is narrower, and still remarkable. <b>They were the first here to build in stone
+were{c('Chronology after L. Grosman, “The Natufian Chronological Scheme — New Insights and their Implications,” in Bar-Yosef &amp; Valla (eds), <i>Natufian Foragers in the Levant</i> (2013), 622–37: roughly 13,050–9,550 cal BC, conventionally split into an Early and a Late phase — though T. Richter et al., <i>Scientific Reports</i> 7 (2017), 17025, show the two overlap. For the earlier huts: D. Nadel et al., “Stone Age hut in Israel yields world’s oldest evidence of bedding,” <i>PNAS</i> 101:17 (2004), 6821–26. For the sceptical case on sedentism: Brian Boyd, “On ‘sedentism’ in the Later Epipalaeolithic (Natufian) Levant,” <i>World Archaeology</i> 38:2 (2006), 164–78.')}. What we can say is narrower, and still remarkable. <b>They were the first here to build in stone
 as a matter of course</b>, and the first to keep base camps lived in through much or all of the year,
 before farming began.</p>
 <p>The best single clue is not a building at all. The house mouse pushes out its wild cousin only
 where people stay put long enough to feed it, and <b>the house mouse appears at Natufian
-sites</b>{c('L. Weissbrod, F. B. Marshall, F. R. Valla, H. Khalaily, G. Bar-Oz, J.-C. Auffray, J.-D. Vigne &amp; T. Cucchi, “Origins of house mice in ecological niches created by settled hunter-gatherers in the Levant 15,000 y ago,” <i>PNAS</i> 114:16 (2017), 4099–4104. Cited here as strong but not unchallenged; it drew a published comment and reply in the same journal.')}.</p>
+sites</b>{c('L. Weissbrod, F. B. Marshall, F. R. Valla, H. Khalaily, G. Bar-Oz, J.-C. Auffray, J.-D. Vigne &amp; T. Cucchi, “Origins of house mice in ecological niches created by settled hunter-gatherers in the Levant 15,000 y ago,” <i>PNAS</i> 114:16 (2017), 4099–4104. Cited here as strong but not unchallenged; it drew a published comment and reply in the same journal. Several of its authors are Israeli; cited for context.')}.</p>
 <p>Below the Natufian floor of the same cave lay something older still. Garrod found a single tooth
 in the Mousterian layer beneath, the layer of the Neanderthal-age stone tools. It is a child’s
-<b>permanent</b> lower first molar, from someone about seven to twelve years old.</p>
-<p>In 2021 a fresh study by micro-CT scan identified the tooth as <b>Neanderthal, the southernmost
+<b>permanent</b> lower first molar, from someone about seven to twelve years old. In 2021 a fresh study by micro-CT scan identified the tooth as <b>Neanderthal, the southernmost
 Neanderthal yet securely identified</b>. On the excavators’ reading, which is disputed, it was found
 with Nubian Levallois stone-working, a technique once treated as a mark of
 <i>Homo sapiens</i>{c('J. Blinkhorn, C. Zanolli, T. Compton, H. S. Groucutt, E. M. L. Scerri, L. Crété, C. Stringer, M. D. Petraglia &amp; S. Blockley, “Nubian Levallois technology associated with southernmost Neanderthals,” <i>Scientific Reports</i> 11 (2021), 2869, DOI 10.1038/s41598-021-82257-6. The specimen is NHMUK PA EM 3869, a lower right first molar of a child from Layer D; it should not be confused with the Natufian burials Garrod found in Layer B above it, and there is still no direct chronometric date on Layer D. <b>The Nubian association was rebutted the following year in the same journal</b> — Hallinan, Barzilai, Bicho, Cascalheira, Demidenko, Goder-Goldberger, Hovers, Marks, Oron &amp; Rose, “No direct evidence for the presence of Nubian Levallois technology and its association with Neanderthals at Shukbah Cave,” <i>Scientific Reports</i> 12 (2022), DOI 10.1038/s41598-022-05072-7 — on the grounds that Layer D is a brecciated palimpsest that cannot be treated as one undisturbed deposit. <b>The tooth is Neanderthal. What it was found with is still argued.</b>')}. The cave is eighteen kilometres from Ramallah, in our own governorate,
@@ -719,30 +718,27 @@ continuously inhabited town in the world”. The tell has known
 gaps. There are several centuries between the Pre-Pottery Neolithic A and B
 (the early farming ages before pottery), more in the Pottery Neolithic, abandonment around 1950 BC,
 and near-abandonment after the Iron Age. The modern town also sits <i>beside</i> the mound, not on
-it.</p>
-<p>Nor is it safely the oldest walled town. <b>The round towers at Tell Qaramel in northern Syria are
+it. Nor is it safely the oldest walled town. <b>The round towers at Tell Qaramel in northern Syria are
 some two thousand years older</b>, and Jericho’s wall has never been traced around the whole
 settlement{c('On the occupation gaps and the making of the “oldest city” claim, see Rachael Sparks, Bill Finlayson, Bart Wagemakers &amp; Josef Briffa (eds), <i>Digging Up Jericho: Past, Present and Future</i> (Oxford: Archaeopress, 2020) — the best single volume on the evidence and its historiography. For the older towers: R. F. Mazurowski &amp; Y. Kanjou (eds), <i>Tell Qaramel 1999–2007</i> (Warsaw: PCMA, 2012), with radiocarbon in Mazurowski et al., <i>Radiocarbon</i> 51:2 (2009), 771–81: the earliest tower c. 10,900–9,670 cal BC.')}.</p>
 <p>UNESCO inscribed the site in 2023 under the State of Palestine. It calls Jericho a sizeable
 permanent settlement and ties it to the shift to a settled way of life. <b>We follow UNESCO’s
 wording</b>, not the tourist one{c('UNESCO World Heritage List no. 1687, “Ancient Jericho/Tell es-Sultan,” inscribed 2023 at the extended 45th session of the World Heritage Committee, Riyadh, under the State of Palestine, on criteria (iii) and (iv). The statement of Outstanding Universal Value describes deposits “dating back to about 10,500 BC” and a “sizeable permanent settlement.” <a href="https://whc.unesco.org/en/list/1687/">whc.unesco.org/en/list/1687</a>.')}.</p>
 <p>What the tower was for is still unresolved. Kathleen Kenyon, who found it in 1952, read the tower
-and wall as fortification. Ofer Bar-Yosef argued they were defences against floods and mudflows.</p>
-<p>Bar-Yosef made the strongest single point in the debate. <b>There is no evidence of burnt
+and wall as fortification. Ofer Bar-Yosef argued they were defences against floods and mudflows. Bar-Yosef made the strongest single point in the debate. <b>There is no evidence of burnt
 settlements, mass casualties or comparable fortifications anywhere in the Levant before the sixth
 millennium BC</b>, some three thousand years later. Anyone who reads the tower as a defence has to
 explain that absence. Others have read the tower as a monument of political power over a prime
-spring, or as a solstice marker{c('Kenyon &amp; Holland (1981) for the defensive reading; Ofer Bar-Yosef, “The Walls of Jericho: An Alternative Interpretation,” <i>Current Anthropology</i> 27:2 (1986), 157–62, for flood defence and the absence-of-warfare argument; Danny Naveh, “PPNA Jericho: A Socio-Political Perspective,” <i>Cambridge Archaeological Journal</i> 13:1 (2003), 83–96; Ran Barkai &amp; Roy Liran, “Midsummer Sunset at Neolithic Jericho,” <i>Time and Mind</i> 1:3 (2008), 273–83.')}. No explanation is agreed, and we set out the disagreement
+spring, or as a solstice marker{c('Kenyon &amp; Holland (1981) for the defensive reading; Ofer Bar-Yosef (an Israeli author, as are Naveh, Barkai and Liran; cited for context), “The Walls of Jericho: An Alternative Interpretation,” <i>Current Anthropology</i> 27:2 (1986), 157–62, for flood defence and the absence-of-warfare argument; Danny Naveh, “PPNA Jericho: A Socio-Political Perspective,” <i>Cambridge Archaeological Journal</i> 13:1 (2003), 83–96; Ran Barkai &amp; Roy Liran, “Midsummer Sunset at Neolithic Jericho,” <i>Time and Mind</i> 1:3 (2008), 273–83.')}. No explanation is agreed, and we set out the disagreement
 rather than pick a side.</p>
 <p>One caution on dates. The figure “8000 BC”, still common in books, is an <b>uncalibrated</b>
 radiocarbon date from Kenyon’s samples, that is, one not yet corrected against the known record of
 the past. Calibrated, the Pre-Pottery Neolithic A at Tell es-Sultan runs roughly 9700/9600 to
 8600/8500 BC, and the tower is about eleven thousand years old, around 9000 BC. We use the calibrated
-figures throughout.</p>
+figures throughout{c('Ofer Bar-Yosef, “The Walls of Jericho: An Alternative Interpretation,” <i>Current Anthropology</i> 27:2 (1986), 157–62, Table 1: the tower’s radiocarbon date is 8300 ± 200 BC (BM-105), which “may mean around 8000 B.C. as estimated by Kenyon”; read online (dash.harvard.edu, 29 November 2026). Lorenzo Nigro, “Tell es-Sultan 2015: A Pilot Project for Archaeology in Palestine,” <i>Near Eastern Archaeology</i> 79:1 (2016), Table 1, gives the Pre-Pottery Neolithic A as 8500/8300–7500 BC on the same radiocarbon scale; read online (iris.uniroma1.it, 29 November 2026). The calibrated range, 9700/9600 to 8600/8500 BC, is the one in general use; we have not found it printed for this site in a page we have read, and it rests on the earlier notes to this entry.')}.</p>
 <p>Who did the digging matters too. Every excavator named so far is European or Israeli, and Jericho
 is usually told only through them. That is not how the mound has actually been dug for
-the last thirty years.</p>
-<p>Since <b>1997</b> Tell es-Sultan has been dug by a joint expedition of the Palestinian Department
+the last thirty years. Since <b>1997</b> Tell es-Sultan has been dug by a joint expedition of the Palestinian Department
 of Antiquities and Cultural Heritage, under the Ministry of Tourism and Antiquities, and Rome «La
 Sapienza». It is directed by Hamdan Taha and Lorenzo Nigro, with Nicolò Marchetti in the early
 seasons. The work is still running, and Lorenzo Nigro and Jehad Yasine have published an interim
@@ -750,11 +746,10 @@ report on the Bronze and Iron Age towns, covering the seasons of 2019–2023{c('
 <p>It is their work, not Kenyon’s, that now describes the <i>town</i> around the tower. By
 <b>Early Bronze II, about 3000–2700 BC</b>, it had an urban plan and a massive system of
 fortification. A double city wall has been traced at the southern and south-western edges of the
-mound. Early Bronze III saw a society centred on a palace, and later settlement spread outside the
-Middle Bronze wall.</p>
+mound. Early Bronze III saw a society centred on a palace, and, by the expedition’s later reports, settlement spread outside the
+Middle Bronze wall{c('Lorenzo Nigro, “Tell es-Sultan/ancient Jericho in the Early Bronze Age II–III,” Sapienza research catalogue (research.uniroma1.it/node/26833, read 29 November 2026): “the organisation of the urban layout and the erection of a massive fortification system during the Early Bronze II” and “the emergence of a palatial society in the following Early Bronze III.” Nigro (2016), as above, for Early Bronze II “3000–2700 b.c.e.”, the double fortification wall at the south-western corner (which he dates to Early Bronze III) and Palace G (Early Bronze IIIB, 2500–2350 BC). Settlement outside the Middle Bronze wall rests on the earlier notes; we did not find it in the pages we read.')}.</p>
 <p>The file on which UNESCO inscribed the site in 2023 <b>was prepared by a Palestinian team</b>
-under that same ministry{c('Hamdan Taha, “Tell es-Sultan, Ancient Jericho,” <i>This Week in Palestine</i>: “Following the transfer of authority to the Palestinian Authority in 1994, the Palestinian Department of Antiquities, working jointly with La Sapienza University of Rome, resumed the work at Tell es-Sultan,” and the nomination file was “being prepared by a team of experts under the auspices of the Ministry of Tourism and Antiquities.” Inscribed 2023 as World Heritage no. 1687, under the State of Palestine.')}.</p>
-<p>The tower is still Kenyon’s find, and what it was for is still unresolved. But the town around it
+under that same ministry{c('Hamdan Taha, “Tell es-Sultan, Ancient Jericho,” <i>This Week in Palestine</i>: “Following the transfer of authority to the Palestinian Authority in 1994, the Palestinian Department of Antiquities, working jointly with La Sapienza University of Rome, resumed the work at Tell es-Sultan,” and the nomination file was “being prepared by a team of experts under the auspices of the Ministry of Tourism and Antiquities.” Inscribed 2023 as World Heritage no. 1687, under the State of Palestine.')}. The tower is still Kenyon’s find, and what it was for is still unresolved. But the town around it
 has been dug again, dated again and published by the people whose town it is, and we cite them
 for it.</p>
 {FIX('Jericho told entirely through Sellin and Watzinger, Garstang, Kenyon and Bar-Yosef — every excavator named in the entry European or Israeli.',
@@ -762,7 +757,7 @@ for it.</p>
         'Not a factual correction but a correction of attribution, and the book’s own standard requires it: <i>Palestinian and Arab scholarship is cited as the source, and the foreign partner as the route.</i> The Neolithic tower remains Kenyon’s discovery and is still credited to her; what changes is that the Bronze Age town, the fortifications and the site’s present interpretation are credited to the expedition that produced them.')}"""),
 
 ent('the whole of it', 'attested', False, 'What this land is made of',
- 'Before the story starts moving, here is one picture of the whole of it. It shows <b>fifteen thousand years of people living on this ridge and around it</b>, drawn as a cut through a tell, a mound built up from layer upon layer of settlement. Our own family walks in at the third layer from the top.',
+ 'Before the story starts moving, here is one picture of the whole of it. It shows <b>fifteen thousand years of people living on this ridge and around it</b>, drawn as a cut through a tell, a mound built up from layer upon layer of settlement. Our own family walks in at the third layer from the top' + c('The figure below is our own drawing. Each of its layers rests on the entries that carry the sources: Shuqba, Jericho and the first villages in this chapter, and the later layers in the chapters after it. The fifteen thousand years run from the Natufians, about 13,000 BC, to the present.') + '.',
  fig(F4.fig_layers(),'The land, drawn as a tell — fifteen thousand years of layering',
   'Read it from the bottom up, the way a section is dug. <b>Nothing in this column replaces the layer beneath it.</b> Arrivals are absorbed; only the Franks, in the thin purple band, come and go again. Our family arrives in the Ottoman layer, three from the top, into a land that had already been lived in continuously for more than eleven thousand years. <i>The layers are drawn thick enough to read, not to scale in time; every date in the column is calibrated and sourced in the entries around this figure.</i>',
   'Our own entries throughout: the deep layers from the entries that follow in this chapter, the later ones from the chapters after it.')),
@@ -789,15 +784,14 @@ begun about 256 BC, are still running today{c('UNESCO World Heritage List no. 10
 terms: <i>“There was for Sabaʾ, in their dwelling-place, a sign: two gardens, on the right hand and
 on the left”</i>{c('Qurʾān 34 (Sūrat Sabaʾ):15. The chapter takes its name from the kingdom.')}.</p>
 <p>So the pieces fit together. Genesis puts Joktan’s sons in this country. Arab tradition knows
-Joktan as Qaḥṭān, father of the southern Arabs, and counts the Azd among his descendants: Qaḥṭān’s son is Yaʿrub, Yaʿrub’s grandson is Sabaʾ, and six generations below Sabaʾ comes al-Azd (al-Azd son of al-Ghawth son of Nabt son of Mālik son of Zayd son of Kahlān son of Sabaʾ son of Yashjub son of Yaʿrub son of Qaḥṭān, as Ḥaddādīn, <i>Dawlat al-Ghasāsina</i> (2024), p. 9, gives it). The Qurʾān describes its
+Joktan as Qaḥṭān, father of the southern Arabs, and counts the Azd among his descendants: Qaḥṭān’s son is Yaʿrub, Yaʿrub’s grandson is Sabaʾ, and six generations below Sabaʾ comes al-Azd (al-Azd son of al-Ghawth son of Nabt son of Mālik son of Zayd son of Kahlān son of Sabaʾ son of Yashjub son of Yaʿrub son of Qaḥṭān, as Ḥaddādīn, <i>Dawlat al-Ghasāsina</i> (2024), p. 9, gives it){c('Ḥaddādīn (2024), printed p. 9: “al-Azd ibn al-Ghawth ibn Nabt ibn Malik ibn Zayd ibn Kahlan ibn Saba’ ibn Yashjub ibn Ya’rub ibn Qahtan,” with the Arabic beside it. Genesis 10:25–29 for Joktan’s sons and Qurʾān 34:15 for the gardens, as cited above. That Arab tradition knows Joktan as Qaḥṭān is the genealogists’ own equation, which we print as theirs.')}. The Qurʾān describes its
 gardens. <b>Our family’s 1953 manuscript dates the dam’s monumental phase to the seventh century
 BC</b>, and the inscriptions put the dam’s first works in that period.</p>
 <p>Three cautions belong here. Genesis says nothing at all about a dam: it is a witness to the
 <i>country</i>, not to the structure. And a 1953 Arabic manuscript that gives a date as “the 7th
 century B.C.” is far more likely to be repeating published European scholarship on Maʾrib than
 remembering anything. <b>It is the one-tradition problem in small, and it applies to our family’s own
-text.</b></p>
-<p>The men who surveyed the oasis do not all give the same date. Ueli Brunner puts the first
+text.</b>{c('Our reading.')} The men who surveyed the oasis do not all give the same date. Ueli Brunner puts the first
 continuous Great Dam in the sixth century BC, and flood irrigation at the Wadi Dhana as far back as the
 third millennium BC{c('Brunner (2014): the Sabaeans closed the wadi with one continuous barrier in the sixth century BC, “the hour of birth of the Great Dam,” where irrigation had begun in the third millennium BC, and the design held for about a thousand years. Kohler (1994) gives about 600 BC. Earlier printings of this book put the first dam-building at 1750–1700 BC; no specialist source we have read gives that date.')}. So “as early as the 7th century B.C.” is close for the
 dam, and late by two thousand years about the site.</p>[[C11]]"""),
@@ -807,17 +801,16 @@ CH(2)
 sect('What the ground says', 'The first people of this land, and the layers they left')
 ent('about 3500–2400 BC', 'attested', False, 'The first villages of this district',
  f"""These are not general claims about “the region”. They are <b>named, excavated and dated sites within a few kilometres of our town</b>. Tell en-Naṣba, on the edge of al-Bīra and about two kilometres from the centre of Ramallah, was a village of about 3500–3300 BC, in the Late Chalcolithic (the Copper Age) and Early Bronze I{c('Tell en-Naṣba, identified with biblical Mizpah, on the edge of al-Bīra. Excavated in five seasons, 1926–1935, by William Frederic Badè for the Pacific School of Religion. The Late Chalcolithic / Early Bronze I village is Stratum 5, c. 3500–3300 BC, after which the site was long abandoned.')}. et-Tell, five kilometres east, was an Early Bronze town lived in from 3200 to 2400 BC{c('et-Tell, generally identified with biblical Ai, 5.3 km east of Ramallah. Excavated by John Garstang (1928), Judith Marquet-Krause (1933–35), Joseph Callaway (1964–70) and Hani Nur el-Din (2005–07). Occupation runs from Early Bronze I through Early Bronze III, c. 3200–2400 BC.')}. ʿAin Samiya, fifteen and a half kilometres north-east, holds a cemetery of shaft tombs from the Intermediate Bronze Age, the time between the Early and Middle Bronze Ages, 2300–2000 BC. The famous ʿAin Samiya goblet came from it{c('ʿAin Samiya and the neighbouring Dhahr Mirzbaneh, east of Kafr Malik. <b>The distance is now checked:</b> the spring and valley of ʿAin Samiya lie at about 31.988° N, 35.333° E (Palestine grid 181/155), some 15.5 km in a straight line north-east of al-Manāra square in Ramallah (31.904° N, 35.203° E). The site: Intermediate Bronze Age (Early Bronze IV) shaft-tomb cemeteries, c. 2300–2000 BC. Paul Lapp excavated Dhahr Mirzbaneh in 1963; Zvi Yeivin excavated ʿAin Samiya in 1970–71. The ʿAin Samiya goblet is an Intermediate Bronze piece, not a Chalcolithic one.')}.""",
- """
+ f"""
 <p>Two mistakes are common in local writing, and we put them right here. ʿAin Samiya is often
 called Chalcolithic. <b>It is Intermediate Bronze Age</b>, some fifteen hundred years later. And
 et-Tell has no Chalcolithic phase at all: its earliest settlement is Early Bronze I, about
-3200 BC.</p>
-<p>We name these places for a simple reason. When we say the people of these hills were never
+3200 BC. We name these places for a simple reason. When we say the people of these hills were never
 replaced, we are not arguing from a general theory about the Levant. <b>We are speaking of ground you
-can walk to from Ramallah in an afternoon</b>, ground that has been dug, dated and published.</p>"""),
+can walk to from Ramallah in an afternoon</b>, ground that has been dug, dated and published{c('For ʿAin Samiya, Yeivin’s excavation of 1970–71 and Lapp’s at Dhahr Mirzbaneh, Intermediate Bronze Age, about 2300–2000 BC; for et-Tell, the excavations of Marquet-Krause and Callaway, from Early Bronze I. Both as cited for the opening of this entry. The second half of the paragraph is our reading.')}.</p>"""),
 
 ent('about 1500 BC', 'attested', False, 'The Canaanite population of these highlands',
- f"""Everything that comes later is added to this people. <b>Lebanese today draw more than ninety per cent of their ancestry from the Bronze Age Canaanite population.</b> People of the southern Levant today, our town among them by inference, carry a large Bronze Age share of the same kind, alongside later mixing{c('Haber et al., “Continuity and Admixture in the Last Five Millennia of Levantine History,” <i>AJHG</i> 101:2 (2017), 274–82 — the >90% figure is measured for <b>present-day Lebanese</b> against Bronze Age Sidon, and it does not stand for “Levantine ancestry” in general. For the southern Levant: Agranat-Tamir et al., <i>Cell</i> 181:5 (2020), 1146–57.')}.""",
+ f"""Everything that comes later is added to this people. <b>Lebanese today draw more than ninety per cent of their ancestry from the Bronze Age Canaanite population.</b> People of the southern Levant today, our town among them by inference, carry a large Bronze Age share of the same kind, alongside later mixing{c('Haber et al., “Continuity and Admixture in the Last Five Millennia of Levantine History,” <i>AJHG</i> 101:2 (2017), 274–82 — the >90% figure is measured for <b>present-day Lebanese</b> against Bronze Age Sidon, and it does not stand for “Levantine ancestry” in general. For the southern Levant: Agranat-Tamir et al. (Israeli lead authors; cited for context), <i>Cell</i> 181:5 (2020), 1146–57.')}.""",
  f"""
 {fig(F.fig_confluence(),'How a people is made',
  'Ten arrivals and one people. Each bar begins when that group enters the record and fades into the common green as it is absorbed. Only the Samaritans keep their own colour to the present; only the Franks stop. Our family’s own stream — Arabs, and Ghassān — is the ninth bar. It was absorbed like the rest, and that is our whole story in one picture.',
@@ -826,14 +819,13 @@ ent('about 1500 BC', 'attested', False, 'The Canaanite population of these highl
 The Philistines, as Chapter 2 shows, are the case that can be measured.{c('Feldman et al., “Ancient DNA sheds light on the genetic origins of early Iron Age Philistines,” <i>Science Advances</i> 5:7 (2019), eaax0061.')}</p>
 <p>They were not driven out. They married their neighbours. The Idumaeans were absorbed by AD 70.
 The Nabataeans’ kingdom became a Roman province in 106 while its people stayed put. <b>The country
-turned Christian, then largely Muslim, by conversion and not by replacement</b>{c('Michael Ehrlich, <i>The Islamization of the Holy Land, 634–1800</i> (Arc Humanities, 2022); Milka Levy-Rubin on Arabization versus Islamization.')}.</p>
+turned Christian, then largely Muslim, by conversion and not by replacement</b>{c('Michael Ehrlich, <i>The Islamization of the Holy Land, 634–1800</i> (Arc Humanities, 2022); Milka Levy-Rubin on Arabization versus Islamization. Both are Israeli authors, cited for context.')}.</p>
 <p>The Samaritans, who never merged, are still on Mount Gerizim, a living point of comparison. The
 Franks, who really did leave, prove the rule by breaking it. <b>They left a trace in the DNA, and
-even that trace faded</b>{c('Haber et al., “A Transient Pulse of Genetic Admixture from the Crusaders in the Near East,” <i>AJHG</i> 104:5 (2019): “present-day populations derive most of their ancestry from local people who preceded the Crusades.”')}.</p>
-<p>So a Christian family claiming descent through Ghassān from Yemen, a Muslim family in the next
+even that trace faded</b>{c('Haber et al., “A Transient Pulse of Genetic Admixture from the Crusaders in the Near East,” <i>AJHG</i> 104:5 (2019): “present-day populations derive most of their ancestry from local people who preceded the Crusades.”')}. So a Christian family claiming descent through Ghassān from Yemen, a Muslim family in the next
 village claiming the Ḥijāz, and the Samaritans of Nablus claiming to have gone nowhere are not making
 rival claims. <b>They are describing different arrivals into the same people.</b> Our own family’s
-arrival is the ninth bar in the chart.</p>"""),
+arrival is the ninth bar in the chart{c('Our reading. That the families of the district descend from one people is what the studies cited above show in general; none has sampled Ramallah’s own families.')}.</p>"""),
 
 ent('nobody can date it, and it is still in use', 'attested', False,
     'The terraces and their stone towers',
@@ -850,24 +842,21 @@ watchtowers over some three thousand dunums</b>{c('Salah Hussein Al-Houdalieh &a
  'A hillside above Ramallah drawn in section. Every riser is a dry-stone wall; every tread is a field; the small domed hut on the third terrace is one of the hundred and sixty-seven. The cutaway shows how the roof closes — each course of stone oversailing the one below until the last two meet, with nothing binding them. <b>The strip along the bottom is the year:</b> the tower is occupied for grain in May and June, for figs and grapes from July to September, and for the olives in October and November.',
  'Al-Houdalieh &amp; Ghadban, <i>International Journal of Architectural Heritage</i> 7:5 (2013), 509–35, for the count and the survey; Ghadban (2012, 2015) for the construction and the seasons.')}
 <p>The roofs of the huts are corbelled. Each course of stone juts out a little over the one below,
-until the last two meet at the top, with nothing binding them.</p>
-<p><b>Nobody can date the terraces.</b> Corbelled dry-stone building is old in this region, probably
-Early Bronze Age in origin. But a terrace wall is not a monument. It is a machine, and a machine in
-use gets repaired.</p>
-<p>The stone that fell out last winter went back in this spring, and the stone beside it may have
+until the last two meet at the top, with nothing binding them. Corbelled dry-stone building is old in this region, probably
+Early Bronze Age in origin. But nobody has yet dated a terrace wall around our town. A terrace wall is not a monument. It is a machine, and a machine in
+use gets repaired. The stone that fell out last winter went back in this spring, and the stone beside it may have
 been set by a Canaanite. A wall that has never been allowed to fall down has no layers to date. The
 survey says so plainly: there is no concrete evidence for when the dry-stone structures of Palestine
 first appeared{c('Ghadban (2015), 37 and 39: corbelled structures “originated mainly in the Near East of the Mediterranean Basin probably at the beginning of the Early Bronze Age,” but there is “no concrete evidence regarding when exactly the dry-stone structures first appeared” in Palestine. <b>This book therefore gives the terraces no date at all rather than an invented one.</b>')}.</p>
 <p>What we can date is the work, because the work follows the seasons and has not changed. The tower
 is used when there is something in the field worth losing: the grain and early fruit in May and June,
 the figs and grapes from July through September, and the olives in October and November. <b>For seven
-months of the year, somebody from the household is sleeping out on the land.</b></p>
-<p>The huts were built together, several men to a tower, and the owner of the ground fed them while
+months of the year, somebody from the household is sleeping out on the land.</b> The huts were built together, several men to a tower, and the owner of the ground fed them while
 they built it{c('Ghadban (2015), 40 and 43, on the three harvest seasons — “early fruit and grain harvest… May and June,” “figs and grape-vines… July through September,” “olive harvesting… October and November” — and on cooperative building: “peasants would mostly collaborate in building the structures,” with the owner providing food. Also Ghadban, “The Architecture of the Palestinian Dry-Stone Hut — Al-mantarah,” <i>Journal of Comparative Cultural Studies in Architecture</i> 6 (2012), 16–25.')}.</p>
 <p>This is our district’s own technology. <b>Of everything in these early pages, it is the one thing
 our own ancestors certainly made with their hands.</b> Later, churches were built by patrons,
 registers were written by clerks, and the armies belonged to somebody else. The terraces were built by
-whoever was going to eat from them. They are still there, and people are still eating from them.</p>
+whoever was going to eat from them. They are still there, and people are still eating from them{c('Our reading. The churches, registers and armies are those of the chapters that follow.')}.</p>
 <p>They are also disappearing. Ghadban’s parallel survey of the walls themselves found roughly
 <b>eighty-seven per cent of them partly collapsed</b>. The causes are land confiscation and settlement
 expansion, the separation wall cutting farmers off from their own plots, the town spreading up its own
@@ -893,15 +882,14 @@ not complaining about an invasion. He is complaining that his neighbours are not
 the whole gang on that field is his. He is filing a labour return.</p>
 <p>This letter is not about our ridge, and we should not make it so. Shunama is Shunem, in the
 Jezreel valley, some eighty kilometres north. The ridge above Ramallah lay in the land the king of
-Jerusalem wrote about.</p>
+Jerusalem wrote about{c('Šunama of EA 365 is the biblical Shunem, as in Moran (1992), cited above; the eighty kilometres are our measure from the map. The letters of the king of Jerusalem are in the same archive and edition.')}.</p>
 <p>We quote it for a different reason. Every document in our story from here to the Ottoman registers
 is written by somebody counting other people: a mayor, a scribe, a bishop, a tax clerk. In every one
 of them, the people being counted are the same people, the ones in the field. <b>The archive names the
-mayors. The corvée is everybody else, and everybody else is our ancestors.</b></p>
-<p>Three thousand years later a qāḍī, a judge of the Islamic court in Jerusalem, will write down six
-men from the village of Ramallah who have promised to plough a hill, and he will name all six. That is
+mayors. The corvée is everybody else, and everybody else is our ancestors.</b> Three thousand years later a qāḍī, a judge of the Islamic court in Jerusalem, will write down six
+men from the village of Ramallah who have promised to farm its land, and he will name all six. That is
 the whole difference between the two ends of our story. It is not who was working, but whether anyone
-wrote down their names.</p>
+wrote down their names{c('Ḥammūdeh (2014), pp. 47–48: the record of 16 Rajab 968 (1 April 1561) names ʿAlī ibn Ḥasan, his brother ʿUmar, Aḥmad ibn Muḥammad Qarʿala, Ghunaym son of Sālim, Mūsā son of Baraka and Isḥāq son of Yaʿqūb, “all of them from the village of Ramallah,” who “swore an oath that from that day on they will develop the lands of the same village.” See chapter 7. The comparison with the Amarna letters is our reading.')}.</p>
 <p><b>What we still don’t know.</b> No terrace wall around our town has yet been dated directly. We
 don’t know what the great tower at Jericho was for: Kathleen Kenyon saw a fortress, and others see a
 work against floods, a monument of the people who held the spring, or a marker of the summer solstice.
@@ -913,7 +901,7 @@ CH(3)
 sect('What the ground says', 'Who else was on this coast and this plateau — and what became of every one of them')
 ent('about 1200 → 1000 BC', 'attested', False,
     'The highlands fill up',
- f'''Around 1200 BC the Late Bronze order of city-states came apart, and the whole region reorganised itself. In the two centuries that followed, the central hill country went from roughly <b>twenty-five settlements to roughly two hundred and fifty</b>, and from a scatter of people to something near forty-five thousand. The new villages were small, unwalled and farming, founded on hilltops nobody had bothered with before{c('The figures are from the archaeological surveys of the central hill country, summarised in Israel Finkelstein, <i>The Archaeology of the Israelite Settlement</i> (Jerusalem: Israel Exploration Society, 1988), and revisited in Finkelstein &amp; Neil Asher Silberman, <i>The Bible Unearthed</i> (New York: Free Press, 2001). For the population estimate and the ethnogenesis models, Ann E. Killebrew, <i>Biblical Peoples and Ethnicity</i> (Atlanta: SBL, 2005). <b>These are survey counts, not excavation counts</b> — the great majority of the 250 sites have been walked and sherded, not dug.')}. Nothing like it happened on the coast, in the Jordan valley, or anywhere a migration would have had to come from.''',
+ f'''Around 1200 BC the Late Bronze order of city-states came apart, and the whole region reorganised itself. In the two centuries that followed, the central hill country went from roughly <b>twenty-five settlements to roughly two hundred and fifty</b>, and from a scatter of people to something near forty-five thousand. The new villages were small, unwalled and farming, founded on hilltops nobody had bothered with before{c('The figures are from the archaeological surveys of the central hill country, summarised by Israeli authors, cited here for context: Israel Finkelstein, <i>The Archaeology of the Israelite Settlement</i> (Jerusalem: Israel Exploration Society, 1988), and revisited in Finkelstein &amp; Neil Asher Silberman, <i>The Bible Unearthed</i> (New York: Free Press, 2001). For the population estimate and the ethnogenesis models, Ann E. Killebrew, <i>Biblical Peoples and Ethnicity</i> (Atlanta: SBL, 2005). <b>These are survey counts, not excavation counts</b> — the great majority of the 250 sites have been walked and sherded, not dug.')}. Nothing like it happened on the coast, in the Jordan valley, or anywhere a migration would have had to come from.''',
  f"""
 {fig(F4.fig_highland_fill(), 'The highlands fill up, and nowhere else empties out',
  'One dot for every settlement the surveys found. <b>The jump is real and it is local.</b> A tenfold increase in two centuries is a great deal of people — but they appear in the hills without appearing to leave anywhere else, and they arrive carrying the same cooking pots as the country they are already in.',
@@ -923,12 +911,12 @@ destruction</b>: the highland villages are new foundations on empty ground, not 
 over. They find no new pottery tradition: the cooking pots carry on the local Late Bronze styles, and
 people arriving from outside bring their own kitchen. And they find no matching emptying-out
 elsewhere. If these tens of thousands had walked in from the coast or the valley, the coast and the
-valley would show it, and they do not{c('On the absence of a destruction horizon and the continuity of the ceramic repertoire, William G. Dever, <i>Who Were the Early Israelites and Where Did They Come From?</i> (Grand Rapids: Eerdmans, 2003); Avraham Faust, <i>Israel’s Ethnogenesis</i> (London: Equinox, 2006), which argues for a distinct highland identity forming <i>in situ</i> rather than arriving; and Killebrew (2005) for the multi-origin model — local Canaanites, sedentarising pastoralists, and marginal groups the Egyptian records call <i>ʿapiru</i> and <i>Shasu</i>.')}.</p>
+valley would show it, and they do not{c('On the absence of a destruction horizon and the continuity of the ceramic repertoire, William G. Dever, <i>Who Were the Early Israelites and Where Did They Come From?</i> (Grand Rapids: Eerdmans, 2003); Avraham Faust, <i>Israel’s Ethnogenesis</i> (London: Equinox, 2006; an Israeli author, cited for context), which argues for a distinct highland identity forming <i>in situ</i> rather than arriving; and Killebrew (2005) for the multi-origin model — local Canaanites, sedentarising pastoralists, and marginal groups the Egyptian records call <i>ʿapiru</i> and <i>Shasu</i>.')}.</p>
 <p>So where did they come from? <b>From the country itself.</b> The evidence points to a people
 forming in place: highland farmers already there, herders settling down, and people moving up off the
 failing lowland city-states. There was no single origin. It was
 the ordinary churn of a region reorganising itself after a collapse, and every strand of it was
-already local.</p>
+already local{c('Killebrew (2005), as in the note before, for the model of many local origins: Canaanites of the lowlands, herders settling down, and the groups the Egyptian records call ʿapiru and Shasu. The wording is ours.')}.</p>
 {fig(F4.fig_iron_ridge(), 'The ridge in the Iron Age, and the gap in the middle',
  'Every excavated Iron Age site within a morning’s walk. <b>Khirbet Raddana lies on the edge of Ramallah and al-Bīra</b>, about 800 metres north of al-Manāra (its excavators placed it “in Bireh”) — a village of the twelfth and eleventh centuries BC, on Ramallah’s doorstep, excavated over four salvage seasons between 1969 and 1974 and since built over by the town’s own growth. The dashed ring is Ramallah, which is not there yet and will not be for two and a half thousand years.',
  'Callaway and Cooley at Khirbet Raddana and et-Tell; Badè at Tell en-Naṣbeh; al-Houdalieh &amp; Sauders (2009) on what urban growth has since done to these sites.')}
@@ -943,7 +931,7 @@ then Israelite and Judaean, then Hellenised (Greek in language and ways), then C
 conversion, then in large part Muslim by conversion, then Palestinian. <b>These are names taken by a
 people, not peoples replacing one another.</b> Our family is inside that continuity, and so is everyone
 else who ever farmed these terraces. Nobody on this ridge is a newcomer, and nobody on it is the only
-one who was here.</p>"""),
+one who was here{c('Our reading. Each stage of it is told, with its sources, in the chapter that belongs to it.')}.</p>"""),
 
 ent('the names on the ground', 'documents', False,
     'The Bible as a map of our district',
@@ -967,18 +955,17 @@ the ground say the same thing. Whoever named that hill knew what was on it.</p>
 It is the ground between al-Bīra and Ṭaybeh. <b>Its names were kept by the people who farmed those
 hills and went on saying the words</b>, not in a library, not by a church, not by a state. When we say
 the people of this ridge were never replaced, the map of the Bible is part of the evidence. A replaced
-people forgets the names.</p>"""),
+people forgets the names{c('Our reading, from the identifications in this entry and its notes.')}.</p>"""),
 
 ent('about 1175–840 BC', 'attested', False, 'The neighbours, near and across the Jordan',
- 'While the highland villages went on terracing the same slopes, the coast and the plateau filled up with peoples whose names are still in the language. The Philistines lived at Gaza, Ashkelon and Ashdod, the Phoenicians at Tyre and Sidon, and the Arameans inland at Damascus. Across the river were Moab, Ammon and Edom. <b>Every one of them was in time absorbed into the people of this region, and not one of them replaced it.</b>',
+ 'While the highland villages went on terracing the same slopes, the coast and the plateau filled up with peoples whose names are still in the language. The Philistines lived at Gaza, Ashkelon and Ashdod, the Phoenicians at Tyre and Sidon, and the Arameans inland at Damascus. Across the river were Moab, Ammon and Edom. <b>Every one of them was in time absorbed into the people of this region, and not one of them replaced it.</b>' + c('For the peoples of the coast and the plateau in these centuries, Killebrew (2005), as cited for the highlands. That they were absorbed and replaced no one is our reading of the ancient-DNA studies cited in chapter 1 and in this entry.'),
  f"""
 <p>One of these neighbours matters directly to our family. The plateau our tradition names as its
 road out, Karak and Shawbak, is ancient Moab and ancient Edom. <b>Karak itself is generally identified
-with the Kir of Moab of the Hebrew Bible.</b></p>
+with the Kir of Moab of the Hebrew Bible.</b>{c('Isaiah 15:1 names “Kir of Moab”; 2 Kings 3:25 has Kir-hareseth in the same war as the Mesha Stele. The identification with Karak is the usual one and rests on the name and the place; no inscription found at Karak confirms it.')}</p>
 <p>And Moab left a document. The Mesha Stele, a stone cut about 840 BC and found at Dhībān in 1868,
 is the longest Iron Age inscription anyone has recovered from this landscape. It is written in
-Moabite, a language so close to Hebrew that it can be read straight off the stone.</p>
-<p>It can also be checked against scripture, because both sides wrote the war down. The stele is King
+Moabite, a language so close to Hebrew that it can be read straight off the stone. It can also be checked against scripture, because both sides wrote the war down. The stele is King
 Mesha’s account of throwing off Israelite overlordship. <b>2 Kings 3 is the same war from the other
 side</b>, and names the same king: <i>“Mesha king of Moab was a sheep-master”</i>{c('2 Kings 3:4–27, and the Mesha Stele (the Moabite Stone), Louvre AO 5066, found at Dhībān in 1868. The stele names <span class="he">מלך ישראל</span> — the king of Israel — and the god <span class="he">יהוה</span>, the earliest occurrence of the divine name in an inscription outside the Bible. The two accounts agree on the participants and the shape of the conflict and disagree, as one would expect, about who won.')}. So we have
 two accounts of one campaign, one on stone and one in scripture, each of them the enemy’s version of
@@ -988,7 +975,7 @@ about itself for nearly three thousand years.</p>
 southern-European-related ancestry whose source population is not yet pinned down, and the arrival is
 visible in the ancient DNA at Ashkelon. Then, within no more than two centuries, the signal is gone.
 They did not leave. They married their neighbours. <b>That is what happens in this country to
-everybody who comes</b>, and it is what happened to our family too, three thousand years later.</p>""" + fig(R.fig_peoples(),
+everybody who comes</b>, and it is what happened to our family too, three thousand years later{c('Feldman et al., <i>Science Advances</i> 5:7 (2019), eaax0061, as cited in chapter 1. The authors, in the Max Planck Institute’s release of 3 July 2019: “a European derived ancestry was introduced in Ashkelon around the time of the Philistines’ estimated arrival,” and “within no more than two centuries, this genetic footprint introduced during the early Iron Age is no longer detectable.” The date of about 1175 BC is the usual date for the arrival, not the paper’s own. The last sentence is our reading.')}.</p>""" + fig(R.fig_peoples(),
  'The peoples of this land do not replace one another — they overlap',
  'Each band is a language and an identity, not a population. They run into and over one another for four thousand years, and the genetics now say the population underneath them is largely continuous. <b>Only the Samaritans kept a separate identity to the present; only the Franks genuinely left.</b> The gold line is 1562, the year the family arrives on the ridge — into a landscape that has been continuously inhabited since long before the first band on this chart.',
  'Haber et al. (2017, 2019); Feldman et al. (2019); Agranat-Tamir et al. (2020) (Israeli authors; cited for context); Killebrew (2005); the Amarna correspondence; Samaritan census figures.')),
@@ -1002,8 +989,7 @@ ent('745–681 BC', 'documents', False, 'Assyria writes the land down',
 <p>At the other end of our family’s story, <b>the incense road was already running</b> in these
 centuries. Pliny, writing much later, in the first century AD, describes it in detail. The frankincense of South Arabia was gathered at Sabota,
 which is Shabwa, in Ḥaḍramawt. Ḥaḍramawt is the land of Hazarmaveth, one of Joktan’s thirteen sons in
-the Genesis list we met in Chapter 1. At Sabota a tenth of the incense was tithed to the god at a single gate.</p>
-<p>From Sabota the incense was carried on to Thomna, capital of the Gebbanites, a neighbouring
+the Genesis list we met in Chapter 1. At Sabota a tenth of the incense was tithed to the god at a single gate. From Sabota the incense was carried on to Thomna, capital of the Gebbanites, a neighbouring
 people, and from there it went <b>1,487½ miles by camel to Gaza
 on the Palestinian coast, in sixty-five stages</b>. Pliny even totals the bill. Water, fodder, lodging
 and tolls came to 688 denarii (Roman silver coins) a camel, before a single Roman customs officer was
@@ -1013,13 +999,13 @@ two thousand years before Rāshid crossed the Jordan, <b>a permanent, tolled, ma
 joined the country scripture gives our family to the country our family now lives in</b>. It ended at
 Gaza, some eighty kilometres south-west of the ridge. The migration our tradition remembers did not
 need to invent a route. It only needed to use one that had been open, in both directions, for the
-better part of a thousand years.</p>"""),
+better part of a thousand years{c('Our reading. The road is Pliny’s, as above. The dam’s first recorded breach is dated 455 (chapter 4), and Rāshid’s crossing belongs to the sixteenth century (chapter 7). The eighty kilometres from the ridge to Gaza are our measure from the map.')}.</p>"""),
 
 CH(5)
 
 sect('What the ground says', 'Five empires in five centuries, and a village that does not move')
 ent('539–63 BC', 'documents', False, 'Six sovereigns over one ridge',
- 'Cyrus took Babylon in 539, and the edict of return is usually dated 538. Alexander came in 332. Then came the Ptolemies, the Seleucids and the Hasmoneans, a Judaean royal house, and Pompey in 63 BC. <b>Five changes of sovereign in five centuries, and no change of population.</b> The district around Jifnā, the Roman Gophna, began in the Hellenistic age of the Greek kings. Rome would inherit it, and Pliny would write it down. Rome did not invent this landscape; it took delivery of it.',
+ 'Cyrus took Babylon in 539, and the edict of return is usually dated 538. Alexander came in 332. Then came the Ptolemies, the Seleucids and the Hasmoneans, a Judaean royal house, and Pompey in 63 BC. <b>Five changes of sovereign in five centuries, and no change of population.</b> The district around Jifnā, the Roman Gophna, began in the Hellenistic age of the Greek kings. Rome would inherit it, and Pliny would write it down. Rome did not invent this landscape; it took delivery of it' + c('The reign dates are the ones conventionally given, as in the figure in this entry: Cyrus at Babylon in 539 BC, the edict of return usually dated 538, Alexander in 332, Pompey in 63 BC. That the toparchy of Gophna is Hellenistic in origin and was inherited by Rome: Pliny and Josephus, as cited in “Rome writes the district down” and “Life on the ridge in AD 30”. “No change of population” is our reading; no census of these centuries exists.') + '.',
  f"""
 <p>The period left ordinary paperwork, which is the best kind of evidence there is. The Zenon papyri
 are the working letters of an agent of Ptolemy II’s finance minister. <b>He was travelling through
@@ -1044,14 +1030,14 @@ ent('63 BC → AD 77', 'documents', False, 'Rome writes the district down',
  'Pliny, NH V.70; Josephus, BJ III.54–55; Eusebius, Onomasticon; the Madaba mosaic; Tappy, NEA 75 (2012); al-Houdalieh on Khirbet et-Tireh.')}
 <p>The hills our family would one day reach were not a wilderness. They were an imperial district with
 a paved highway down the middle. This was the road from Aelia Capitolina, as Rome called Jerusalem, to
-Neapolis, today’s Nablus, milestoned and measured.</p>
-<p>Eusebius later used this road as his surveyor’s baseline. Bethel, he writes, is <i>“twelve miles
+Neapolis, today’s Nablus, milestoned and measured{c('Nur Masalha, <i>Palestine: A Four Thousand Year History</i> (2018), p. 89, for Aelia Capitolina, Hadrian’s name for Jerusalem. The road and its milestones as in the note that follows.')}. Eusebius later used this road as his surveyor’s baseline. Bethel, he writes, is <i>“twelve miles
 from Jerusalem, to the right of the road going to Neapolis.”</i>{c('Eusebius, <i>Onomasticon</i>, s.vv. Baithel, Silo; ed. Klostermann (1904); Notley &amp; Safrai (Brill, 2005). The road’s milestones catalogued by Thomsen, <i>ZDPV</i> 40 (1917).')} <b>When our family walks up
 this ridge in 1562, and when the first emigrants ride down it in 1901, they are using a road Rome
 paved.</b></p>
 <p>Two kilometres from the future town centre lies Khirbet et-Tireh (a khirbet is a ruined site). It
 has two churches, a monastery and an oil press, excavated by Salah al-Houdalieh, and it shows the
-ground itself was lived on from the Hellenistic and Roman periods into the early Islamic, and its oil press stayed in use into late Ottoman times{c('Salah al-Houdalieh (al-Quds University), excavations at Khirbet et-Tireh from 2013 — two contemporaneous churches, a monastery and an oil press (S. H. Al-Houdalieh, “The Byzantine Church of Khirbet et-Tireh,” <i>Journal of Eastern Mediterranean Archaeology &amp; Heritage Studies</i> 2:3 (2014), 188–208, doi:10.5325/jeasmedarcherstu.2.3.0188, on the western church; and <i>Archaeological Discovery</i> 4 (2016), 48–67, doi:10.4236/ad.2016.41005, on the eastern church and the two churches’ common dates, fourth–fifth century to the end of the Umayyad period), two kilometres west of the present town centre; the settlement covers some thirty thousand square metres. Hamdan Taha at ʿAbūd. See the bibliography, §XVIII and §XXIX. The excavation does not show an unbroken occupation, and the press was not abandoned after the earthquake of 749. Al-Houdalieh’s publication of it says: <b>“we believe that the press facility itself was maintained in continuous use from the Byzantine through the late Ottoman periods.”</b> Salah Hussein al-Houdalieh, “The Oil Press Complex of Khirbat al-Tira,” <i>Jerusalem Quarterly</i> 62 (2015), 84–96.')}. Al-Quds University dug the eastern church between 2013 and 2015. Its floor was a mosaic of birds, fish, animals and people; in the first half of the eighth century every figure was picked out and filled with plain white stones, and about 749 an earthquake brought the church down. Its coins run from the Byzantine emperor Constantius II to the Umayyad caliphs, so Christians prayed here under Christian and then Muslim rulers{c('Salah Hussein al-Houdalieh, “The Byzantine Eastern Church of Khirbet et-Tireh,” <i>Archaeological Discovery</i> 4 (2016), 48–67, DOI 10.4236/ad.2016.41005: the dig was “carried out during the summers of 2013 to 2015”; the figures “were picked out and replaced crudely with white tesserae”; the earthquake of “ca. 749 A.D.”; coins of Constantius II and of the Umayyad period.')}. Only the name Ramallah is missing from every text. The neighbours are Roman, the
+ground itself was lived on from the Hellenistic and Roman periods into the early Islamic, and its oil press stayed in use into late Ottoman times{c('Salah al-Houdalieh (al-Quds University), excavations at Khirbet et-Tireh from 2013 — two contemporaneous churches, a monastery and an oil press (S. H. Al-Houdalieh, “The Byzantine Church of Khirbet et-Tireh,” <i>Journal of Eastern Mediterranean Archaeology &amp; Heritage Studies</i> 2:3 (2014), 188–208, doi:10.5325/jeasmedarcherstu.2.3.0188, on the western church; and <i>Archaeological Discovery</i> 4 (2016), 48–67, doi:10.4236/ad.2016.41005, on the eastern church and the two churches’ common dates, fourth–fifth century to the end of the Umayyad period), two kilometres west of the present town centre; the settlement covers some thirty thousand square metres. Hamdan Taha at ʿAbūd. See the bibliography, §XVIII and §XXIX. The excavation does not show an unbroken occupation, and the press was not abandoned after the earthquake of 749. Al-Houdalieh’s publication of it says: <b>“we believe that the press facility itself was maintained in continuous use from the Byzantine through the late Ottoman periods.”</b> Salah Hussein al-Houdalieh, “The Oil Press Complex of Khirbat al-Tira,” <i>Jerusalem Quarterly</i> 62 (2015), 84–96.')}.</p>
+<p>Al-Quds University dug the eastern church between 2013 and 2015. Its floor was a mosaic of birds, fish, animals and people; in the first half of the eighth century every figure was picked out and filled with plain white stones, and about 749 an earthquake brought the church down. Its coins run from the Byzantine emperor Constantius II to the Umayyad caliphs, so Christians prayed here under Christian and then Muslim rulers{c('Salah Hussein al-Houdalieh, “The Byzantine Eastern Church of Khirbet et-Tireh,” <i>Archaeological Discovery</i> 4 (2016), 48–67, DOI 10.4236/ad.2016.41005: the dig was “carried out during the summers of 2013 to 2015”; the figures “were picked out and replaced crudely with white tesserae”; the earthquake of “ca. 749 A.D.”; coins of Constantius II and of the Umayyad period.')}. Only the name Ramallah is missing from every text. The neighbours are Roman, the
 ground is Byzantine, and the name will come with the Crusader records, in 1186.</p>"""),
 
 ent('about AD 30', 'documents', False, '“A city called Ephraim”',
@@ -1065,9 +1051,8 @@ Madaba{c('Avi-Yonah, <i>The Madaba Mosaic Map</i> (1954), no. 41; Donner no. 43;
 going up to the festivals take their journeys through the country of the Samaritans</b>{c('Josephus, <i>Antiquitates</i> XX.118; cf. <i>BJ</i> II.232. The Gospels assume both routes: Luke 9:51–53 and John 4:3–5 the ridge, Mark 10:1 the Jordan valley.')}. That is the ridge route, past the site of Ramallah.</p>
 <p>In 451, at the Council of Chalcedon, Jerusalem became a Patriarchate, the seat of one of the
 church’s senior bishops. The church our family belongs to took the form it still
-has{c('The see of Jerusalem elevated to patriarchal rank at the Council of Chalcedon, 451; on the continuity of its structures through the early Islamic period, Milka Levy-Rubin, <i>ARAM</i> 15 (2003).')}.</p>
-<p><b>Our family’s faith did not arrive with us in 1562.</b> It was already here, and it is one of the
-things that never left.</p>"""),
+has{c('The see of Jerusalem elevated to patriarchal rank at the Council of Chalcedon, 451; on the continuity of its structures through the early Islamic period, Milka Levy-Rubin (an Israeli author; cited for context), <i>ARAM</i> 15 (2003).')}. Our family’s faith did not arrive with us in 1562. It was already here, and it is one of the
+things that never left{c('Our reading; chapter 4 tells how the hills became Christian.')}.</p>"""),
 
 ent('about AD 27–30', 'scripture', False, 'The roads Jesus used',
  f'''The Gospels are not set <i>near</i> our district. <b>They are set in it.</b> Put every place they name at its real position, and the whole of it fits inside a day’s walk of the hill on which Ramallah now stands. Jerusalem is fourteen kilometres away, Bethany fifteen, Jericho twenty-three, and Ephraim eleven{c('Distances are great-circle measurements from the centre of present-day Ramallah (31.8996° N, 35.2042° E) to the accepted site of each place. Every distance printed on a plate in this book is now computed from that point and the site’s own plotted coordinates, so a label cannot drift away from the dot it belongs to. <b>Eṭ-Ṭaybeh measures 10.7 km, printed as eleven.</b>')}.''',
@@ -1075,24 +1060,23 @@ ent('about AD 27–30', 'scripture', False, 'The roads Jesus used',
 {fig(F4.fig_jesus_road(), 'The roads he used, and the ridge they run along',
  'Left, the country: the two roads between Galilee and Jerusalem, and where this ridge sits on one of them. Centre, the district within a day’s walk. Right, what the Gospels say is at each place. <b>Every marker is graded on the identification of the site, never on the verse.</b> Green is named in the Gospels at a securely identified place; grey is named in the Roman record but not in the Gospels; the dashed violet rings are medieval pilgrim tradition, printed and labelled as tradition.',
  'John 11:54; Luke 2:41–46, 10:30, 19:1, 24:13; Josephus, Ant. XX.118 and BJ IV.550–51, VI.113–15; Robinson &amp; Smith (1841); Pringle, Churches of the Crusader Kingdom.')}
-<p><b>Start with the road, because the road is the part that is certain.</b> There were two ways from
+<p>Start with the road, because the road is the part that is certain. There were two ways from
 Galilee to Jerusalem: down the Jordan valley and up through Jericho, or straight down the watershed,
-the high spine of the hills, through Samaria.</p>
-<p>Josephus says plainly which one Galilean pilgrims used: <i>“It was the custom of the Galileans,
+the high spine of the hills, through Samaria. Josephus says plainly which one Galilean pilgrims used: <i>“It was the custom of the Galileans,
 when they came to the holy city at the festivals, to take their journeys through the country of the
 Samaritans”</i>{c('Josephus, <i>Antiquitates</i> XX.118; the same episode at <i>BJ</i> II.232. The Gospels assume both routes are available: Luke 9:51–53 and John 4:3–5 take the ridge, Mark 10:1 the valley.')}. The watershed road runs along the top of our ridge, within sight of the
 future town, and Rome later paved it and set milestones along it{c('Eusebius uses the Jerusalem–Neapolis road as his surveyor’s baseline in the <i>Onomasticon</i>, locating Bethel “twelve miles from Jerusalem, to the right of the road going to Neapolis”; the milestones were catalogued by Thomsen, <i>ZDPV</i> 40 (1917).')}.</p>
-<p><b>Three times a year, at Passover, Pentecost and Tabernacles, the pilgrims of Galilee came down
-past this hill.</b> That is not a claim of faith. It rests on a road, a custom recorded by a
-witness of the time, and a count of milestones.</p>
+<p>Three times a year, at Passover, Pentecost and Tabernacles, the pilgrims of Galilee came down
+past this hill. That is not a claim of faith. It rests on a road, a custom recorded by a
+witness of the time, and a count of milestones{c('Deuteronomy 16:16 for the three feasts at which every man was to appear in Jerusalem; the custom of the Galileans and the milestones as in the two notes before. That the pilgrims passed this hill is our reading of the road’s line.')}.</p>
 <p>Now to the one town on this ridge the Gospels actually name. John says that when it became unsafe
 for Jesus near Jerusalem he <i>“went thence unto a country near to the wilderness, into a city called Ephraim,
 and there continued with his disciples”</i>{c('John 11:54 (King James Version): <span class="gk">εἰς Ἐφραὶμ λεγομένην πόλιν</span>. The identification with eṭ-Ṭaybeh is standard from Robinson (1841) and the <i>Survey of Western Palestine</i>, and is supported by the sixth-century Madaba mosaic, which captions the place <span class="gk">Εφρων ἡ Εφραια ἔνθα ἦλθεν ὁ Κ(ύριο)ς</span> — “Ephron, also Ephraia, where the Lord went.”')}.</p>
 <p>Ephraim is generally taken to be today’s Ṭaybeh. Look at where it sits on the map. It is on the last inhabited edge of the ridge, and east of
 it the land falls away into the wilderness of the Jordan rift. <b>The verse describes this place
 accurately</b>: a town at the end of the settled country, with the desert starting at its feet, which
-is exactly what a man withdrawing from Jerusalem would want. And it is still, today, the last entirely
-Christian town in Palestine.</p>
+is exactly what a man withdrawing from Jerusalem would want. And today it is often described as the last entirely
+Christian town in Palestine{c('Our reading of the map, with the identification of Ephraim as in the note before. That Ṭaybeh is the last entirely Christian town in Palestine is how the town is usually described; we have not checked it against a census.')}.</p>
 <p>Two more places on this map belong to the beliefs of the neighbours rather than to the evidence,
 and we mark them that way. At <b>al-Bīra</b>, one and a half kilometres from the centre of Ramallah,
 there is a Crusader church. It is in the record by 1128, and the German pilgrim Theodoric described it
@@ -1104,23 +1088,21 @@ century, and the Franciscans adopted it in 1335{c('Al-Qubeiba is one of four can
 <p>Neither place is evidence about the first century. What they show is worth saying: <b>for eight
 hundred years the people living beside this ridge have believed the Gospel happened at their own
 door.</b> That belief is itself a dated, documented, physical fact, with a church and foundations. We
-mark the two places violet and dashed on the map, and leave the reader to weigh them.</p>"""),
+mark the two places violet and dashed on the map, and leave the reader to weigh them{c('Our reading. The eight hundred years run from the al-Bīra church in the record by 1128 and the Emmaus of al-Qubeiba from the thirteenth century, as in the two notes before.')}.</p>"""),
 
 ent('about AD 30', 'documents', False, 'Life on the ridge in AD 30',
  f'''A tax district, a highway and a harvest. <b>The people on these hills in the year of the Gospels were villagers of the Gophna toparchy</b>, one of the ten districts of Judaea, with its capital at Jifnā, about seven kilometres from the future town{c('Pliny, <i>Naturalis Historia</i> V.70, listing Gophna among the ten toparchies of Judaea; Josephus, <i>BJ</i> III.54–55, where Gophna heads the list after Jerusalem. The toparchy is Hellenistic in origin and was inherited, not invented, by Rome.')}. They grew olives and vines on terraces their grandparents had built, pressed oil, and paid it to Rome.''',
  f"""
 <p><b>We cannot name one person who stood on Ramallah’s own hill in AD 30.</b> There is no Ramallah
 yet. The excavations at Khirbet et-Tireh, two kilometres away, show the ground was worked and prayed on
-from the Roman period onward, but no text names a soul on it{c('Salah al-Houdalieh’s excavations at Khirbet et-Tireh, from 2013: two contemporaneous churches, a monastery and an oil press, in use from the Roman period onward; al-Houdalieh’s publication of the press finds it in continuous use into the late Ottoman period, so it was not abandoned after the earthquake of 749 (see the note on the excavation above). The Roman-period phase is the relevant one here; the churches are later.')}.</p>
-<p>What we can name is everything around a person: the district, the road, the crop, the press and the
+from the Roman period onward, but no text names a soul on it{c('Salah al-Houdalieh’s excavations at Khirbet et-Tireh, from 2013: two contemporaneous churches, a monastery and an oil press, in use from the Roman period onward; al-Houdalieh’s publication of the press finds it in continuous use into the late Ottoman period, so it was not abandoned after the earthquake of 749 (see the note on the excavation above). The Roman-period phase is the relevant one here; the churches are later.')}. What we can name is everything around a person: the district, the road, the crop, the press and the
 tax. That is more than most families can say about their ground in any century, let alone the
 first.</p>
 <p>The terraces are the strongest single piece of it. They are the same system we described in Chapter
 1: dry-stone walls with no mortar of any kind, built to hold soil and water on a slope, and worked
-for so long that no one can date their beginning{c('On the dry-stone technique and its continuity: Shadi Ghadban, “Palestinian Dry Stone Structures — An Endogenous Expression of Cultural Landscape,” <i>Journal “Sustainable Development, Culture, Traditions”</i> 1b (2015), 34–46.')}.</p>
-<p>The terraces on the hills Jesus walked through are the terraces our family would one day farm.
-Nobody rebuilt this landscape between the two dates. <b>It was kept up, wall by wall, by whoever was
-living on it.</b></p>
+for so long that no one can date their beginning{c('On the dry-stone technique and its continuity: Shadi Ghadban, “Palestinian Dry Stone Structures — An Endogenous Expression of Cultural Landscape,” <i>Journal “Sustainable Development, Culture, Traditions”</i> 1b (2015), 34–46.')}. The terraces on the hills Jesus walked through are the same system our family would one day farm.
+<b>It was kept up, wall by wall, by whoever was
+living on it</b>, and many of the walls standing today were rebuilt in the last five or six centuries{c('Where standing terraces in the hills near Jerusalem have been dated by luminescence, “all extant terraces were constructed in the past 550-200 years, in the Ottoman period” (Porat and others, European Geosciences Union abstract EGU2015-5473; Israeli authors, cited for context). This rests on an earlier report. None of that dating was done on Ramallah’s own slopes.')}.</p>
 <p>The road was busy, and dangerous. Josephus records Galilean pilgrims attacked at the Samaritan
 village of Ginae on their way up to a festival (one man killed in his first telling, many in his second), and the reprisals and Roman hearings that
 followed{c('Josephus, <i>Antiquitates</i> XX.118–136; <i>BJ</i> II.232–246. Under the procurator Cumanus, c. 51 CE. The affair reached the emperor Claudius.')}. The episode only makes sense if the ridge route carried heavy, regular, mixed
@@ -1134,23 +1116,22 @@ ent('AD 69 → 70', 'documents', False, 'Rome returns, AD 69–70',
 says Jesus withdrew to. <b>They lie four kilometres and eleven kilometres from the centre of today’s
 Ramallah</b>, and they are the two places the Roman army thought worth garrisoning on its way to
 besiege Jerusalem. The Gospel map of this ridge and the Roman army’s map are the same map: the same
-small towns, on the same road, forty years apart.</p>
+small towns, on the same road, forty years apart{c('Our reading. The distances are those of the note before; the forty years run from about AD 30 to the campaign of 69.')}.</p>
 <p>Then the district is used one more time, in the most human detail in this chapter. During the
 siege, Titus took the surrender of a group of Jerusalem’s notables, among them the high priests
 <b>Joseph and Jesus</b>, and the sons of leading families. He <i>“sent them to Gophna, and desired
 them to remain there for the present,”</i> promising that when the war was over he would restore every
-man his property.</p>
-<p>The rebels inside the city then put about that the Romans had killed them, to stop anyone else
+man his property. The rebels inside the city then put about that the Romans had killed them, to stop anyone else
 deserting. So Titus <b>brought the same men back from Gophna</b> and walked them round the walls with
 Josephus, alive, where the defenders could see them{c('Josephus, <i>BJ</i> VI.113–115 (Whiston VI.2.2). Gophna is Jifnā, about 7 km in a straight line from al-Manāra square, the centre of Ramallah.')}.</p>
 <p>So in the summer of AD 70, the surrendered priesthood of Jerusalem was being housed in a village about seven
 kilometres from a hilltop that had no name yet. <b>After the life of Jesus, this ridge was
-the last stage of the road to Jerusalem, and then the place Jerusalem’s survivors were put.</b></p>
+the last stage of the road to Jerusalem, and then the place Jerusalem’s survivors were put.</b>{c('Josephus, <i>BJ</i> VI.113–115, as in the note before. The summing up is our reading.')}</p>
 <p>And then, as we read the evidence, nothing happened to the population. The villages of the Gophna toparchy were not destroyed
 and not emptied. The terraces were not abandoned, and the same names went on being used. Within three
 centuries these hills were Christian, and in the next chapter we show it happened <b>by conversion, not by
 replacement</b>. The people who watched the pilgrims pass in AD 30, and the legions pass in AD 69, are
-the people who were still on this ridge when sixty-three Christian households and eight single men walked up it in 1562.</p>
+the people who were still on this ridge when sixty-three Christian households and eight single men walked up it in 1562{c('Our reading, as the paragraph says. We have read no settlement survey of the Gophna district after AD 70 or 135 that tests it. The count of 1562 is Ḥammūdeh (2014), printed p. 46: the Bayt Jālā families “inhabited Ramallah, accompanied by an additional 27 Christian families also from Bayt Jala and eight unmarried Christian men”, sixty-three households in all with the thirty-six of 1553–54; see chapter 7.')}.</p>
 <p><b>What we still don’t know.</b> We cannot yet name anyone who lived on Ramallah’s own hill in
 these centuries, because no text names a soul there. Within the range given above, the exact date of
 the first sanctuary on Mount Gerizim is still argued. If you know of a
@@ -1164,23 +1145,22 @@ ent('about 250 → about 350', 'documents', False, 'Ghassān named in stone',
  f"""
 <p>Both inscriptions are in Sabaic, the old written language of Yemen. The first, <b>ʿInān 75</b>,
 comes from the middle of the third century AD. It records a Sabaean embassy sent to
-<i>“the kings of the peoples of Ghassān, al-Asd, Nizār and Madhḥij.”</i></p>
-<p>The second, ʿAbadān 1, is about a century later. It has a Ḥimyarite army campaigning
-<i>“between the land of Nizār and the land of Ghassān.”</i></p>
-<p>In both, Ghassān is a <i>shaʿb</i>: a large territorial grouping with kings of its own. ʿAbadān 1
-places it in <b>western and central Arabia</b>, out of Yemen and on the road north.</p>
+<i>“the kings of the peoples of Ghassān, al-Asd, Nizār and Madhḥij.”</i> The second, ʿAbadān 1, is about a century later. It has a Ḥimyarite army campaigning
+<i>“between the land of Nizār and the land of Ghassān.”</i> In both, Ghassān is a <i>shaʿb</i>: a large territorial grouping with kings of its own. ʿAbadān 1
+places it in <b>western and central Arabia</b>, out of Yemen and on the road north{c('ʿInān 75 and ʿAbadān 1, as in the note to the opening of this entry; Christian Robin, “The Peoples beyond the Arabian Frontier in Late Antiquity,” pp. 39 and 44, on Ghassān as “an Arab tribe from western Arabia”, as cited in “The dam cannot have sent them north”. This rests on an earlier report.')}.</p>
 <p>This is one of the most useful things we have found about the name. It does not prove any
 family’s descent, and it never could. What it shows is that <b>“Ghassān” was a real, sizeable,
 politically organised people</b>, named by outsiders, on stone, before any Arabic genealogist wrote
 a word about it. The tradition our family inherited is not describing a literary invention. It is
-describing something that existed.</p>
+describing something that existed{c('Our reading of the two inscriptions above.')}.</p>
 <p>The old scholars did not agree about the name itself. The classical authorities all say Ghassān
 is a water rather than a man. Then they give <b>four locations for it that cannot all be true</b>:
 between Rimaʿ and Zabīd in the Yemeni Tihāma, the coastal plain (Ibn al-Kalbī, the oldest and
 best-supported; Ibn Durayd agrees the name is a water, “neither a father nor a mother”); at the Maʾrib dam itself (Ibn Hishām, and Ibn al-Kalbī as Yāqūt quotes him); at al-Mushallal near al-Juḥfa, on the
 Mecca–Medina road; and one report that it is not a place at all but an animal that fell into a
 water{c('Yāqūt al-Ḥamawī, <i>Muʿjam al-buldān</i>, s.v. <span class="ar">غسان</span>, ed. Wüstenfeld III, 801–2 (Dār Ṣādir IV, 203), who assembles the variants: Naṣr for Rimaʿ/Zabīd; the book of ʿAbd al-Malik b. Hishām (d. 218/833) and, separately, Ibn al-Kalbī for the dam at Maʾrib, which Yāqūt doubts (<i>wa-hādhā fīhi naẓar</i>); an anonymous <i>wa-yuqāl</i> for al-Mushallal near al-Juḥfa; and a <i>wa-qīla</i> that the water was named after an animal that fell into it. The three geographical variants are hundreds of kilometres apart and mutually exclusive.')}.
-The Yemeni geographer <b>al-Hamdānī</b> (d. 945), describing Wādī Rimaʿ in his own country, puts “the place
+</p>
+<p>The Yemeni geographer <b>al-Hamdānī</b> (d. 945), describing Wādī Rimaʿ in his own country, puts “the place
 of the water that used to be called Ghassān” at its lower end, and his modern Yemeni editor adds that the
 water called Ghassān is still known at Rimaʿ today. <b>Two independent Arab authorities, a genealogist and a
 geographer, place the water in the Tihāma of Yemen</b>, on Wādī Rimaʿ{c('al-Hamdānī (d. 945), <i>Ṣifat Jazīrat al-ʿArab</i>, ed. Muḥammad b. ʿAlī al-Akwaʿ, PDF p. 141 (the printed page number is not yet checked against the page image): <span class="ar">وفي أسفل رِمَع موضع الماء الذي كان يسمى غسان</span>; the editor’s note on the same page: <span class="ar">لا يزال الماء المسمى غسان معروفاً برمع إلى عهدنا هذا</span>. ' + D('0945_Hamdani_Sifat_Jazirat_al-Arab_OCR.pdf') + '.')}.</p>
@@ -1200,7 +1180,7 @@ Ghassān</i>. Unvocalised manuscripts do not distinguish any of these{c('Al-Sam�
 <p style="max-width:none"><i>So when our family’s oldest named ancestor is written </i>Rāshid
 al-Ḥaddādīn al-Ghassānī<i>, the last word is a claim, not a proof. We have said from the
 beginning that the claim is a claim.</i> <b>What the inscriptions add is that the thing being claimed
-was real.</b></p></div></div>"""),
+was real.</b>{c('Our reading. Rāshid’s full name as the family chart and Shāhīn give it; see chapter 7.')}</p></div></div>"""),
 
 ent('about 260–280', 'documents', False,
     'A traveller lists twelve lands',
@@ -1214,25 +1194,23 @@ somebody who had just walked it.''',
 {fig(F4.fig_riyam_road(), 'Twelve lands, in the order he crossed them',
  'The stops are the inscription’s own, in the inscription’s own order. <b>The land of the Azd is the first; the land of Ghassān is the ninth</b>, and between them lie Palmyra, the Nabataeans, Rome and Lakhm — the whole northern client system, seen from Yemen and named in Sabaic. The two green stops are the two names the family’s tradition depends on, and in the third century AD they are not in the same place.',
  'Riyam 2006-17, lines 15–20; Schiettecatte &amp; Arbach, <i>Arabian Archaeology and Epigraphy</i> 27 (2016), 176–196.')}
-<p>This stone gives our family history three things, and one caution.</p>
-<p><b>First, Ghassān has a position.</b> It is not a genealogy, not an eponym (a founder a people is
+<p>This stone gives our family history three things, and one caution. First, Ghassān has a position. It is not a genealogy, not an eponym (a founder a people is
 named after), and not a water somewhere in the Tihāma. It is a place in a sequence of places, between
 Lakhm and Maʿadd, listed by a man who had been there. The name our own chart hangs on turns out to be
-a piece of third-century political geography.</p>
-<p><b>Second, the Azd and Ghassān are two different stops.</b> They are stop one and stop nine, with
+a piece of third-century political geography{c('Riyam 2006-17, lines 15–20, as edited by Schiettecatte and Arbach (2016), cited above: Ghassān is the ninth land, between Lakhm and Maʿadd. The reading is ours. This rests on an earlier report.')}.</p>
+<p>Second, the Azd and Ghassān are two different stops. They are stop one and stop nine, with
 seven lands between them. The genealogists later drew a relation between al-Azd and Ghassān. But in
 the third century a Sabaean envoy crossed one, then crossed seven other territories, and then crossed
-the other.</p>
-<p><b>Third, the road in this inscription is our road.</b> It runs by Palmyra, the Nabataeans, Rome
+the other{c('Our count from the list as printed above: Asd is first and Ghassān ninth. The genealogists’ relation of the two is in “The name in the water”.')}.</p>
+<p>Third, the road in this inscription is our road. It runs by Palmyra, the Nabataeans, Rome
 and al-Ḥīra, and the Nabataean land he names is this country. The route from Yemen to the Roman
 frontier was open, known, walkable and worth carving in the third century AD. That is exactly the
-period in which our family’s tradition has its ancestors taking it.</p>
+period in which our family’s tradition has its ancestors taking it{c('Our reading. The third century is the editors’ date for the stone, about 260–280, as above; the tradition’s ancestors on the road north are in “The dam cannot have sent them north”.')}.</p>
 <p>Now the caution. The list may not be a step-by-step route. It may be a register of lands reached
 rather than an ordered march, and the editors say so. Rome, Palmyra and the Nabataeans in sequence
-make geographical sense; Tanūkh in lower Mesopotamia at position three does not.</p>
-<p>The date, too, comes from the shape of the letters (palaeography), not from a fixed year. What the
+make geographical sense; Tanūkh in lower Mesopotamia at position three does not. The date, too, comes from the shape of the letters (palaeography), not from a fixed year. What the
 stone does fix is the list itself: <b>these twelve lands existed, under these names, and a Sabaean
-government knew all of them.</b></p>"""),
+government knew all of them.</b>{c('Schiettecatte and Arbach (2016), as above, for the caution about the order of the list and for the date by the letter forms. This rests on an earlier report.')}</p>"""),
 ent('about 250–500', 'classical', 'shared', 'The name in the water',
  'As Ghassān moves north, the main tradition remembers its name as coming not from a man but from <b>a water</b>. Ibn al-Kalbī writes: <span class="ar">وإنّما غسّان ماء شربوا منه فسُمّوا به</span>, “Ghassān is simply a water they drank from, and so were named after it.” He places it between Zabīd and Rimaʿ, in the Tihāma of Yemen{}, and the Yemeni geographer al-Hamdānī puts it on Wādī Rimaʿ too. The sources do not agree about whose sons drank there.'.format(c('Ibn Durayd (d. 933), <i>al-Ishtiqāq</i>, s.v. Ghassān; Ibn al-Kalbī (d. 819), <i>Jamharat al-nasab</i>, ed. Nājī Ḥasan, p. 615, read from the page on 11 November 2026: <span class="ar">وإنما غسانُ ماءٌ شربوا منه فسُمّوا به، وهو ماءٌ بين زبيد ورِمَع، وهذان واديان للأشعريين</span>. Yāqūt, quoting him at second hand, has him put the water near the Maʾrib dam and gives the Zabīd placing to Naṣr; the <i>Jamhara</i> itself settles what Ibn al-Kalbī wrote. '+D('0819_Ibn_al-Kalbi_Jamharat_al-nasab.pdf')+'.')),
  f"""
@@ -1248,28 +1226,24 @@ Durayd narrower still. Ibn Khaldūn, the sharpest critic the tradition ever prod
 memory of a common ancestor beyond a few generations is an assertion, not knowledge{c('Ibn Ḥazm, <i>Jamharat ansāb al-ʿArab</i>, at only the four sons of ʿAmr Muzayqiyāʾ who drank; Ibn Khaldūn, <i>Muqaddimah</i>, Book One, ch. 2 — naming this branch. '+D('1064_Ibn_Hazm_Jamharat_ansab_al-Arab.pdf')+'.')}.</p>
 <p>This changes the kind of claim more than it weakens it. <b>Ghassanid identity was never a
 bloodline out of one man.</b> It was a people who arrived somewhere and were named for it. A family
-that walked from Karak to a ridge should recognise that kind of story.</p>"""),
+that walked from Karak to a ridge should recognise that kind of story{c('Our reading of the genealogists cited above.')}.</p>"""),
 
 CH(7)
 
 sect('What the ground says', 'The hills turn Christian, and stay that way')
 ent('324 → 638', 'attested', False, 'The hills become Christian',
  'Within three or four centuries of the road through Ephraim, the country is overwhelmingly Christian, and it simply stays that way. It happened <b>mostly by conversion rather than by replacement</b>: the people already living here took up the new faith. Samaritan Samaria and Jewish Galilee remain, and the Samaritan revolts of 484, 529 and 555 are fought within sight of this ridge. In the Byzantine centuries Palestine reaches a density of population it will not regain until the twentieth century. The ridge north of Jerusalem fills with village churches, monasteries and oil presses{}.'.format(c('On the Byzantine demographic peak and the density of rural churches on this ridge: Piccirillo, <i>The Mosaics of Jordan</i> and the Madaba map corpus; al-Houdalieh’s excavations at Khirbet et-Tireh (from 2013); Hamdan Taha at ʿAbūd. See the bibliography, §XVIII and §XXIX.')),
- """
-<p>The evidence is in the ground within walking distance of the future town.</p>
-<p><b>Khirbet et-Tireh</b>, two kilometres from the present town centre, has two churches, a
-monastery and an oil press.</p>
-<p><b>ʿAbūd</b>, about eighteen kilometres north-west, has a church so old that its rebuilding in
-1058 is itself a dated medieval event. We come back to it in the next chapter.</p>
-<p><b>Ṭaybeh</b>, the Ephraim of John 11:54, has its Byzantine church still standing in ruin.</p>
-<p>And at <b>Madaba</b>, a great mosaic map was laid in a church floor in the sixth century. It labels
-this district with the confidence of an administrator working from an official list.</p>
+  f"""
+<p>The evidence is in the ground within walking distance of the future town. Khirbet et-Tireh, two kilometres from the present town centre, has two churches, a
+monastery and an oil press. ʿAbūd, about eighteen kilometres north-west, has a church so old that its rebuilding in
+1058 is itself a dated medieval event; we come back to it in the next chapter. Ṭaybeh, the Ephraim of John 11:54, has its Byzantine church still standing in ruin.
+And at Madaba, a great mosaic map was laid in a church floor in the sixth century. It labels
+this district with the confidence of an administrator working from an official list{c('Salah Hussein al-Houdalieh, “The Byzantine Eastern Church of Khirbet et-Tireh,” <i>Archaeological Discovery</i> 4 (2016), p. 48: the site holds “a Byzantine monastery, two Byzantine-era churches” (held copy, read). The ʿAbūd church and its rebuilding of 1058 are cited in chapter 5. The ruined Byzantine church of Ṭaybeh rests on an earlier report. The Madaba map as cited in chapter 3; its standard edition is Avi-Yonah (1954), an Israeli author, cited for context, with Piccirillo.')}.</p>
 <p>This is the most important fact about the ground our family will settle on. When sixty-three
 Christian households and eight single men are counted on the ridge in 1562, they are not bringing Christianity to these
 hills. <b>They are joining a Christian population that has been in this district, continuously,
-since before Arabic was its language.</b></p>
-<p>Our family’s faith is the oldest part of our story that can be checked without any genealogy at
-all.</p>"""),
+since before Arabic was its language.</b> Our family’s faith is the oldest part of our story that can be checked without any genealogy at
+all{c('Ḥammūdeh (2014), printed p. 46, for the count of 1562. That the Christians of the district were continuous from the Byzantine centuries is our reading of the evidence in this chapter and the next two.')}.</p>"""),
 
 CH(7)
 sect('And in our own line', 'The water fails, the dynasty is already north, and a Greek historian writes one of them down')
@@ -1283,10 +1257,10 @@ ent('c. 470 → 502', 'attested', False, 'When did we become Christian?',
   c('Shahîd (1989), p. 127, n. 31: “The Ghassanids were already Christian and it is quite unlikely that they would have attacked monasteries.”'),
   c('Shahîd (1989), p. 527: “It was only with the arrival of a new wave of Ghassanids toward the end of the century, around 500 … that the Ghassanids adopted a Monophysite form of Christianity, most probably because the emperor during whose reign they penetrated the limes and struck the foedus was a Monophysite”; p. 120: “The foedus between Byzantium and the Ghassanids was struck in 502.” Monophysite, today called Miaphysite, is the faith of the Syriac Orthodox church.')),
  f"""
-<p><b>What were we before?</b> The answer again has two parts. In Yemen, the old faith of Sabaʾ was the
+<p>What were we before we were Christian? The answer again has two parts. In Yemen, the old faith of Sabaʾ was the
 cult of the god ʿAlmaqah, with ʿAthtar and other South Arabian gods. In the late fourth century the
-kings of Ḥimyar abandoned the old temples and turned to Judaism and a single God{c('Christian Robin, “Sabaʾ and the Sabaeans,” in <i>Queen of Sheba: Treasures from Ancient Yemen</i> (London: British Museum, 2002): Sabaʾ “was a theocratic monarchy held together by the common cult of the god ʿAlmaqah”; “the pagan temples were abandoned in the third quarter of the fourth century, when the Ḥimyarite dynasty converted to Judaism”; the kings “as individuals adopted Judaism and chose a more toned-down version of monotheism for the state religion in the years following AD 384.” '+D('2002_Robin_Saba_and_the_Sabaeans_Queen_of_Sheba_BM_OCR.pdf')+'. His fuller study dates the break to “the interval 380–384 CE”: the last inscription in the great temple at Mārib is of 379–380, and royal inscriptions from January 384 name only the one God. Christian Julien Robin, “The Judaism of the Ancient Kingdom of Ḥimyar in Arabia: A Discreet Conversion,” in G. McDowell et al. (eds), <i>Diversity and Rabbinization</i> (Cambridge: Open Book, 2021), p. 186. '+D('2021_Robin_Judaism_of_the_Ancient_Kingdom_of_Himyar_OBP.pdf')+'.')}. The Book of Idols,
-the ninth-century record of the Arabs’ old gods, never names a god of Ghassān itself. It does name
+kings of Ḥimyar abandoned the old temples and turned to Judaism and a single God{c('Christian Robin, “Sabaʾ and the Sabaeans,” in <i>Queen of Sheba: Treasures from Ancient Yemen</i> (London: British Museum, 2002): Sabaʾ “was a theocratic monarchy held together by the common cult of the god ʿAlmaqah”; “the pagan temples were abandoned in the third quarter of the fourth century, when the Ḥimyarite dynasty converted to Judaism”; the kings “as individuals adopted Judaism and chose a more toned-down version of monotheism for the state religion in the years following AD 384.” '+D('2002_Robin_Saba_and_the_Sabaeans_Queen_of_Sheba_BM_OCR.pdf')+'. His fuller study dates the break to “the interval 380–384 CE”: the last inscription in the great temple at Mārib is of 379–380, and royal inscriptions from January 384 name only the one God. Christian Julien Robin, “The Judaism of the Ancient Kingdom of Ḥimyar in Arabia: A Discreet Conversion,” in G. McDowell et al. (eds), <i>Diversity and Rabbinization</i> (Cambridge: Open Book, 2021), p. 186. '+D('2021_Robin_Judaism_of_the_Ancient_Kingdom_of_Himyar_OBP.pdf')+'.')}.</p>
+<p>The Book of Idols, the ninth-century record of the Arabs’ old gods, never names a god of Ghassān itself. It does name
 gods of al-Azd, the great tribe from which Ghassān descended: one Azd clan worshipped Dhū al-Sharā,
 the Dusares of the Nabataeans; the Azd of al-Sarāh had ʿĀʾim; and the Azd and their neighbours had
 Bajar{c('Hishām ibn al-Kalbī, <i>Kitāb al-Aṣnām</i>, tr. N. A. Faris, <i>The Book of Idols</i> (Princeton, 1952), the chapters on Dhū al-Sharā, ʿĀʾim and Bajar; the drive copy is a retyped edition whose pages differ from the 1952 print, '+D('1952_Faris_Ibn_al-Kalbi_The_Book_of_Idols.pdf')+'. On Ghassān as a branch of al-Azd “who had originally come from South Arabia,” Irfan Shahîd, “Ghassān <i>Post</i> Ghassān,” in Bosworth et al. (eds), <i>The Islamic World from Classical to Modern Times</i> (1989), p. 329.')}.
@@ -1296,37 +1270,39 @@ many Arabs still kept the idols of their fathers and the goddess the Greeks call
 an eyewitness saw them smash those idols when they came to the faith{c('Theodoret, <i>Historia religiosa</i> 26.13, on the Arabs who came to Simeon Stylites, as read by Shahîd, <i>Fifth Century</i> (1989), p. 149: they “renounce their ancestral errors, smash the idols worshiped by their forefathers, abjure the rites and orgies of Aphrodite.”')}. The people of
 our own hills came to Christianity from Judaism, the Samaritan faith and the Roman gods: Hadrian had
 refounded Jerusalem as Aelia Capitolina, dedicated to Jupiter{c('Nur Masalha, <i>Palestine: A Four Thousand Year History</i> (London: Zed, 2018), p. 89 (Aelia Capitolina “dedicated to Jupiter Capitolinus, the chief deity of the Roman state religion”) and p. 33 (“pagan temples can still be found in Late Antiquity Palestine – for instance, in Gaza in the early 5th century”). '+D('2018_Masalha_Palestine_A_Four_Thousand_Year_History.pdf')+'.')}.</p>
-<p><b>How the faith reached the Arabs.</b> It came in waves. In the mid-fourth century the emperor
+<p>The faith reached the Arabs in waves. In the mid-fourth century the emperor
 Constantius II sent the bishop Theophilus to the king of Ḥimyar, and the king paid for three churches,
 at Ẓafār, at Aden and at a Gulf port{c('Philostorgius, <i>Church History</i> III.4–5, tr. E. Walford (London: Bohn, 1855), p. 445: one church “in a place called Tapharum, the metropolis of the nation,” another at “Adane,” the Roman trading port. '+D('0425_Philostorgius_Church_History_Walford_1855.pdf')+'; Greek text ed. J. Bidez (Leipzig, 1913), '+D('0425_Philostorgius_Kirchengeschichte_ed_Bidez_1913.pdf')+'. See also Irfan Shahîd, <i>Byzantium and the Arabs in the Fourth Century</i> (Washington, DC: Dumbarton Oaks, 1984), p. 88. '+D('1984_Shahid_Byzantium_and_the_Arabs_4th_Century.pdf')+'.')}.
 Philostorgius says the king became a Christian; Christian Robin, reading it more carefully, dates the
 mission to the early 340s and says it “did not achieve its aims because of the Jews in the king’s
-entourage”{c('Robin (2021), p. 186.')}. Early in the fifth, Ḥayyān, a merchant of Najrān converted at al-Ḥīra in Iraq,
+entourage”{c('Robin (2021), p. 186.')}.</p>
+<p>Early in the fifth century, Ḥayyān, a merchant of Najrān converted at al-Ḥīra in Iraq,
 “returned to his native Najran to propagate the Christian faith rather than conduct the caravan
 trade”{c('Shahîd (1989), p. 366; on Najrān, “converted early in the fifth century,” p. 149. Al-Ḥīra, he notes, held members of the South Arabian tribes, “Tanukh and Azd” among them.')}. On Rome’s frontier, Zokomos, chief of the Salīḥ who guarded it before Ghassān, became Christian
 when a monk promised him a son, and the son was born{c('Sozomen, <i>Ecclesiastical History</i> VI.38 (“how they began to be Christianized through Zocomus, their phylarch”), in <i>Nicene and Post-Nicene Fathers</i>, 2nd series, vol. II. '+D('0445_Sozomen_Ecclesiastical_History_NPNF.pdf')+'; Greek text in Migne, <i>PG</i> 67, '+D('0445_Sozomen_Historia_Ecclesiastica_Migne_PG67.pdf')+'. Discussed by Shahîd, <i>Byzantium and the Arabs in the Fifth Century</i> (1989), p. 3.')}. In the 520s the Christians of Najrān
 “chose to die rather than apostasize” under the Jewish king of Ḥimyar{c('Shahîd (1984), p. 129, n. 96. Ethiopia’s invasion of Yemen, c. 525–30, followed: Robin (2002).')}.</p>
-<p><b>Ghassān’s own church.</b> Once Christian, Ghassān made the faith its own. St Sergius was its
+<p>Once Christian, Ghassān made the faith its own. St Sergius was its
 patron saint, with a church at al-Jābiya, its capital{c('Shahîd (1984), p. 225 (“St. Sergius was to be that of the Ghassanids in the sixth century”); Shahîd, <i>Byzantium and the Arabs in the Sixth Century</i>, vol. II.1 (2002), pp. 87–88, on the church of Sergius at al-Jābiya. '+D('2002_Shahid_Byzantium_and_the_Arabs_6th_Century_v2p1.pdf')+'.')}. At the request of its king, al-Ḥārith ibn Jabala, the
 empress Theodora had two bishops consecrated: Jacob Baradaeus, who rebuilt the Syriac Orthodox
 church, and Theodore, bishop of the Ghassanid camp for at least thirty years{c('Shahîd (1984), p. 158, n. 76; Shahîd (2002), p. 177: Theodore “remained bishop for at least thirty years” and “shared with Jacob Baradaeus responsibility for the fate of the entire Monophysite world in Oriens.”')}. The old ways
 did not vanish at once: Ibn al-Kalbī records that a Ghassanid king al-Ḥārith hung two swords,
 Mikhdham and Rasūb, in the shrine of the goddess Manāt between Mecca and Medina{c('Hishām ibn al-Kalbī, <i>Kitāb al-Aṣnām</i> (The Book of Idols), tr. N. A. Faris (Princeton, 1952), on Manāh: “two swords which had been presented to her by al-Ḥārith ibn Abī Shamir al-Ghassānī, the king of Ghassān”; the chapter on al-Fals tells the second version. English text in the drive as '+D('1952_Faris_Ibn_al-Kalbi_The_Book_of_Idols.pdf')+' (a retyped edition; its pages differ from the 1952 print). The Arabic text is in the drive as '+D('0819_Ibn_al-Kalbi_Kitab_al-Asnam_ed_Zaki_1914.pdf')+' (ed. Aḥmad Zakī Pasha, Cairo, 1914); a note with the English quotes is in Literature/_Sources_2026-11-22. Zahran, <i>Ghassan Resurrected</i> (2006), pp. 33–34, tells it of al-Ḥārith ibn Jabala; Shahîd (2002) reads the dedication differently.')}.</p>
-<p><b>How it reaches us.</b> After 636 most Ghassanids “remained Christian” and joined the Orthodox
+<p>After 636 most Ghassanids “remained Christian” and joined the Orthodox
 (Melkite) and Syriac churches{c('Masalha (2018), p. 136.')}. Irfan Shahîd, the great historian of the Arabs of Byzantium,
 says where they are now: the Ghassanids who stayed in Bilād al-Shām “had remained Christian,” and
 survive “in the Ḥawrān region of Syria, in Lebanon, and in Jordan until the present day. Many of the
 Christian families of this region trace their descent to” them{c('Irfan Shahîd, “Ghassān <i>Post</i> Ghassān,” in C. E. Bosworth et al. (eds), <i>The Islamic World from Classical to Modern Times</i> (Princeton: Darwin Press, 1989), 323–36, p. 333; his source for the families is ʿĪsā Iskandar al-Maʿlūf, <i>Dawānī al-quṭūf fī tārīkh Banī al-Maʿlūf</i> (Baʿabda, 1908), n. 36, the same family history this book quotes for Ramallah’s origin, so the two are not independent witnesses. On p. 329 he gives their descent from al-Azd “who had originally come from South Arabia.” '+D('1989_Shahid_Ghassan_post_Ghassan_OCR.pdf')+'.')}. The Christians of Karak belong to that world, and from Karak, by
 our tradition, Rāshid’s people came to this ridge, where the clerks of 1562 count them as
 Christians.</p>
-<p><b>From Syriac to Greek Orthodox.</b> Ghassān was Miaphysite, the faith of today’s Syriac
+<p>Ghassān was Miaphysite, the faith of today’s Syriac
 Orthodox church, yet Ramallah has been Greek Orthodox as far back as our records go. Three things
 point to how that changed. Yasmine Zahran, the Ramallah-born archaeologist, following the Lebanese
 historian Edmond Rabbath, writes that “most Arabs of Syria reverted back to the Chalcedonian
 (Orthodox) creeds abandoning their Monophysite belief, around the time of the Arab conquest”{c('Yasmine Zahran, <i>Ghassan Resurrected</i> (London: Stacey International, 2006), p. 144, citing Edmond Rabbath (1980), p. 153, n. 76; on the Ghassanids who went to Anatolia and “became Chalcedonians (Orthodox),” p. 146. Zahran writes part of her book in the voice of the Ghassanid kings; these passages are her own historical summary. '+D('2006_Zahran_Ghassan_Resurrected.pdf')+'.')}.
 Shahîd saw the same turn among the Ghassanids who went to Byzantium: “staunch Monophysites” before
 Islam, “some two centuries later they appear as Orthodox Christians”{c('Irfan Shahîd, “Ghassān <i>Post</i> Ghassān,” in C. E. Bosworth et al. (eds), <i>The Islamic World from Classical to Modern Times</i> (Princeton: Darwin Press, 1989), 323–36, p. 327.')}.
-And Karak, where our tradition places us next, was an old bishopric “since the Byzantine period”
+</p>
+<p>And Karak, where our tradition places us next, was an old bishopric “since the Byzantine period”
 under the Greek Orthodox patriarch of Jerusalem; in the nineteenth century the Ḥaddādīn of Karak,
 all but one branch, were still Greek Orthodox{c('Bassam al-Btoush, “Christian Elite in Al-Karak and their Political Roles between 1893 and 1946 AD,” <i>Dirasat: Human and Social Sciences</i> 51:6 (2024), p. 264 (Arabic text): Karak “كانت كرسياً أسقفياً قديماً منذ العصر البيزنطي” and its see belonged to the patriarch of Jerusalem; the Ḥaddādīn “ما عدا فرع واحد” belong to the Greek Orthodox. '+D('2024_AlBtoush_Christian_Elite_of_Karak_Dirasat51.pdf')+'.')}.
 <b>So our line most likely became Greek Orthodox in the seventh century, in the church of
@@ -1337,8 +1313,7 @@ ent('455 → about 575', 'documents', 'shared', 'The dam breaks',
  f"""
 <p>We know this in remarkable detail, because the great repair of 548 left <b>an inscription</b>.
 That year the Ethiopian-born king Abraha had a record of the work cut into the stone. It lists the
-breach, the levies raised, the tribes summoned to labour, and a plague that struck the workforce.</p>
-<p>In a separate passage of the same stone he records the delegations he received at Maʾrib: from
+breach, the levies raised, the tribes summoned to labour, and a plague that struck the workforce. In a separate passage of the same stone he records the delegations he received at Maʾrib: from
 Aksum, Byzantium, Persia, and three Arab rulers: al-Mundhir of al-Ḥīra, and al-Ḥārith ibn Jabala with his brother Abū Karib{c('CIH 541, the Abraha inscription of 548 — 136 lines, one of the longest pre-Islamic Sabaic inscriptions known. The dam repair occupies lines 55–61 and 92–117; the diplomatic reception is a distinct episode at lines 87–92, after Abraha’s campaigns and his return to Maʾrib. <b>The embassies did not come to witness the repair, and Aksum is the first delegation named, the one Abraha himself came from.</b> Christian Julien Robin, “Abraha and Ethiopia,” in S. F. Johnson (ed.), <i>The Oxford Handbook of Late Antiquity</i> (2015), 247–332, at 292.')}. It is a maintenance
 report, carved in stone, from the collapse of the world our family says it came from.</p>
 <p>The Qurʾān records the same disaster from the other side, as the end of a people’s prosperity:
@@ -1364,26 +1339,23 @@ north, and in ʿAbadān 1, cut in AD 360, its border with Nizār lies at wells i
 stop and the land of Ghassān as his ninth. The dam’s first dated breach is 455. <i>On the evidence set out
 in this chapter, Ghassān was in the north at least two hundred years before the water failed.</i>''',
  f"""
-<p>There are three ways to explain the mismatch, and only one of them agrees with the stones.</p>
-<p><b>One: the inscriptions name a different Ghassān.</b> They do not. They give the same name, the
+<p>There are three ways to explain the mismatch, and only one of them agrees with the stones. The first is that the inscriptions name a different Ghassān. They do not. They give the same name, the
 same region and the same road. No other Ghassān appears anywhere in the South Arabian inscriptions.
-We mention this idea only to set it aside.</p>
-<p><b>Two: 455 is only the first breach anyone wrote down.</b> This is fair, and partly true. The dam
+We mention this idea only to set it aside{c('The inscriptions as cited in “Ghassān named in stone” and “A traveller lists twelve lands”, and Robin as cited for the opening of this entry. That no other Ghassān appears in the South Arabian inscriptions rests on an earlier report.')}.</p>
+<p>The second is that 455 is only the first breach anyone wrote down. This is fair, and partly true. The dam
 had been kept up for a thousand years, and every South Arabian text about it is a repair text. But a
 record of repairs is not a record of disaster. A slow silting of the Jawf, the lowland of the old Sabaean kingdom,
 does not make the single dramatic morning the tradition describes. This idea softens the problem. It
-does not remove it.</p>
-<p><b>Three, and this is what we believe: the dam is not the cause. It is the memory.</b> The
+does not remove it{c('Nebes (2004), as cited in “The dam breaks”, for the dated breach of 455 and the later repairs, all known from repair texts. The reading is ours.')}.</p>
+<p>The third, and this is what we believe, is that the dam is not the cause. It is the memory. The
 scattering of the Azd was not one event. It was a slow drift north along the caravan roads over
 several centuries. That is how the decline of a trading system feels from the inside: nobody leaves
-on a given day, yet in the end everybody has gone.</p>
-<p>What the dam gave the tradition was not a reason. It gave it a date and a picture. People do not
+on a given day, yet in the end everybody has gone. What the dam gave the tradition was not a reason. It gave it a date and a picture. People do not
 remember two hundred years of falling caravan trade. They remember the day the water came through the
 wall{c('On the long decline of the South Arabian caravan economy rather than a single catastrophe: Christian Julien Robin on the political fragmentation of the second and third centuries, and Alessandra Avanzini, <i>By Land and By Sea: A History of South Arabia before Islam Recounted from Inscriptions</i> (Rome: L’Erma di Bretschneider, Arabia Antica 10, 2016), which reconstructs the whole period from the epigraphy rather than from later Arabic tradition. '+D('2016_Avanzini_By_Land_and_By_Sea_South_Arabia_before_Islam.pdf')+'.')}.</p>
 <p>This does not knock down our family’s story. Every part of the tradition survives: the South
 Arabian origin, the Azd, the road north and the name Ghassān. What changes is only the cause. The
-neat sentence in which a dam bursts and a people picks up and walks is not the real history.</p>
-<p>The genealogists, the scholars who recorded the family trees of the Arab tribes, were not making
+neat sentence in which a dam bursts and a people picks up and walks is not the real history. The genealogists, the scholars who recorded the family trees of the Arab tribes, were not making
 up a migration. Writing several centuries later, they gave the one dramatic cause they had to a move
 whose real cause was slow and had no story in it{c('Brian Ulrich, <i>Arabs in the Early Islamic Empire: Exploring Al-Azd Tribal Identity</i> (Edinburgh, 2019), 13, 29–31, on the “Scattering of Azd” as an eighth-to-tenth-century literary construction; and Mounir Arbach, Jérémie Schiettecatte &amp; Muḥammad al-Ḥājj, “The Kingdom of Sabaʾ in the Second Century CE — A Reassessment,” in Darles, Khalidi &amp; Arbach (eds), <i>Contacts between South Arabia and the Horn of Africa</i> (Toulouse: Presses Universitaires du Midi, 2021), 69–84, for the political fragmentation already under way three centuries before the dam’s recorded failures. '+D('2021_Arbach_Schiettecatte_Kingdom_of_Saba_2nd_c_CE.pdf')+'.')}.</p>
 {FIX('Moved forward, the departure “lands in exactly the century when the family’s claimed dynasty was at its height on the Roman frontier.”',
@@ -1391,7 +1363,7 @@ whose real cause was slow and had no story in it{c('Brian Ulrich, <i>Arabs in th
  'The dating in “The dam breaks” (chapter four) is right about the dam and wrong about what the dam explains, and this book does not get to keep both. <b>The Sabaic inscriptions are the strongest thing this project has found about the name</b>, and a find that strong has to be allowed to constrain the story it sits inside rather than decorate it. <i>What survives is the migration. What goes is its trigger.</i> The tradition is not thereby weakened; it is relocated — from history of events to history of memory, which is where most family traditions of this age actually live.')}
 <p>One thing follows from this. In the story half of this chapter, the entry on
 the scattering quotes Brian Ulrich’s caution that the “Scattering of Azd” is itself a literary
-creation of the eighth to tenth centuries. It reads like a scholar’s hedge. On the dates set out here, <b>it becomes the main finding</b>.</p>"""),
+creation of the eighth to tenth centuries. It reads like a scholar’s hedge. On the dates set out here, <b>it becomes the main finding</b>{c('Ulrich (2019), pp. 13 and 29–31, as cited above. The judgement is ours.')}.</p>"""),
 
 ent('473', 'attested', False, 'Amorkesos signs a treaty with Byzantium',
  'In 473 or 474 Amorkesos, an Arab chief on the southern frontier, makes a well-dated federate arrangement with Byzantium: a pact under which an Arab group served the empire as its allies. It covers the Byzantine province called Palaestina Tertia. It is <b>not the earliest, because Queen Mavia’s treaty with Valens is a century older</b>{}. The system our family’s ancestors are said to have led is already running.'.format(c('The Amorkesos episode is known from a fragment of Malchus preserved by Photius (fr. 1, ed. Blockley); Shahîd, <i>Byzantium and the Arabs in the Fifth Century</i> (Dumbarton Oaks, 1989), 61–113, reconstructs it as a formal <i>foedus</i>, which others dispute. <b>Mavia’s treaty with Valens, c. 377–378, is nearly a century earlier and is attested by four independent church historians — Rufinus, Socrates, Sozomen and Theodoret. Amorkesos is not the earliest.</b>'))),
@@ -1409,7 +1381,7 @@ church at <b>Nitl</b> carries mosaic inscriptions. They name “Thaʿlaba, the m
 phylarch” and “Arethas son of Arethas.” A phylarch was the chief of an allied Arab tribe, appointed
 by the empire. Nitl is the most important monument in Jordan tied to the Jafnids, al-Ḥārith’s own ruling house,
 named after their ancestor Jafna, though the
-identification rests on the names alone, and both readings are partly restored.</p>
+identification rests on the names alone, and both readings are partly restored{c('Michele Piccirillo, “The Church of Saint Sergius at Nitl,” <i>Liber Annuus</i> 51 (2001), as in the note that follows. This rests on an earlier report.')}.</p>
 <p>The royal inscriptions that leave no doubt are in Syria. One is the Arabic text at Jabal Usays,
 dated 423 of the era of Bostra, the local calendar, which ran from March 528 to March 529. It was first read and published
 by the Syrian scholar <b>Muḥammad Abū al-Faraj al-ʿUsh</b>, and it names al-Ḥārith the king
@@ -1431,12 +1403,11 @@ ent('after 543', 'classical', 'shared', 'The scattering of the Azd',
 sense.</b> A house claiming descent from Ghassān is claiming a place in the same dispersal that
 produced the guardians of Mecca and the helpers of Medina. The name Ghassān is remembered as the name
 of a water, and two Arab authorities, the genealogist Ibn al-Kalbī and the Yemeni geographer al-Hamdānī,
-place that water on Wādī Rimaʿ, in the Tihāma of Yemen{c('Ibn al-Kalbī, <i>Jamharat al-nasab</i>, ed. Nājī Ḥasan, p. 615; al-Hamdānī, <i>Ṣifat Jazīrat al-ʿArab</i>, ed. al-Akwaʿ, PDF p. 141. Both passages are quoted in the evidence half of this chapter.')}.</p>
-<p>The tradition is shared, ancient and enormous. What belongs to our family alone is our own thread
+place that water on Wādī Rimaʿ, in the Tihāma of Yemen{c('Ibn al-Kalbī, <i>Jamharat al-nasab</i>, ed. Nājī Ḥasan, p. 615; al-Hamdānī, <i>Ṣifat Jazīrat al-ʿArab</i>, ed. al-Akwaʿ, PDF p. 141. Both passages are quoted in the evidence half of this chapter.')}. The tradition is shared, ancient and enormous. What belongs to our family alone is our own thread
 through it.</p>
 <p>One scholar, Brian Ulrich, warns that the story of the scattering may itself have been shaped by
 writers of the eighth to tenth centuries. The dates do not sit easily with the story, and the
-evidence half of this chapter shows why.</p>"""),
+evidence half of this chapter shows why{c('Brian Ulrich, <i>Arabs in the Early Islamic Empire</i> (Edinburgh, 2019), pp. 13 and 29–31, as cited for the opening of this entry. This rests on an earlier report.')}.</p>"""),
 
 ent('563/4 · 569 → 581/2', 'attested', False, 'The silence starts later than the chart',
  'Our family’s line stops at al-Ḥārith, who dies in 569. <b>The dynasty’s record does not.</b> Two inscriptions, one of them published only in 2026, carry the Jafnids further than any text does, and both are in Jordan{}.'.format(c('Both were found and published in Jordan, on the plateau and the desert edge the family’s tradition names as its road — not in Syria, where the dynasty’s capitals were.')),
@@ -1449,15 +1420,13 @@ while his father was still alive{c('George Bevan, Greg Fisher and Denis Genequan
 <p>In 2024 a stone was found in the north-eastern Jordanian ḥarrah, the basalt desert, at Wadi
 al-Shuwayṭī. It carries a <b>Paleo-Arabic inscription dated by the regnal year of al-Mundhir the
 king</b>: “year six of the reign of al-Mundhir.” Paleo-Arabic is the Arabic script as it was written
-before Islam.</p>
-<p>The stone also carries a three-generation genealogy of ordinary men, and that is what makes it
+before Islam. The stone also carries a three-generation genealogy of ordinary men, and that is what makes it
 remarkable. It is not a king’s monument. It is somebody counting the years by a Jafnid king’s reign,
 in Arabic, on the desert edge{c('Ahmad Al-Jallad, Ali al-Manaser and Greg Fisher, “A Dated Paleo-Arabic Inscription Mentioning al-Mundhir (ʾmndr) the King,” <i>Arabian Archaeology and Epigraphy</i> (2026), doi:10.1111/aae.70013. The text is dated to year six of al-Mundhir’s reign, placing it between 569 and his exile in 581/2, and carries the genealogy Zubaydah/Ziyaydah b. ʾhd b. Kuwayṯ; a second text names ʿAlqamah b. ʿAntarat. <b>This is the newest Jafnid epigraphy known and it was published while this book was being written.</b>')}.</p>
 <p>What does this do to the gap? The chart’s last named ancestor still dies in 569. But the
 silence in the documents about the dynasty now begins around <b>581/2</b> rather than 569, and the
-Greek narrative sources run to 593/4.</p>
-<p>So the hole in our family’s line and the hole in the record are two different holes. It helps to
-keep them apart.</p>"""),
+Greek narrative sources run to 593/4. So the hole in our family’s line and the hole in the record are two different holes. It helps to
+keep them apart{c('Our reading, from the two inscriptions above and from Evagrius (593/4), as cited in “Al-Ḥārith ibn Jabala, named in Greek”; al-Mundhir’s arrest in 581/2 as cited there.')}.</p>"""),
 
 ent('the frontier, in stone', 'attested', False,
     'What they left: one fort, three rulers',
@@ -1472,70 +1441,64 @@ set of walls, and no destruction layer between them{c('Ignacio Arce, “Romans, 
  f"""
 <p>The archaeologist Arce explains how a frontier stops being a wall. Rome held this line with
 forts and garrisons: force, and the threat of it. What replaced that was not collapse but a
-different tool: <i>client kings, and a shared religion</i>.</p>
-<p>The Ghassanid phylarchs were paid, given titles and made Christian, and the forts they inherited
+different tool: <i>client kings, and a shared religion</i>. The Ghassanid phylarchs were paid, given titles and made Christian, and the forts they inherited
 became audience halls and churches. The Umayyads then inherited the same buildings and the same
 method, and changed the religion. <b>The same walls serve three states because each state is doing
-the same job by gentler means.</b></p>
+the same job by gentler means.</b>{c('Arce (2012), as cited for the opening of this entry. This rests on an earlier report.')}</p>
 <p>There is a lesson in this for our own story. Arce notes that the Ghassanid century has been
 almost invisible in archaeology. Classical archaeologists passed over it as a barbarian takeover of
 Roman ground, even though the takers were Christian Arabs. Islamic archaeologists passed over it as
 the tired last decades before the conquest. It fell between two fields of study, and nobody dug
-it.</p>
-<p>A gap in a record is not always an absence in the world. <b>Sometimes it is an absence of people
+it. A gap in a record is not always an absence in the world. <b>Sometimes it is an absence of people
 looking</b>{c('Arce, in Vannini &amp; Nucciotti (2012), on the “academic frontier” between classical and Islamic archaeology in Transjordan, and on the excavation and restoration of Qaṣr al-Ḥallābāt directed by the author from 2002. On the same ground: Michele Piccirillo, <i>The Mosaics of Jordan</i> (Amman: ACOR, 1993), for the Nitl church and its Ghassanid dedications.')}. We make the same point about our own
 nine hundred missing years in the evidence for the next two chapters.</p>"""),
 ent('the question behind the question', 'attested', False, 'Were the Ghassanids sovereign?',
  f"""Procopius says the emperor Justinian gave al-Ḥārith “the dignity of king”. A modern argument
 starts from that phrase. If the Ghassanids were sovereigns, the argument goes, then somebody today
 might inherit something. <b>Our family should understand how that question works</b> before anyone
-answers it for us.""",
+answers it for us{c('Procopius, <i>Wars</i> I.17.47, as cited in “Al-Ḥārith ibn Jabala, named in Greek”. The modern argument is our own summary of the question as it is put to families like ours; we cite no one for it.')}.""",
  f"""
 <p>In the story half of this chapter, al-Ḥārith ibn Jabala leads the Arab allies
 of Rome in the sixth century. Here we look at one word used about him, and at what it can and cannot
-tell us.</p>
-<p><b>Start with what the word is doing.</b> Procopius writes <span class="gk">βασιλέως
+tell us. Start with what the word is doing. Procopius writes <span class="gk">βασιλέως
 ἀξίωμα</span>, the <i>dignity</i>, or rank, of a king. He adds that it had never been done before.
 He is describing a promotion inside an empire. He writes as a man of Constantinople, the capital, and
-he disliked al-Ḥārith.</p>
-<p>So this is an imperial writer telling us what Rome gave. It is not a statement about what
-al-Ḥārith already was.</p>
-<p><b>Now hear it in Arabic.</b> At Jabal Usays in 528/29 an ordinary frontier guard, Ruqaym son of
+he disliked al-Ḥārith. So this is an imperial writer telling us what Rome gave. It is not a statement about what
+al-Ḥārith already was{c('Procopius, <i>Wars</i> I.17.47, as cited in “Al-Ḥārith ibn Jabala, named in Greek”. The reading is ours.')}.</p>
+<p>Now hear it in Arabic. At Jabal Usays in 528/29 an ordinary frontier guard, Ruqaym son of
 Maʿarrif the Awsite, records that <b>al-Ḥārith the king</b>, <span class="ar">الحارث الملك</span>,
 sent him. He does not ask Constantinople’s permission for the word, and he is not writing for
-Constantinople.</p>
-<p>One man calls him king because an emperor said so. The other calls him king because that is what
+Constantinople. One man calls him king because an emperor said so. The other calls him king because that is what
 people called him on the ground. These are two different kinds of evidence, and the second is
-ours.</p>
+ours{c('The Jabal Usays inscription of 528/29, first read by Muḥammad Abū al-Faraj al-ʿUsh, as cited in “Al-Ḥārith ibn Jabala, named in Greek”. The comparison is our reading.')}.</p>
 <div class="fix"><div class="fixhead">The category is younger than the men in it</div>
 <div style="font-size:.95rem;line-height:1.65;color:#46423B">
 <p style="max-width:none">The modern argument needs “sovereign” to mean a state, a territory,
 and a crown that descends and can be inherited or lost. That is a <b>European vocabulary of the
 seventeenth century onward</b>. It fits the sixth-century Levant badly. Other cases are worth
-comparing, and none of them settles cleanly:</p>
-<p style="max-width:none"><b>Persian Yehud.</b> Sheshbazzar and Zerubbabel were Davidic
+comparing, and none of them settles cleanly{c('Our reading. The cases follow, each with its source.')}:</p>
+<p style="max-width:none">Persian Yehud is the first. Sheshbazzar and Zerubbabel were Davidic
 descendants appointed governors of a Persian province. The empire used the prestige of the dynasty
-precisely <i>because</i> it was a dynasty — and that is not the same thing as the dynasty ruling{c('Nadav Naʾaman, “Royal Vassals or Governors? On the Status of Sheshbazzar and Zerubbabel in the Persian Empire,” <i>Henoch</i> XXII (2000). <b>The pattern matters more than the case:</b> an imperial power appointing members of local dynasties as its officers, and both sides finding the arrangement useful.')}.</p>
-<p style="max-width:none"><b>The Keneges of Shahrisabz.</b> Their own royal chronicle has them
+precisely <i>because</i> it was a dynasty — and that is not the same thing as the dynasty ruling{c('Nadav Naʾaman (an Israeli author; cited for context), “Royal Vassals or Governors? On the Status of Sheshbazzar and Zerubbabel in the Persian Empire,” <i>Henoch</i> XXII (2000). <b>The pattern matters more than the case:</b> an imperial power appointing members of local dynasties as its officers, and both sides finding the arrangement useful.')}.</p>
+<p style="max-width:none">The Keneges of Shahrisabz are the second. Their own royal chronicle has them
 inheriting their domain from Timur and never being defeated. The surrounding record has them as
 one more emirate inside somebody else’s order. <i>A dynasty writing its own sovereignty into its own
 chronicle is a normal thing for a dynasty to do</i>{c('James Pickett, “Written into Submission: Reassessing Sovereignty through a Forgotten Eurasian Dynasty,” <i>American Historical Review</i> Forum. The essay is about exactly this: how the paperwork of sovereignty is produced, and by whom.')}.</p>
-<p style="max-width:none"><b>And Byzantium itself is a contested category.</b> The people we call
+<p style="max-width:none">And Byzantium itself is a contested category. The people we call
 Byzantines called themselves Romans; “Byzantine” is a later coinage, and the field now argues about
 how much of the identity was constructed by the people who later wrote about it{c('Anthony Kaldellis, “Provincial Identities in Byzantium” (Routledge, 2022); Yannis Stouraitis, “Is Byzantinism an Orientalism? Reflections on Byzantium’s Constructed Identities and Debated Ideologies”; Koray Durak and Ivana Jevtić (eds.), <i>Identity and the Other in Byzantium</i>, Fourth Sevgi Gönül Byzantine Studies Symposium, Istanbul 2016. <b>These are cited here as what they are — a frame for the question, not evidence about this family.</b>')}. <b>If the empire’s own name for itself is
 an argument, the status of its Arab allies will not be settled by a phrase in Procopius.</b></p>
 </div></div>
 <p>So the answer comes in three sentences. Al-Ḥārith held real authority over real people and was
 called a king in two languages. Rome treated him as its instrument and said so. Whether that adds up
-to “sovereignty” depends on a definition brought in from outside the sixth century.</p>
-<p>For that very reason, scholars have stopped saying “the Ghassanid kingdom”. They now say <b>“the
+to “sovereignty” depends on a definition brought in from outside the sixth century. For that very reason, scholars have stopped saying “the Ghassanid kingdom”. They now say <b>“the
 Jafnid dynasty”</b>, named after Jafna, from whom the line descends{c('Greg Fisher, <i>Between Empires: Arabs, Romans and Sasanians in Late Antiquity</i> (2011) and <i>Arabs and Empires before Islam</i> (2015); Denis Genequand and Christian Robin (eds.), <i>Les Jafnides: des rois arabes au service de Byzance</i> (Paris: De Boccard, 2015) — <i>“Arab kings in the service of Byzantium,”</i> and the tension in that subtitle is the whole argument.')}.</p>
 {FIX('The interesting question is whether the Ghassanids were sovereign.',
  'The interesting question is <b>why anyone needs them to have been</b>.',
  'Nothing in this family’s history turns on the answer. Rāshid al-Ḥaddādīn was a farmer with five sons who moved up a ridge and paid a tithe to Hebron; <b>he is not more or less real depending on whether a man in Ruṣāfa nine hundred years earlier met a seventeenth-century European definition of a crown.</b> The question is being asked hard, in our own century, by people for whom the answer has consequences. <b>That is a fact about our century, not about Ghassān</b> — and it is the reason this entry exists at all.')}
 <p>Our evidence label for this link does not change. It was <b>Attested</b>, because a Greek historian
 of the time and a dated Arabic inscription both name the man. It stays Attested. Sovereignty was
-never what held it up.</p>"""),
+never what held it up{c('Procopius and the Jabal Usays inscription, as cited in “Al-Ḥārith ibn Jabala, named in Greek”. The evidence labels are explained in chapter 1.')}.</p>"""),
 
 CH(8)
 
@@ -1550,18 +1513,17 @@ ent('684', 'documents', False, 'Marj Rāhiṭ: still a people',
 
 ent('about 890', 'documents', False, 'al-Yaʿqūbī finds Ghassān in Transjordan',
  'The geographer al-Yaʿqūbī, describing his own day, records the Ghassān living in the Ghūṭa, the green farmland of Damascus, <b>and at Gharandal, in Transjordan</b>{}. It is the last time a geographer places a settled Ghassān population on the ground in his own day. Gharandal lies in the hill country of Jibāl, south of Karak, on the plateau our family remembers as its road. He names other tribes there too, and he says nothing of anyone’s faith.'.format(c('al-Yaʿqūbī (d. 897), <i>Kitāb al-Buldān</i>: Jibāl, “its town is ʿArandal, and its people are of Ghassān, of Balqayn and others”; for the Balqāʾ he names Qays, and for Maʾāb, the Karak district, no tribe. Cited in Kennedy (2010), 198. Gharandal (Arindela) lies on the plateau south of Karak.')),
- """
+  f"""
 <p>By then al-Ḥārith had been dead for three hundred and twenty-one years. The Greek sources had
 stopped naming the family two hundred and ninety-six years before. Yet a Muslim geographer
 writing in Arabic still knows where the Ghassān live, and one of the two places he gives is the
-southern Transjordanian plateau.</p>
-<p>That single sentence <b>carries the record of our people three centuries further</b>. The gap in
+southern Transjordanian plateau. That single sentence <b>carries the record of our people three centuries further</b>. The gap in
 our line is still 931 years, with no fathers named. The gap in the record of our people is much
 shorter: about two centuries, from about 1300. It puts the people our family claims on the exact
-ground where our own migration story starts.</p>
+ground where our own migration story starts{c('Our count. Al-Ḥārith died in 569 and Evagrius wrote in 593/4 (chapter 4); al-Yaʿqūbī wrote about 890 and died in 897, as in the note before. The 931 years run from 569 to about 1500 (“Thirty-one generations, and one name”), and the Mamluk notice of about 1300 is in chapter 6.')}.</p>
 <p>It is not a chain of fathers. It is something more modest and more useful: evidence that the
 population the tradition names was still there, still named, and still in the right place, long
-after the kingdom that made it famous had gone.</p>"""),
+after the kingdom that made it famous had gone{c('Our reading of al-Yaʿqūbī, as above.')}.</p>"""),
 
 sect('What the ground says', 'Meanwhile on this ridge, the Christian villages go on being Christian villages')
 ent('about 550 → 750', 'attested', False,
@@ -1577,13 +1539,12 @@ pottery does not change at all.''',
 Transjordanian plateau, the country of Karak and Shawbak. That is the same side of the river as
 these three towns. It puts them
 there in exactly the centuries when the usual story says the region emptied out. <b>It did not empty
-out.</b></p>
-<p>The excavated towns show that the population stayed, kept trading, kept worshipping, and simply
-got new rulers. We believe the same thing happened on our own ridge, for the same reasons.</p>
+out.</b> The excavated towns show that the population stayed, kept trading, kept worshipping, and simply
+got new rulers. We believe the same thing happened on our own ridge, for the same reasons{c('Walmsley, as cited for the opening of this entry, for the three towns. That the same held on our ridge is our belief, as the sentence says; Khirbet et-Tireh, with coins from Constantius II to the Umayyads (chapter 3), points the same way.')}.</p>
 <p>What it does not do is find anybody of ours. Continuity of settlement is not continuity of a
 family, and no name from any of these three towns is ours. It removes an objection rather than
 giving a proof: <b>nobody can now say the plateau was empty when the tradition says our people were
-on it.</b></p>"""),
+on it.</b>{c('Our reading.')}</p>"""),
 ent('1058', 'documents', False, 'A village church is rebuilt at ʿAbūd',
  'About eighteen kilometres north-west of the future Ramallah, the church at <b>ʿAbūd</b> is rebuilt, and the work is dated{}. It is a dated record from inside the silence. Nothing in our family’s record covers this year. The hills do.'.format(c('The rebuilding of the church at ʿAbūd, dated 1058, among the dated Christian records of these hills between the seventh and sixteenth centuries; Hamdan Taha\u2019s work at \u02bfAb\u016bd. See the bibliography, \u00a7XXIX.')),
  """
@@ -1613,19 +1574,18 @@ ent('1099 → 1187', 'documents', False, 'Magna Mahumeria and the Franks',
 <p>The Franks are the exception to a pattern we will meet again. <b>They are the one arrival
 in four thousand years that truly left.</b> They left a short-lived trace of European ancestry. Of
 nine Crusader-era men buried in a pit at Sidon, only two had mixed European and local ancestry, and
-the trace was gone within a few generations{c('Haber et al., “A Transient Pulse of Genetic Admixture from the Crusaders in the Near East,” <i>AJHG</i> 104:5 (2019), DOI 10.1016/j.ajhg.2019.03.015. The study sequenced thirteen individuals from Lebanon across a thousand years, of whom <b>nine</b> are from the Sidon pit. <b>The negative result is Lebanese</b> — the same test has not been run on this ridge.')}.</p>
-<p>Everybody else whose ancestry has been studied stayed and married into the people here. In
+the trace was gone within a few generations{c('Haber et al., “A Transient Pulse of Genetic Admixture from the Crusaders in the Near East,” <i>AJHG</i> 104:5 (2019), DOI 10.1016/j.ajhg.2019.03.015. The study sequenced thirteen individuals from Lebanon across a thousand years, of whom <b>nine</b> are from the Sidon pit. <b>The negative result is Lebanese</b> — the same test has not been run on this ridge.')}. Everybody else whose ancestry has been studied stayed and married into the people here. In
 Lebanon, where the test has been run, the Frankish ancestry is simply gone. Our family’s own arrival,
-four centuries later, is of the second kind: we came, and we stayed.</p>"""),
+four centuries later, is of the second kind: we came, and we stayed{c('Our reading, from Haber and others (2019) as in the note before. Our family’s arrival is told in chapter 7.')}.</p>"""),
 
 ent('1182 · 1217/18 · 1321 · 14th c.', 'documents', False, 'The ridge and the plateau stay Christian',
  'Four dated traces show Christians still at both ends of our family’s road. They are in other people’s documents: none was written by anyone in our family, and all fall inside the blank our chart prints. There is <b>a Frankish charter of 1182 signed by one <i>Raymundus de Jafenia</i></b>. There is the pilgrim Thietmar at Shawbak on his journey of 1217–18, hosted and fed by a Frankish widow living in the suburb, where Christians and Muslims lived side by side. There is a Christian majority still at Shawbak in 1321, when Abū al-Fidāʾ wrote in his geography that “most of its inhabitants are Christians” (<span class="ar">وغالب ساكنيه النصارى</span>). And there is one Christian man, in a single contract of 1374 among the Jerusalem Ḥaram al-Sharīf documents, whose village the editors read, with a question mark, as a compound name beginning “Jifnā”{}.'.format(c('The Jifnā charter of 1182, signed by Raymundus de Jafenia, and the Jerusalem Ḥaram documents: the contract of 7 Ṣafar 776 AH (1374), in a collection mostly from 1391–92 (793–794 AH); see “One Christian, one debt” for the queried village name. No separate “Jifnā inscription of 1179” can be found, so that date is not printed. (Little, <i>A Catalogue of the Islamic Documents from al-Ḥaram aš-Šarīf</i>); Thietmar, <i>Peregrinatio</i>, the journey of 1217–18; the stop at Shawbak (Mons Regalis) is dated 1217 in the Transjordanian survey literature and 1218 elsewhere, so this book gives the journey rather than the year; the Christian majority at Shawbak in 1321 from the Mamluk-period record.')),
  f"""
 <div class="fix"><div class="fixhead">What the archaeologist sees on the plateau</div>
 <div style="font-size:.95rem;line-height:1.65;color:#46423B">
-<p style="max-width:none"><b>The family’s tradition asserts continuous Christian residence on the
+<p style="max-width:none">The family’s tradition asserts continuous Christian residence on the
 Shawbak–Karak–Maʿīn plateau from late antiquity to about 1500. The leading archaeologist of Christian
-southern Jordan says that is not what the ground shows.</b> Robert Schick finds that the plateau
+southern Jordan says that is not what the ground shows. Robert Schick finds that the plateau
 was solidly Christian in the sixth century, with some fifty churches and hundreds of Christian
 tombstones. Its churches, he says, <i>cease Christian use by the ninth or tenth century and often
 earlier</i>, and Christians are “scarcely attested in historical sources” from the eighth. In the
@@ -1633,18 +1593,17 @@ tenth to twelfth centuries, in his view, <b>the absence of evidence genuinely re
 decline rather than poor survival</b>. Christians reappear briefly with the Crusader presence and then
 largely vanish again{c('Robert Schick, <i>The Christian Communities of Palestine from Byzantine to Islamic Rule</i> (Princeton: Darwin Press, 1995), whose survey stops at 813; and his later and harder position in “The Decline of Christianity in Southern Jordan after the Muslim Conquest,” given at the Khalili Research Centre, Oxford. <b>Cited here against the family’s tradition, not for it.</b>')}.</p>
 <p style="max-width:none"><i>We print that, because it belongs in our story.</i> <b>What
-stands against it is not nothing:</b> a bishop of Karak about 800, a Latin cathedral there in 1167,
-a bishop at Shawbak in 1217 (not the pilgrim’s host), a church of St George at Karak in 1329, and a Christian community
-paying <i>jizya</i>, the poll tax on non-Muslims, at Shawbak in the register of 1596. <b>The fairest reading is a much-reduced and
+stands against it is not nothing:</b> a bishop of Karak said to have lived in the ninth century, a Latin cathedral there from 1167 or 1168,
+a Greek bishop at Karak in 1217 (not the pilgrim’s host at Shawbak), an Armenian church of St George at Karak given a Bible in 1329, and five Christian
+households, beside sixty-five Muslim ones, at Shawbak in the register of 1596. <b>The fairest reading is a much-reduced and
 possibly interrupted Christian presence, not an unbroken one — and a family tradition of continuous
-residence there is asserting more than the archaeology will carry.</b></p></div></div>
+residence there is asserting more than the archaeology will carry.</b>{c('The ninth-century bishop, named John, is “said to have lived there in the 9th century”: Wikipedia, “Kerak,” read 29 November 2026, citing Le Quien, <i>Oriens christianus</i> III, and Gams, <i>Series episcoporum</i>, p. 454; we have not seen either. Pringle, <i>The Churches of the Crusader Kingdom of Jerusalem</i>, I (1993), printed p. 287, for the Latin archbishop of Petra “appointed in 1168, with his pro-cathedral at Karak” (other accounts give 1167); p. 293 for the “Greek bishop, grey-haired,” who brought Thietmar bread and cheese at Karak in 1217, which Pringle quotes from Thietmar; p. 295 for the colophon recording the gift of a Bible “to the Armenian church of St George of Karak by King Leo IV of Cilicia, following his visit to Jerusalem in 1329.” Shawbak in 1596: “65 households who were Muslim, in addition to 5 Christian households,” Wikipedia, “Shoubak,” read 29 November 2026, citing Hütteroth and Abdulfattah (1977), p. 173, which we have not seen. The fairest reading is ours.')}</p></div></div>
 <p>These are not our family’s records, and they do not name our family. But they show <b>what our
 family’s tradition actually needs</b>. Between the last Ghassanid named in Greek and the first
 record of this community — the Kasābra of the register of 1553–54 — there were Christian populations, with the possible break Schick notes, at both ends of
 the road the tradition describes: the Karak–Shawbak plateau in the south, and this ridge in the
-north.</p>
-<p>A migration story needs a population at each end. Both ends are documented. The journey between
-them is not.</p>""" + FIX(
+north. A migration story needs a population at each end. Both ends are documented. The journey between
+them is not{c('Our reading. The Kasābra of 1553–54: Ḥammūdeh (2014), printed pp. 44–45, “the Ottoman records call them the ‘Christian Kasabra group.’” The last Ghassanid named in Greek is told in chapter 4.')}.</p>""" + FIX(
  'A grey-haired Greek bishop brings the pilgrim Thietmar bread and cheese at Karak in 1217.',
  'The pilgrim <b>Thietmar</b> was hosted at <b>Shawbak</b>, on his journey of <b>1217–18</b>, by <b>a Frankish widow</b> living in the suburb — <b>not by a bishop, and not at Karak</b>.',
  'Thietmar’s own <i>Peregrinatio</i> is explicit about the place and the person; they are two separate episodes. <b>The year is the one part still loose</b> — the Transjordanian survey literature dates the Shawbak stop to 1217, other accounts to 1218 — so this book prints the journey, 1217–18, rather than choosing. <b>The exact reading is weaker as an anecdote and stronger as evidence</b>: a resident Frankish widow, in a suburb where Christians and Muslims lived side by side, shows an ordinary settled population, where a visiting bishop would have shown only a visit.')),
@@ -1661,26 +1620,24 @@ the place-name for certain.''',
 <p>The editors read the scribe’s word as <span class="ar">جفنا الجوز</span>, and print it with a
 question mark, <span class="ar">جفنا الجوز؟</span>. They index it under that queried form. <b>It is not simply “Jifnā.”</b> It is a
 compound name, uncertainly read, and the catalogue’s own index of places keeps it separate from
-anything else.</p>
+anything else{c('Aljoumani, Bhalloo &amp; Hirschler (2024), as in the note before, for the reading and its index entry. This rests on an earlier report; the catalogue was not reopened for this note.')}.</p>
 {FIX('“Men of Jifnā in the Ḥaram registers in 1374,” listed among the dated records that fall inside the blank.',
  '<b>One man, not men</b> — a single named individual in a single contract. And <b>the village is a queried reading</b> of a compound place-name that the editors do not identify with Jifnā north of Ramallah.',
  'Autopsy of the published catalogue, which this project did not do when it first made the claim. The document is real, the man is real, the date is firm and the fact that he is a Christian is written on the page. <i>What is not firm is the one thing the claim rested on.</i> The entry is kept, and demoted from evidence about this district to evidence about the century.')}
 <p>We still keep this paper, and here is why. A Christian of the Jerusalem countryside, in 1374, is
 named with his father’s name. He buys goods on credit from a Muslim dealer, and the terms are written
-into a document good enough to survive six hundred and fifty years.</p>
-<p>Whatever village he walked in from, that is what an ordinary Christian life looked like in the
+into a document good enough to survive six hundred and fifty years. Whatever village he walked in from, that is what an ordinary Christian life looked like in the
 gap in the record of our people, the two centuries from about 1300 that we cannot yet cross. <b>It is exactly the kind of paper our own
-ancestors would have left, if anybody had kept theirs.</b></p>
+ancestors would have left, if anybody had kept theirs.</b>{c('Our reading. The six hundred and fifty years run from 1374 to today.')}</p>
 <p>We also searched the rest of the archive. McGill University has put the 1978 microfilm of the
-entire collection online: four rolls, some nine hundred documents, free to anyone{c('McGill University Library, <i>Islamic documents from al-Ḥaram al-Sharīf in Jerusalem</i>, four microfilm rolls digitised and open on archive.org, items <code>McGillLibrary-isl_al-haram-as-sarif_CD2019J47L571984_roll1-20453</code> through <code>roll4-20456</code>. The catalogue that makes them usable is Donald P. Little, <i>A Catalogue of the Islamic Documents from al-Ḥaram aš-Šarīf in Jerusalem</i>, Beiruter Texte und Studien 29 (Beirut, 1984), ISBN 3-515-03699-7 — print only.')}. <b>The machine-read text of it is of no use.</b></p>
-<p>In three hundred and ten thousand characters of Arabic read by computer, drawn from a religious
+entire collection online: four rolls, some nine hundred documents, free to anyone{c('McGill University Library, <i>Islamic documents from al-Ḥaram al-Sharīf in Jerusalem</i>, four microfilm rolls digitised and open on archive.org, items <code>McGillLibrary-isl_al-haram-as-sarif_CD2019J47L571984_roll1-20453</code> through <code>roll4-20456</code>. The catalogue that makes them usable is Donald P. Little, <i>A Catalogue of the Islamic Documents from al-Ḥaram aš-Šarīf in Jerusalem</i>, Beiruter Texte und Studien 29 (Beirut, 1984), ISBN 3-515-03699-7 — print only.')}. <b>The machine-read text of it is of no use.</b> In three hundred and ten thousand characters of Arabic read by computer, drawn from a religious
 archive in Jerusalem, the words
 <span class="ar">القدس</span>, <span class="ar">الحرم</span>, <span class="ar">الشريف</span> and
 <span class="ar">قرية</span> occur <b>not once</b>, and <span class="ar">محمد</span> occurs
 <b>once</b>. The commonest strings the software produced are <span class="ar">ااا</span> and
 <span class="ar">الا</span>. The software is reading the strokes and not the words. The handwriting
 of fourteenth-century government offices and courts, photographed on microfilm in 1978, defeats it
-completely.</p>
+completely{c('Our own test, run for this project on the machine-read text files that archive.org offers for the four rolls in the note before. This rests on an earlier report; the counts were not rerun for this edition.')}.</p>
 <p>So we searched <b>the published catalogue</b> instead, which any reader can check. Across the whole
 of it, the villages of our country, north and south of Jerusalem (Jifnā, ʿAbūd, Ṭaybeh, al-Bīra,
 Silwād, Bayt Jālā, and Ramallah itself), appear exactly twice. One is the queried <span class="ar">جفنا الجوز؟</span> above. The other is a
@@ -1690,7 +1647,7 @@ half centuries too late to help{c('#887, a letter of Jumādā I 1332 / 1914 from
 <i>published</i> part of it holds nothing of ours. The unpublished part cannot at present be read by
 anybody who is not sitting in a reading room with the originals, or working page by page through
 the catalogue Donald Little published of these papers. The gap remains, and the search is written down here so that nobody has to
-run it twice.</p>
+run it twice{c('Our reading of the two searches above. Little’s catalogue (Beirut, 1984) as in the note on the microfilm.')}.</p>
 <p><b>What we still don’t know.</b> The text of Sultan Qalāwūn’s deed is lost, and so its year is
 still argued. No document describes the journey itself, only the places where our people stood. The
 second word of the village on Niʿma ibn Bishāra’s contract is unread. The Ḥaram al-Sharīf papers that
@@ -1717,17 +1674,16 @@ the court in 1565. It does not survive today. A second court record, of 1644, da
 to 640 AH, 1242–43 (Rabāyiʿa 2008, p. 102).{c('Ḥammūdeh (2014), p. 40 and n. 17: “We do not have the text of Sultan Qalawun’s waqf, but court records (sijill 48, page 88) from the end of Dhu al-Qiʿda 972 AH (29 June 1565 CE) mention the waqf and date it back to 678 AH.” 678 AH runs 14 May 1279 – 3 May 1280. <b>The entry is one entry, not two: page 88 of the register, <i>ḥujja</i> 1, is printed on p. 54 of the IRCICA edition.</b> The edition’s summary dates it 23 Dhū al-Qaʿda 972, which is 22 June 1565; Ḥammūdeh, who may have read the folio itself, gives the end of the month, 29 June. We print the edition’s day and name his. The summary records a boundary dispute between Ramallah and al-Bīra over <span class="ar">قرية رام الله</span>, in which the overseer of the endowment produced the deed of 678 AH in court (<span class="ar">احضر … كتاب الوقف المؤرخ سنة ٦٧٨هـ</span>). Al-Dabbāgh, <i>Bilādunā Filasṭīn</i> viii/2, p. 235, also mentions the endowment, but his footnote is Cadora (1954), p. 26, so he is the same Arabic witness and not a second one. Ḥammūdeh, p. 40 and n. 18, also reports that Ibrāhīm Rabāyiʿa, from a court record of 1054 AH / 1644, dates the endowment earlier, to 640 AH (1242–43): Rabāyiʿa, “Wathāʾiq al-waqfiyyāt al-qadīma fī sijillāt al-Quds, 1054/1644,” in Muḥammad ʿAdnān al-Bakhīt (ed.), <i>al-Muʾtamar al-dawlī al-sābiʿ li-tārīkh Bilād al-Shām</i>, vol. 3 (Amman, 2008), p. 102. Ḥammūdeh prefers 678 AH, the year Qalāwūn became sultan. <b>What we print is the summary in the printed edition; the folio itself still wants an eye.</b>')}</p>
 <p>Two things follow. First, <b>our family did not name the hill.</b> The name is older than the
 settlement, and it is a place-name of the ordinary Semitic kind: <span class="ar">رام</span>, a
-height, joined to the divine name.</p>
+height, joined to the divine name{c('Al-Dabbāgh, <span class="ar">بلادنا فلسطين</span>, viii/2, on <span class="ar">رام</span>, as cited in chapter 1. That the name is older than the settlement follows from the charter of 1186 and the deed of 1279–80, as in the notes before.')}.</p>
 <p>Second, the legal status explains the archaeology. Land held in <i>waqf</i> could not be sold or
 given away. That is exactly the sort of ground that turns up in a sixteenth-century Ottoman register
-as cultivated but uninhabited. It is what the register of 1525–28 records for this hill.</p>
-<p>A waqf was not just a legal label. It was a working arrangement. A sultan does not endow Hebron’s
+as cultivated but uninhabited. It is what the register of 1525–28 records for this hill. A waqf was not just a legal label. It was a working arrangement. A sultan does not endow Hebron’s
 kitchen with bare rock. He endows it with a tithe, a share of the harvest, and a tithe means a crop,
-and a crop means hands.</p>
+and a crop means hands{c('Ḥammūdeh (2014), printed p. 41: in the register of 932–934 AH (1525–1528), “Ramallah is described as uninhabited agricultural land that is part of the Ibrahimi endowment, and that one-tenth of its output, reaching 3,000 uqja, is to be spent for the maintenance of the Ibrahimi Sanctuary.” That a tithe means people working the land is our reading.')}.</p>
 <p>Sāmiḥ Ḥammūdeh reads the Mamluk papers as showing a village on this hill, deserted by the end of
 that period, emptied by dry seasons, plague and heavier military taxes. The register of 1525–28 finds the land worked and nobody living on it. A register that runs
 to 1531–32 lists Ramallah as a village again, and four Muslim households are named here in 1538–39.
-<b>Our families, in 1561–62, were the first Christians to stay, and they made the village a town.</b></p>[[C27]]
+<b>Our families, in 1561–62, were the first Christians to stay, and they made the village a town.</b>{c('Ḥammūdeh (2014), printed p. 40: “it appears that Ramallah was deserted at the end of the Mamluk period,” with “several dry seasons, plague,” and “increased military taxes (al-tajarid)”; p. 41 for the registers of 1525–28, 1531–32 and 1538–39; pp. 46–48 for the Christian families of 1561 and 1562.')}</p>[[C27]]
 <p>The better Mamluk evidence is not the lost deed at all. Ramallah is named in documents that
 <i>do</i> survive. One group is the Ḥaram al-Sharīf documents of the fourteenth century, papers kept at the great
 mosque compound in Jerusalem. Among them village headmen pledge their crops to the endowments of
@@ -1741,37 +1697,34 @@ it</b>{c('Mujīr al-Dīn al-ʿUlaymī, <i>al-Uns al-jalīl bi-taʾrīkh al-Quds 
 with no residents in 1525–28. By 1538–39 there are four Muslim households: <b>Ḥasan bin Labūd,
 Khaṭṭāb bin Ḥasan, Rajab bin Yaʿqūb and Ibrāhīm bin Labūd</b>, the first people of this place whose
 names we have. By 1553–54 there are six. The deed and the registers say the same thing from opposite
-ends.</p>"""),
+ends{c('Ḥammūdeh (2014), printed p. 41: in 1538–39 “only four Muslim families – those of Hasan son of Labud, Khattab son of Hasan, Rajab son of Ya‘qub, and Ibrahim son of Labud – inhabited Ramallah”; p. 42: in 1553–54 “six Muslim families resided there.” The last sentence is our reading.')}.</p>"""),
 
 CH(10)
 
 sect('And in our own line', 'The missing centuries, measured rather than filled')
 ent('569 → about 1500', 'none', False, 'Thirty-one generations, and one name',
- 'Al-Ḥārith dies in 569 and is named in Greek writing of his own time. Rāshid lived about 1500, by our family’s own texts, and the Ottoman registers reach his grandchildren in 1562. Between the two men, <b>the family chart draws two links across 931 years</b>. That cannot be done. <i>The chart says so itself: it prints the gap, in the same type as everything else.</i>',
+ 'Al-Ḥārith dies in 569 and is named in Greek writing of his own time. Rāshid lived about 1500, by our family’s own texts, and the Ottoman registers reach his grandchildren in 1562. Between the two men, <b>the family chart draws two links across 931 years</b>. That cannot be done. <i>The chart says so itself: it prints the gap, in the same type as everything else.</i>' + c('Procopius for al-Ḥārith and his death in 569, as cited in chapter 4. Rāshid about 1500 by the family’s own texts, Shāhīn (1982) and the Mogannam chart; the registers of 1562 in Ḥammūdeh (2014), printed p. 46. The 931 years are our subtraction.'),
  f"""
 <p>The chapter before this one, this chapter and the two that follow tell the story of the land
 across many centuries. Through that long stretch the land is well recorded,
-but our own line of fathers is not. Here we look at that gap.</p>
-<p>This is the weakest link in our family’s chain. It also shows how carefully the chart was made,
+but our own line of fathers is not. Here we look at that gap. This is the weakest link in our family’s chain. It also shows how carefully the chart was made,
 and the right response is arithmetic, not embarrassment. Nine hundred and thirty-one years,
 divided by <b>an assumed</b> father-to-son generation of twenty-five to thirty-five years, gives
-twenty-seven to thirty-seven generations. The most likely figure is about thirty-one.</p>
-<p>The chart draws two. So the right thing to print at generation 35 is not a blank and not an
-invention. It is <b>a number: “about 31 generations.”</b></p>
+twenty-seven to thirty-seven generations. The most likely figure is about thirty-one. The chart draws two. So the right thing to print at generation 35 is not a blank and not an
+invention. It is <b>a number: “about 31 generations.”</b>{c('Our arithmetic: from al-Ḥārith’s death in 569 to Rāshid, who lived about 1500, is 931 years; 931 divided by 35 is about 27, by 30 about 31, and by 25 about 37. The chart is John Mogannam’s, as cited in chapter 1.')}</p>
 <p>That number changes how we count the line. The co-authors’ own chart runs to thirty-six rows,
 because it draws the gap as one row. Opened out to the thirty-one generations the arithmetic needs,
 the line from Adam to Rāshid is <b>sixty-six generations, not thirty-six</b>. That is thirty-four down
 to al-Ḥārith, thirty-one men across the gap (thirty-two father-to-son steps, about twenty-nine years each), and Rāshid at sixty-six. <i>The family ladder drawn through
-our chapters now uses that count.</i></p>
+our chapters now uses that count.</i>{c('Our count: thirty-four generations from Adam to al-Ḥārith, thirty-one across the gap, and Rāshid, sixty-six in all; 931 years over thirty-two steps is about twenty-nine years a step.')}</p>
 <p>Of those thirty-one, thirty have no name of any kind. <b>One does</b>: the last of them, generation
 sixty-five, <b>Ṣaqr</b>, the name the Karak side of the family gives for Rāshid’s father (we
 meet him in chapter 7). <i>He is named by the Karak side of the family, in print since Abū Rayya
 (1980) and on the Karak wheel (2024). That is one tradition, with no document, so the ladder prints
-him in a broken outline.</i></p>
-<p>The other reading comes from our own chart: Rāshid bin ʿĪsā bin ʿIyād bin Ḍahdūḥa. It would fill
+him in a broken outline.</i> The other reading comes from our own chart: Rāshid bin ʿĪsā bin ʿIyād bin Ḍahdūḥa. It would fill
 generations sixty-three to sixty-five instead, and we set it out in the evidence for chapter 7,
 From Karak to Ramallah. Either way the count is sixty-six. What changes is only how many of the
-last three places carry a name.</p>
+last three places carry a name{c('Abū Rayya (1980), the Karak wheel (Ḥaddādīn 2024) and the Mogannam chart, as cited in chapter 7, “Who was Rāshid’s father?”. This rests on an earlier report.')}.</p>
 <div class="ntwrap"><div class="nthead">The line, recounted</div>
 <table class="ntable"><tr><th>generations</th><th>who</th><th>what carries them</th></tr>
 <tr><td><b>1–34</b></td><td>Adam and Eve down to al-Ḥārith b. Jabala, d. 569</td><td>scripture, then the Arabic genealogists, then Procopius in Greek</td></tr>
@@ -1780,7 +1733,7 @@ last three places carry a name.</p>
 <tr><td><b>66</b></td><td><b>Rāshid al-Ḥaddādīn</b>, lived about 1500</td><td>both family texts; the registers reach his grandchildren in 1562</td></tr>
 </table></div>
 <p><b>Thirty-six of the sixty-six have names. Thirty do not.</b> <i>Those two numbers sum up all that
-our family knows of its own line, and neither of them is anything to be ashamed of.</i></p>
+our family knows of its own line, and neither of them is anything to be ashamed of.</i>{c('Our count, on the Karak reading: thirty-four names to al-Ḥārith, then Ṣaqr and Rāshid. On the chart’s reading two more of the last places carry names.')}</p>
 {fig(R.fig_arith(),'Forty-five is the wrong number',
  'Before looking for the missing generations it is worth checking the count that is usually quoted. Forty-five generations across 931 years implies a male-line generation of about twenty-one years, shorter than any population on record sustains. Thirty-one generations at thirty years each fits. <b>Correcting the arithmetic does not close the void — it measures it.</b> <i>The thirty-year figure is an assumption and not a measurement; the entry on the clock says so at length.</i>',
  'Generational-interval range after the standard genealogical-demography literature; the span from al-Ḥārith (died 569) to Rāshid (who lived about 1500), 931 years.')}
@@ -1792,12 +1745,10 @@ our family knows of its own line, and neither of them is anything to be ashamed 
  'Procopius; Shahîd, BASIC I.1 (1995), 534 and 562–64; Kennedy (2010), p. 198, citing al-Yaʿqūbī; the ʿAbūd, Jifnā, Thietmar and Shawbak records.')}
 <p>The silence in our family’s line is not a silence in our family’s world. The next two chapters
 walk through these centuries one dated record at a time. A people is still named in 684 and still located in 890.
-It is <b>still entered as existing about 1300</b>.</p>
-<p>A church is rebuilt in 1058. A man of Jifnā signs a Frankish charter in 1182. A pilgrim is fed at
+It is <b>still entered as existing about 1300</b>. A church is rebuilt in 1058. A man of Jifnā signs a Frankish charter in 1182. A pilgrim is fed at
 Shawbak in 1217–18, and there is a Christian majority there in 1321. A named Christian buys cotton on
-credit at Jerusalem in 1374, and our town’s own name stands on a sultan’s deed of 1279–80.</p>
-<p><i>Everything survives across those nine hundred years except the one thing a family tree needs, a
-chain of fathers. The chart is the document that admits it.</i></p>"""),
+credit at Jerusalem in 1374, and our town’s own name stands on a sultan’s deed of 1279–80. <i>Everything survives across those nine hundred years except the one thing a family tree needs, a
+chain of fathers. The chart is the document that admits it.</i>{c('Each of these records is told, with its source, in its own place: 684 and about 890 in this chapter, 1058 at ʿAbūd above, and the Mamluk notice of about 1300, the charter of 1182, Shawbak in 1217–18 and 1321, the cotton of 1374 and the deed of 1279–80 in chapter 6. The summing up is ours.')}</p>"""),
 
 
 ent('about 1300 → about 1418', 'documents', False,
@@ -1809,7 +1760,7 @@ in the first years of the fifteenth century. Ghassān is in it, not as a memory 
 addresses: al-Balqāʾ, the Yarmūk, and Ḥimṣ{c('Al-Qalqashandī, <span class="ar">قلائد الجمان في التعريف بقبائل عرب الزمان</span>, ed. Ibrāhīm al-Ibyārī, 2nd ed. (Cairo/Beirut, 1402/1982), <b>p. 97</b>, closing the entry <span class="ar">البطن الثاني من الأزد: غسان</span> at pp. 94–97: <span class="ar">قال في مسالك الأبصار: وبالبلقاء طائفة من غسان. وباليرموك منهم الجمّ الغفير، وبحمص منهم جماعة</span>. The same notice stands in his <span class="ar">نهاية الأرب في معرفة أنساب العرب</span>, ed. Ibyārī, no. 1421, p. 388, where it is credited not to al-ʿUmarī but to <span class="ar">الحمداني</span> — <b>the two attributions together are the transmission chain, visible in one author’s two books.</b>')}.
 <i>Somebody in Mamluk service knew where to find them.</i>''',
  f"""
-<p><b>And we can name that somebody.</b> The chain runs back from al-Qalqashandī to a man whose job was
+<p>And we can name that somebody. The chain runs back from al-Qalqashandī to a man whose job was
 to know exactly this. Al-ʿUmarī wrote his <i>Masālik al-abṣār</i> in the 1340s. He opens his chapter
 “On the Arabs of our own time and their places” by saying where he got it: “I have relied
 for most of this on what the trustworthy amīr Badr al-Dīn Abū al-Maḥāsin Yūsuf ibn Zammākh, known as
@@ -1817,8 +1768,7 @@ Ibn Sayf al-Dawla al-Ḥamdānī, <span class="ar">المهمندار</span>, ha
 <p>A <span class="ar">مهمندار</span>, <i>mihmandār</i>, is not a collector of old stories. He is the
 officer who receives, lodges and feeds the tribal delegations that arrive at the sultan’s court. He
 has to know which tribes exist, how many they are and where they camp, because he answers for feeding
-them.</p>
-<p>Al-ʿUmarī gives Ibn Zammākh’s own account of hosting one such delegation for the sultan Aybak. Gifts
+them. Al-ʿUmarī gives Ibn Zammākh’s own account of hosting one such delegation for the sultan Aybak. Gifts
 worth thirty-six thousand dinars passed, he says, “all of it through my own hands”{c('<i>Masālik</i> iv.340. On the man: Ibn Ḥajar, <span class="ar">الدرر الكامنة</span> vi.227 no. 2605; Ibn Shākir al-Kutubī, <span class="ar">فوات الوفيات</span> iv.349 no. 589, calling him <span class="ar">مهمندار العرب</span>; Bakr Abū Zayd, <span class="ar">طبقات النسابين</span> no. 321, which names his <span class="ar">كتاب الأنساب</span>. <b>Born 602/1205–6; the death date is disputed and this book prints the dispute</b> — Ibn Ḥajar and Abū Zayd give 700/1300, al-Ziriklī (<span class="ar">الأعلام</span> viii.233) and Kaḥḥāla give about 670/1272, balking at an age of ninety-eight.')}.
 <i>This is an official’s record that happens to have survived inside a work of literature.</i></p>
 {NUMTABLE('THE CHAIN, END TO END',
@@ -1834,19 +1784,18 @@ worth thirty-six thousand dinars passed, he says, “all of it through my own ha
  '<b>To about 1300, and quite possibly to about 1400.</b> Ghassān is entered as a currently existing people, with three locations, in a Mamluk chancery handbook, on the authority of the officer whose duty was receiving Arab delegations.',
  'Al-Qalqashandī, <i>Qalāʾid al-jumān</i> (ed. Ibyārī), p. 97, and <i>Nihāyat al-arab</i>, no. 1421, p. 388; al-ʿUmarī, <i>Masālik al-abṣār</i>, iv.243 and iv.358–59. <b>The 890 date stands as the last notice in Transjordan specifically; what changes is the last notice anywhere.</b>')}
 <p>This is good news for the tradition, and that is exactly when we should slow down. Three
-cautions follow.</p>
-<p><b>One: the places are east and north, not here.</b> Al-Balqāʾ, the Yarmūk and Ḥimṣ are all across
+cautions follow. The first is that the places are east and north, not here. Al-Balqāʾ, the Yarmūk and Ḥimṣ are all across
 the Jordan or beyond. <i>This record shortens the gap. It does not move Ghassān to our ridge.</i> And,
 as we show in chapter 7, From Karak to Ramallah, every Arab authority who names a
-place puts them east.</p>
-<p><b>Two: al-Qalqashandī is copying, not observing.</b> The fact is Ibn Zammākh al-Ḥamdānī’s, from about 1300.
+place puts them east{c('Al-Qalqashandī, <i>Qalāʾid al-jumān</i>, p. 97, and al-ʿUmarī, <i>Masālik al-abṣār</i>, iv.358–59, as cited above, for the three places. That this shortens the gap and does not move it is our reading.')}.</p>
+<p>The second is that al-Qalqashandī is copying, not observing. The fact is Ibn Zammākh al-Ḥamdānī’s, from about 1300.
 Al-ʿUmarī passes it on about 1340, and al-Qalqashandī writes it out about 1400. To say that
 al-Qalqashandī saw Ghassān at the Yarmūk in his own lifetime would claim four generations more than
-the page supports.</p>
-<p><b>Three: he also changed a word, and it is the word that matters.</b> Al-ʿUmarī wrote that at the
+the page supports{c('Al-Qalqashandī, p. 97, opens the passage <span class="ar">قال في مسالك الأبصار</span>, “he said in <i>Masālik al-abṣār</i>”; al-ʿUmarī, iv.243, names Ibn Zammākh as his source; both as cited above. The four generations are our reckoning of the century from about 1300 to about 1400.')}.</p>
+<p>The third is that he also changed a word, and it is the word that matters. Al-ʿUmarī wrote that at the
 Yarmūk there were <span class="ar">صليبة من غسان</span>. Al-Qalqashandī replaced that with
 <span class="ar">الجمّ الغفير</span>, “a great multitude.” <i>The multitude is al-Qalqashandī’s. The
-word underneath it is al-ʿUmarī’s, and it explains the whole silence, as the next part shows.</i></p>"""),
+word underneath it is al-ʿUmarī’s, and it explains the whole silence, as the next part shows.</i>{c('Our comparison of the two texts as quoted in the notes above: al-Qalqashandī, p. 97, against al-ʿUmarī, iv.358–59. This rests on an earlier report.')}</p>"""),
 
 ent('about 1340', 'documents', False,
     'The word underneath',
@@ -1860,13 +1809,11 @@ houses”</b>{c('<i>Masālik al-abṣār</i>, ed. al-Majmaʿ al-Thaqāfī, <b>iv
 register records, because they stopped moving.</i>''',
  f"""
 <p>This explains how a people can be present and yet go unrecorded. <b>The man compiling the list
-says it himself, in the fourteenth century.</b></p>
-<p>A register of tribes records tribes. A village of farmers is not a tribe. When a family line
+says it himself, in the fourteenth century.</b> A register of tribes records tribes. A village of farmers is not a tribe. When a family line
 settles, it does not vanish. It moves into a new category, and nobody was keeping a list of that
-category.</p>
-<p><i>So the silence in the record is not the silence of a people dying out. It is the silence of a
+category. <i>So the silence in the record is not the silence of a people dying out. It is the silence of a
 people who were no longer written down, because the officials who wrote people down were counting
-those who moved.</i></p>
+those who moved.</i>{c('Our reading of <i>Masālik al-abṣār</i>, iv.358, as quoted in the note before.')}</p>
 <p>Then there is the list itself, which surprised us. Al-ʿUmarī names where these settled Arabs of
 pure descent live, and the places are not in Transjordan. They are <b>here</b>{c('<i>Masālik al-abṣār</i>, iv.358–59: <span class="ar">فبمدينة غزة وبلد الخليل … معمور بني تميم الداريّ. وبوادي بني زيد فرقة من بني جعفر بن أبي طالب، وفرقة من بني عمر بن الخطاب، وبالقدس منهما، وبنابلس كثير من قحطان وطائفة من مضر بن نزار، وبجينين وبلادها أقوام من حارثة ومن بكر بن وائل</span>; then, further on, <span class="ar">وبالبلقاء منهم ومن بني أمية ومن غسّان … وباليرموك صليبة من غسان … وبحمص قوم من غسّان</span>. The Ghassān notice that al-Qalqashandī later abridged sits <b>inside this same section</b>.')}:</p>
 {NUMTABLE('AL-ʿUMARĪ’S SETTLED ARABS OF SYRIA, c. 1340 — the Palestinian entries',
@@ -1880,35 +1827,33 @@ pure descent live, and the places are not in Transjordan. They are <b>here</b>{c
  '<b>Wādī Banī Zayd is this district.</b> It is the nāḥiya that contains Dayr Ghassāna, and it begins a few hours’ walk north of our hill. <i>Al-ʿUmarī is not naming our family — he names two lineages, and neither is ours.</i> But he is doing something few fourteenth-century sources do: <b>naming settled Arab lineages of claimed pure descent, by name, in the Ramallah hills, a hundred and sixty years before Rāshid.</b> The category the family belongs to is in the record. Only the family is not.')}
 <p><i>We can put it plainly.</i> <b>The gap is not a gap in the world. It is a gap in one column of one
 kind of document.</b> And al-ʿUmarī, who kept that column, wrote down in so many words why the people
-he describes had begun to drop out of it.</p>"""),
+he describes had begun to drop out of it{c('Our reading, from <i>Masālik al-abṣār</i>, iv.358–59, as in the two notes before.')}.</p>"""),
 
 ent('900 / 1495', 'documents', False,
     'The man who should have known',
- f'''<b>Now the evidence on the other side, at full strength.</b> Mujīr al-Dīn al-ʿUlaymī finished
+ f'''Now the evidence on the other side, at full strength. Mujīr al-Dīn al-ʿUlaymī finished
 <i>al-Uns al-jalīl</i> at Jerusalem in 900 AH, which is 1495. That is within a few years of the time
 Rāshid lived, in the city our ridge belongs to, in a book about the country of Jerusalem and Hebron
 and its people. He mentions the Ghassanids exactly once, in the usual list of the Prophet’s letters to
 foreign kings: al-Ḥārith the Ghassanid at Damascus. He mentions them nowhere else{c('Mujīr al-Dīn al-ʿUlaymī, <span class="ar">الأنس الجليل بتاريخ القدس والخليل</span>, searched complete in <b>two independent printed editions</b> (the Dandīs and the Najaf texts). <span class="ar">غسان</span> and every inflected form return nothing; <span class="ar">الغساني</span> returns one hit in each, the same sentence: <span class="ar">وأرسل إلى الحارث الغساني بدمشق</span>. <span class="ar">الغساسنة</span>, <span class="ar">الأيهم</span>, <span class="ar">تنوخ</span> and <span class="ar">لخم</span> return nothing at all. <b>Controls prove the search reaches the text</b>: <span class="ar">القدس</span> 363 and 307, <span class="ar">غزة</span> 62 and 55. <i>It is once, formulaically, and anybody can check it in five seconds.</i>')}.''',
  f"""
 <p>Mujīr al-Dīn wrote in our forefather Rāshid’s own generation, so his silence deserves a careful
-look, from both sides.</p>
-<p><b>First side.</b> Mujīr al-Dīn is a qāḍī, a judge, of Jerusalem, writing local history and the
+look, from both sides. On the first side, Mujīr al-Dīn is a qāḍī, a judge, of Jerusalem, writing local history and the
 lie of the land for local readers. Suppose a people in his hills called itself Ghassān, or was called
 so by its neighbours. He was better placed than anyone in the world to say so, and he had every
-reason to. <i>He does not.</i> Nor does he name Jafna, or al-Ayham, or Tanūkh, or Lakhm.</p>
-<p><b>Other side.</b> <i>Al-Uns al-jalīl</i> is a history of two holy places with a village list on the
+reason to. <i>He does not.</i> Nor does he name Jafna, or al-Ayham, or Tanūkh, or Lakhm{c('The searches of <i>al-Uns al-jalīl</i> as in the note before; the four other names rest on the same searches, an earlier report. That he was better placed than anyone to say so is our reading.')}.</p>
+<p>On the other side, <i>al-Uns al-jalīl</i> is a history of two holy places with a village list on the
 side. It is not a census and not a register of tribes. The same book has no Ramallah in it either, at
 a time when the registers prove there were households on the hill. <b>An argument from its silence
-proves less than it seems to.</b></p>
+proves less than it seems to.</b>{c('For the missing Ramallah, the note on Mujīr al-Dīn in “The name appears in 1186”; for the households, Ḥammūdeh (2014), printed pp. 41–42.')}</p>
 <p>So we set both pages side by side. The Mamluk government’s records say Ghassān is a living people,
 at al-Balqāʾ and the Yarmūk and Ḥimṣ, in about 1300. The qāḍī of Jerusalem, two centuries later and
-thirteen kilometres away, says nothing of them as a living people.</p>
-<p>Both are true. Neither cancels the other. A family history that gave only the first would be
-poorer than one that gives the second beside it.</p>"""),
+fourteen kilometres away, says nothing of them as a living people. Both are true. Neither cancels the other. A family history that gave only the first would be
+poorer than one that gives the second beside it{c('Our reading. The fourteen kilometres are the distance from Ramallah to Jerusalem measured in chapter 3.')}.</p>"""),
 
 ent('828 / 1424', 'attested', False,
     'The tradition’s own word: <span class="ar">نسب القطع</span>',
- f'''<b>Arab genealogists did not pretend a chain was unbroken when it was not.</b> They had a term for
+ f'''Arab genealogists did not pretend a chain was unbroken when it was not. They had a term for
 it, and Ibn ʿInaba defines it in his chapter on the words of the trade: “when there is a group in some
 region of whom no report has come, and of whom the genealogists know no trace, they say —
 <span class="ar">هم في نسب القطع</span> — their lineage is cut off from connection, <i>even if they
@@ -1922,9 +1867,8 @@ record in just this way: “they are in <i>nasab al-qaṭʿ</i>; <span class="ar
 remoteness from us and our not being informed of their circumstances”{c('<span class="ar">عمدة الطالب</span>, p. 161: <span class="ar">وبنو إدريس كثيرون وهم في نسب القطع يحتاج من يعتزى إليهم إلى زيادة وضوح في حجته لبعدهم عنا وعدم وقوفنا على أحوالهم</span>. <b>Said of the Idrīsids specifically, not as a general maxim</b> — but the reasoning is general, and it is the reasoning this book has been applying without knowing there was a name for it.')}.</p>
 <p>This sentence is not a modern doubter holding an old claim to a foreign
 standard. It is the old standard itself, in the old words, set out by a working genealogist of
-the generations just before Rāshid. <b>Where the record is cut, the person making the claim has more to prove.</b></p>
-<p>Throughout our story we have raised that burden and met what can be met. It turns out we were
-following a rule that already existed.</p>
+the generations just before Rāshid. <b>Where the record is cut, the person making the claim has more to prove.</b> Throughout our story we have raised that burden and met what can be met. It turns out we were
+following a rule that already existed{c('Our reading of <span class="ar">عمدة الطالب</span>, p. 161, as in the note before.')}.</p>
 <p>And the greatest of the Arab historians names our people in the very next paragraph. Ibn Khaldūn
 argues that pure lineage survives only among Arabs who stayed in the desert. He lists those who did
 not: “the Lakhm, the Judhām, <span class="ar">وغسّان</span>, the Ṭayy, the Quḍāʿa and the
@@ -1934,20 +1878,19 @@ houses”{c('Ibn Khaldūn, <span class="ar">المقدمة</span>, Book Two, cha
 <p>So the two greatest authorities of the generations just before Rāshid both say, in their own words, that a
 claim like ours is hard to prove. They also say that <b>Ghassān is one of the lines where it is
 hardest</b>. <i>Our family’s tradition does not fall short of a modern standard. It falls short of a
-fourteenth-century one, and it is open about that.</i></p>"""),
+fourteenth-century one, and it is open about that.</i>{c('Our reading of Ibn ʿInaba and Ibn Khaldūn, as quoted in the notes before.')}</p>"""),
 
 ent('the neighbours’ word for us', 'attested', False,
     'What the other archive calls them',
- f'''<b>A second body of writing ought to have our people in it, and it is in Syriac</b>, the language of
+ f'''A second body of writing ought to have our people in it, and it is in Syriac, the language of
 the eastern churches. Six Syriac chronicles were searched for our family’s history, and <b>Ghassān
 appears in none of them</b>. But the chronicles are not silent about Arab Christians. After the Islamic
 conquest they name living Arab Christian peoples, in the same country. There are the
 <b>Tanūkhāyē</b>, five thousand of whom were forced to give up their faith at Aleppo in 778–9; the
 chronicle names the martyr Layth among them. There are the Tuʿāyē, and the ʿĀqōlāyē. They appear at
-Aleppo and Boṣrā, the very ground the Jafnids held.''',
+Aleppo and Boṣrā, the very ground the Jafnids held{c('That the caliph al-Mahdī “forced the men of the Tanukaye around Aleppo, who were all Christian, to become Muslims,” in the Seleucid year 1090, AD 778–9: Bar Hebraeus, <i>Chronography</i>, p. 117, as given by the Prosopography of the Byzantine Empire, pbe.kcl.ac.uk, entry “al-Mahdi 1,” read 29 November 2026. The number five thousand, the martyr Layth, the Tuʿāyē and the ʿĀqōlāyē, and the search of six chronicles rest on an earlier report; we have not found them in a text read for this edition.')}.''',
  f"""
-<p>This part asks why the name “Ghassanid” may be nobody’s word but ours.</p>
-<p><b>The Syriac writers had words for these people, and the words were not ours.</b> They say
+<p>This part asks why the name “Ghassanid” may be nobody’s word but ours. The Syriac writers had words for these people, and the words were not ours. They say
 <span class="ar">ܛܝܝܐ</span> <i>Ṭayyāyē</i>, “Arabs”. When they mean a ruling family, they build its
 name on the ruler’s name: <i>Bēth Ḥārith</i>, the house of al-Ḥārith, and <i>Bēth Mundhir</i>, the
 house of al-Mundhir{c('Robert G. Hoyland, “Insider and Outsider Sources: Historiographical Reflections on Late Antique Arabia,” in J. H. F. Dijkstra &amp; G. Fisher (eds), <i>Inside and Out: Interactions between Rome and the Peoples on the Arabian and Egyptian Frontiers in Late Antiquity</i> (Leuven: Peeters, 2014), p. 269; and Greg Fisher &amp; Philip Wood, “Writing the History of the ‘Persian Arabs’,” <i>Iranian Studies</i> 49:2 (2016), 247–90, at 250. <b>Neither states that a form</b> Bēth Ghassān <b>never occurs</b>, and this book will not claim a universal negative it has not proved; what is established is that the form is unattested in the corpus these scholars survey.')}.
@@ -1960,9 +1903,8 @@ either ‘Ghassanid’ or ‘Jafnid’”</b>{c('Fergus Millar, “Rome’s ‘A
 <p>The state these people served, in all four of its written languages,
 never once called them by the name their descendants now carry. “Ghassanid” comes from the Arabic
 family-tree tradition. Later writers, and then modern ones, laid it back over a frontier power of
-Roman times.</p>
-<p>That does not make the Jafnids imaginary. They are in Procopius, in the inscriptions and in the
-ruins at Ruṣāfa. <b>It makes the <i>name</i> a reconstruction.</b></p>
+Roman times. That does not make the Jafnids imaginary. They are in Procopius, in the inscriptions and in the
+ruins at Ruṣāfa. <b>It makes the <i>name</i> a reconstruction.</b>{c('Our reading, from Millar (2010) and Hoyland (2014) as in the notes before. Procopius, the inscriptions and Ruṣāfa are cited in chapter 4.')}</p>
 {FIX('“Chabot supplies ‘Ghassanide’ in a nineteenth-century footnote to a text that says <i>Ṭayyāyē</i>” — offered as a worked example of an editor becoming a source.',
  '<b>Withdrawn. The footnote is not there.</b> Chabot’s French translation of Michael the Syrian was searched in full: <b>“Ghassan” and its derivatives occur zero times across all three translated volumes, against 593 occurrences of <i>Taiyayé</i>.</b>',
  'Text and footnotes sit in the same searchable stream, and the vocabulary is plainly being read, so a repeated editorial gloss would have surfaced. <b>The general point survives on Millar, Hoyland and Fisher–Wood; the specific anecdote does not, and is removed rather than softened.</b> <i>The Chronicle of 1234, also edited by Chabot, has not been checked and is where anyone wanting the instance should look.</i>')}
@@ -1976,14 +1918,14 @@ al-Qasṭal in the Balqāʾ. Only one thread, which runs from Anatolia to the Ci
 Ibn Khaldūn alone, and Shahîd says so himself{c('Irfan Shahîd, <i>Byzantium and the Arabs in the Sixth Century</i> I.2 (Dumbarton Oaks, 1995), p. 893, on John “de Djaulan” (684) and Ḥabīb, “évêque de la région de Djaulan” (after 793), from Michael the Syrian; II.1 (2002), p. 188 (Jarīr and Kuthayyir on Dayr al-Qasṭal), p. 347 (al-Yaʿqūbī on Ghassān at ʿArandal) and p. 354 (Ibn Khaldūn alone for the Anatolian line); II.2 (2010), p. 108 n. 144 (al-Balādhurī on Yazīd’s Ghassanid wife). The whole set is open access from Dumbarton Oaks. '+D('1995_Shahid_Byzantium_and_the_Arabs_6th_Century_v1p2.pdf')+', '+D('2002_Shahid_Byzantium_and_the_Arabs_6th_Century_v2p1.pdf')+'.')}.</p>
 <p>Two cautions keep this honest. Shahîd presents the bishopric as a presumption, partly from the Arabic
 names of its bishops. And it is in the Golan, far north of Moab. <b>It shows that some Ghassanids stayed
-Christian after the conquest. It does not show that any of them were at Karak.</b></p>
+Christian after the conquest. It does not show that any of them were at Karak.</b>{c('Shahîd, BASIC I.2, p. 893, as in the note before, for the bishopric and the Arabic names of its bishops. This rests on an earlier report. The second caution and the conclusion are ours.')}</p>
 {FIX('“We have not been able to obtain his volumes … We cannot say whether his case rests entirely on Arabic literature of the eleventh to fourteenth centuries.”',
  '<b>The volumes are held and read.</b> His case for Ghassanid survival rests on Syriac church records of 684 and 793, on ninth-century Arabic writers and on Umayyad verse. Only the thread from Anatolia to the Mamluks depends on Ibn Khaldūn alone.',
  'Shahîd, BASIC I.2, p. 893; II.1, pp. 188, 347 and 354; II.2, p. 108 n. 144, read from the volumes themselves in November 2026. An earlier edition of this book claimed the opposite, then withdrew it as unchecked; now it is checked, and it was wrong.')}"""),
 
 ent('the name, tested', 'none', False,
     'Six searches and what they prove',
- 'We searched for our family’s name, our town’s name and our neighbours’ names in al-Maktaba al-Shāmila, a large digital library of early Arabic writing. <b>We give the results with their controls</b>, test searches for words that must appear. Without a control, a search shows nothing.',
+ 'We searched for our family’s name, our town’s name and our neighbours’ names in al-Maktaba al-Shāmila, a large digital library of early Arabic writing. <b>We give the results with their controls</b>, test searches for words that must appear. Without a control, a search shows nothing' + c('Our searches of al-Maktaba al-Shāmila, run for this project; the counts are in the table below. This rests on an earlier report; the searches were not rerun for this edition.') + '.',
  f"""
 {NUMTABLE('AGAINST AL-MAKTABA AL-SHĀMILA',
  ['term', 'hits', 'what it means'],
@@ -1994,17 +1936,16 @@ ent('the name, tested', 'none', False,
   ['<span class="ar">دير غسانة</span>', '<b>0</b>', 'confirmed twice, independently'],
   ['<span class="ar">رام الله</span>', '<b>none pre-modern</b>', 'no attestation of the town in the corpus at all']],
  '<b>Read the controls first.</b> Ḥalḥūl and Nūbā return freely, so the corpus does contain Palestinian villages and the search finds them. <i>Then read Dayr Ghassāna: zero — for a large, real, continuously inhabited throne-village.</i> <b>That single line is the proof that these zeroes are a property of the library, not of the country.</b> Shāmila is a corpus of law, ḥadīth, literature and chronicle. It is not a gazetteer and not a tax register, and a Christian hamlet in the Jerusalem hills is exactly what it would never contain.')}
-<p><b>So the three zeroes tell us about the library, not about our family.</b>
+<p>So the three zeroes tell us about the library, not about our family.
 Missing from it means missing from one kind of writing, the kind that was never going to record
 families like ours. <i>To read these blanks as evidence against our family would be to mistake the
-shape of a library for the shape of the past.</i></p>
-<p><b>The first line is different, and it does matter.</b> The word <span class="ar">الحدادين</span>,
+shape of a library for the shape of the past.</i>{c('Our reading of the table above.')}</p>
+<p>The first line is different, and it does matter. The word <span class="ar">الحدادين</span>,
 Ḥaddādīn, appears five hundred and fifty-three times. In almost all of them it does the same job: it
-means the men who work iron, the smiths.</p>
-<p>So any argument that finds “Ḥaddādīn” in an early Arabic text and reads it as our family is
+means the men who work iron, the smiths. So any argument that finds “Ḥaddādīn” in an early Arabic text and reads it as our family is
 reading the name of a trade. The register of 1553–54 calls the group the Kasābra. Together these
 support what the next entry shows: <b>the family name is late</b>, and we
-will not claim it any earlier than we can show it.</p>"""),
+will not claim it any earlier than we can show it{c('Our count, in the table above. The Kasābra of 1553–54: Ḥammūdeh (2014), printed pp. 44–45.')}.</p>"""),
 
 ent('the clock', 'none', False,
     'The generation length nobody measured',
@@ -2016,7 +1957,7 @@ French Canadians, Icelanders, north Greenland Inuit, the English, and the family
 Confucius{c('The ISOGG wiki’s “Generation length” survey, which is the field’s working list: Tremblay &amp; Vézina (2000) on French Canadians, 34.5 years in the male line; Helgason et al. (2003), Iceland, 31.9; Matsumura &amp; Forster (2008), north Greenland Inuit, 32; King &amp; Jobling (2009), England, 35; the Confucius pedigree, China, 32; and a set of British surname projects. <b>No Arab, Levantine or Middle Eastern population appears anywhere on it.</b> <i>The honest claim is that the standard compendium contains no Middle Eastern population — not that no such study exists anywhere on earth.</i>')}.''',
  f"""
 <p>The studies of this region’s genes do something else: they assume a figure, and say so. The
-figures they assume are at or below the bottom of the range we have been using.</p>
+figures they assume are at or below the bottom of the range we have been using{c('The four studies in the table below, with the interval each assumes. This rests on an earlier report; the papers were not reopened for this note.')}.</p>
 {NUMTABLE('WHAT THE LITERATURE ASSUMES, AND WHAT IT IS ASSUMING IT FOR',
  ['study', 'interval', 'but note'],
  [['Haber et al., <i>PLoS Genetics</i> 9:2 (2013) — the Levant, Palestinians included', '<b>25 years</b>', '<b>autosomal.</b> The 25 calibrates admixture-decay dating, not a male line'],
@@ -2024,12 +1965,11 @@ figures they assume are at or below the bottom of the range we have been using.<
   ['Haber et al., <i>AJHG</i> 101:2 (2017), with Zalloua — Canaanite and present-day Lebanese', '<b>28 years</b>', 'the closest thing to a regional working figure'],
   ['Zhivotovsky et al., <i>AJHG</i> 74 (2004) — the Y-STR clock itself', '<b>—</b>', '<b>the rate is defined per twenty-five <i>years</i>, not per generation</b>, and the paper offers a per-year conversion. <i>Any date taken from this clock and reported as a number of generations has had an interval smuggled into it.</i>']],
  'Calibrated, in Zhivotovsky’s case, on Maori, Cook Islanders and Bulgarian Roma. <b>Not one of these four studies measured a Middle Eastern father-to-son interval, because none of them set out to.</b>')}
-<p><b>So the result is a range.</b> Nine hundred and thirty-one years across the gap gives
+<p>So the result is a range. Nine hundred and thirty-one years across the gap gives
 twenty-seven generations at thirty-five years each, thirty-one at thirty, thirty-three at
-twenty-eight, and thirty-seven at twenty-five.</p>
-<p>The whole line from Adam to Rāshid is therefore between sixty-two and seventy-two generations. We
+twenty-eight, and thirty-seven at twenty-five. The whole line from Adam to Rāshid is therefore between sixty-two and seventy-two generations. We
 use sixty-six because that is what thirty years gives. <i>Sixty-six is a choice inside a range, not a
-fact, and every family ladder in our history should be read that way.</i></p>
+fact, and every family ladder in our history should be read that way.</i>{c('Our arithmetic: 931 years at 35, 30, 28 and 25 years a generation; with the thirty-four generations to al-Ḥārith and Rāshid himself, the line runs from 62 to 72.')}</p>
 <div class="fix"><div class="fixhead">And the evidence this family has been told to go and buy</div>
 <div style="font-size:.95rem;line-height:1.65;color:#46423B">
 <p style="max-width:none"><b>A Y-chromosome subclade called <span style="white-space:nowrap">J-Z640</span> circulates as
@@ -2037,18 +1977,18 @@ fact, and every family ladder in our history should be read that way.</i></p>
 little-known journal. It rests on <b>one hundred and forty-five samples, of which eight are
 academic</b>. The rest are customers of two commercial testing firms, whose tribal affiliation is
 <b>self-reported</b>{c('M. Waas, D. Yacobi, L. Kull, V. Urasin, G. Magoon, W. Penninx, A. Brown &amp; I. Nogueiro, “Haplogroup J-Z640 — Genetic Insight into the Levantine Bronze Age,” <i>Journal of Phylogenetics &amp; Evolutionary Biology</i> 7:1 (2019), 1000209. First author at the Department of Jewish History, University of Haifa; a co-author is of YFull.com, <b>whose tree then supplies the date the paper is checked against</b> — not misconduct, but not independence either. <b>On the publisher, a precise statement rather than a loose one:</b> OMICS International is on Beall’s list of predatory publishers and was fined by the US Federal Trade Commission; this title is a former OMICS journal now under Hilaris Publishing SRL. <i>This book does not assert that the present publisher is itself listed.</i>')}.</p>
-<p style="max-width:none"><b>And the dating rules it out.</b> YFull’s own tree puts the
+<p style="max-width:none">And the dating rules it out. YFull’s own tree puts the
 formation of J-Z640 and its most recent common ancestor at <b>4,600 years before the present</b>, with
 a confidence interval of 5,000 to 4,100{c('YFull YTree v14.05.00, J-Z640: formed 4600 ybp, TMRCA 4600 ybp, 95% CI 5000–4100. The paper’s own independent estimate is a TMRCA of 4,100 ybp with a range of 4,900–3,300.')}. <b>That is the Bronze Age.</b> It is
 two thousand years before any Arab tribal genealogy existed to belong to, and some three
 thousand before the Jafnids. The paper’s own title says as much: it is a paper about <i>Levantine
 Bronze Age</i> ancestry. <i>A marker whose carriers go back to one ancestor twenty centuries before a
 people exists cannot be that people’s marker.</i></p>
-<p style="max-width:none"><b>And one point of simple fairness to the authors: the paper never says
-“Ghassān.”</b> The word does not appear in it, and its own tribal claim — about al-Azd — is expressly
+<p style="max-width:none">And one point of simple fairness to the authors: the paper never says
+“Ghassān.” The word does not appear in it, and its own tribal claim — about al-Azd — is expressly
 hedged as neither confirmable nor disprovable. <b>The Ghassanid framing comes from the project pages
 of a commercial testing service, not from the study.</b> <i>The claim and the paper it is attributed
-to are two different objects, and we keep them apart.</i></p></div></div>
+to are two different objects, and we keep them apart.</i>{c('Waas et al. (2019), as cited above. That the Ghassanid framing comes from a testing firm’s project pages rests on an earlier report.')}</p></div></div>
 <p>Under all of this lies a deeper problem, and it is not about our family. <i>No published study of
 ancestry has ever sampled Palestinian Christians as a group of their own.</i>{c('The landmark Y-chromosome study of the population, Nebel et al., “High-resolution Y chromosome haplotypes of Israeli and Palestinian Arabs…,” <i>Human Genetics</i> 107:6 (2000), 630–41 — Hebrew University and Hadassah — is explicit in its own abstract that its 143 subjects are <b>Muslim</b> Arabs. Haber et al. (2013) resolves Lebanese Christians, Muslims and Druze into separate clusters and runs its admixture analysis on each — and then treats Palestinians as a single undifferentiated bloc, lumped with “other Muslim populations as distant as Morocco and Yemen.” <b>Christian Arabs do appear in the Israeli medical-genetics literature as a founder population for disease-allele studies</b> — a recurrent BRCA2 duplication, consanguinity surveys — but that is disease genetics, not ancestry. <i>The only Christian-Palestinian Y-DNA datasets in existence are unpublished citizen-science projects.</i>')} <b>The question
 our family would be asking is one the field has never been set up to answer.</b></p>
@@ -2056,37 +1996,34 @@ our family would be asking is one the field has never been set up to answer.</b>
 Immunology</i> deleted a paper it had already published on the origins of the Palestinians. It
 removed it from its own archive and asked libraries to tear the pages out{c('A. Arnaiz-Villena et al., “The origin of Palestinians and their genetic relatedness with other Mediterranean populations,” <i>Human Immunology</i> 62:9 (2001), 889–900 — withdrawn after publication. Reported in <i>Nature</i> 414 (22 November 2001), “Genetics paper erased from journal over political content”; the editor cited political comment in the text. <b>A rebuttal in <i>Nature</i> 415 (2002), 115, argued the paper was also scientifically weak, and this book prints that alongside rather than presenting the episode as purely political.</b>')}.</p>
 <p>Whatever we make of that, it is why a Palestinian family should come to this field with open
-eyes. It is also why <b>we have built our case on registers, deeds and parish books instead</b>.</p>
-<p>Our advice is narrow. Testing the Y-chromosome, which passes from father to
+eyes. It is also why <b>we have built our case on registers, deeds and parish books instead</b>. Our advice is narrow. Testing the Y-chromosome, which passes from father to
 son, would still be the only truly new evidence our history could gain. <i>But it would be worth doing
 to build a body of data that does not yet exist, not to confirm a marker that does not mean what it
-is said to mean.</i></p>"""),
+is said to mean.</i>{c('Our reading and our advice, from the studies cited in this entry.')}</p>"""),
 
 ent('the shape of the hole', 'documents', False, 'The gap is not our family’s failure',
- 'One more thing must be said about the nine hundred years, and it changes what they mean. <b>Our family is recorded right down to the floor of the archive.</b> The registers and court papers that name our people, the Kasābra households whom Ḥammūdeh takes to be Rāshid’s grandchildren, in 1553–54, 1561, 1562, 1565 and 1596, are the <i>first generation of records in which a family of this kind could appear at all</i>, anywhere in Palestine.',
+ 'One more thing must be said about the nine hundred years, and it changes what they mean. <b>Our family is recorded right down to the floor of the archive.</b> The registers and court papers that name our people, the Kasābra households whom Ḥammūdeh takes to be Rāshid’s grandchildren, in 1553–54, 1561, 1562, 1565 and 1596, are the <i>first generation of records in which a family of this kind could appear at all</i>, anywhere in Palestine' + c('Ḥammūdeh (2014), printed pp. 44–45 for 1553–54, pp. 47–48 for 1561, p. 46 for 1562 and p. 48 for 1596; the court record of 1565 is sijill 48, as cited in “The name appears in 1186.” He concludes, printed pp. 48–49, that the group from Bayt Jālā “are the grandchildren of Rashid and not his sons.” That these are the first records in which such a family could appear is our reading.') + '.',
  f"""
-<p><b>Think about what would have to exist to fill the gap.</b> Ordinary village families in Bilād
+<p>Think about what would have to exist to fill the gap. Ordinary village families in Bilād
 al-Shām, the lands of greater Syria, have no recorded descent before the sixteenth century. The
 families that do are not ordinary. They are noble houses with waqf deeds, the papers of religious
 endowments. They are church families with the patriarchs’ archives, or monks with notes written into
 their manuscripts, or the Jewish merchants of the Cairo Genizah, a store of old papers in a Cairo
-synagogue.</p>
+synagogue{c('Our reading. Burhān al-Dīn’s papers, the fifth kind, are cited in the note that follows.')}.</p>
 <p>There is now a fifth kind, and it is the closest comparison we have. It is the Jerusalem household
 of <b>Burhān al-Dīn</b>, a scholar of middling rank in the 1390s. His books and papers survived in the
 store of documents at the Ḥaram al-Sharīf, and they can be pieced back together almost item by item:
-a library, a list of his estate, a family.</p>
-<p><i>He lived a morning’s walk from our ridge, in the very century our own line is silent.</i> What
+a library, a list of his estate, a family. <i>He lived a morning’s walk from our ridge, in the very century our own line is silent.</i> What
 separates his family from ours is not distance, class or reading and writing. It is that somebody
 put his papers in a mosque, and somebody else never threw them away{c('Said Aljoumani &amp; Konrad Hirschler, <i>Owning Books and Preserving Documents in Medieval Jerusalem: The Library of Burhān al-Dīn</i>, Edinburgh Studies in Classical Islamic History and Culture (Edinburgh University Press, 2023) — open access. Same corpus, and largely the same team, as the 2024 study of the Ḥaram documents already cited in this book. '+D('2023_Aljoumani_Hirschler_Owning_Books_Medieval_Jerusalem_EUP.pdf')+'.')}.</p>
 <p>For a Christian farming family on a hill ridge, the earliest records we can hope for are the
-Ottoman tax surveys. <b>Our family is in them within a generation of the first.</b></p>
-<p><i>So the true sentence is not “our line goes dark for nine hundred years.” It is this: the
+Ottoman tax surveys. <b>Our family is in them within a generation of the first.</b> <i>So the true sentence is not “our line goes dark for nine hundred years.” It is this: the
 writing that could have carried our line does not begin until 1525, and we are in it by
-1553.</i> <b>The gap is not a gap in our family’s history. It is the depth of the archive.</b></p>[[C29]]
+1553.</i> <b>The gap is not a gap in our family’s history. It is the depth of the archive.</b>{c('Ḥammūdeh (2014), printed p. 41, for the first register, of 1525, and pp. 44–45 for 1553–54. The summing up is ours.')}</p>[[C29]]
 <div class="fix"><div class="fixhead">And the hardest thing the record says about the name</div>
 <div style="font-size:.95rem;line-height:1.65;color:#46423B">
-<p style="max-width:none"><b>The earliest document that records this community does not call it
-al-Ḥaddādīn.</b> The register of 1553–54 that finds the group at Bayt Jālā calls them the
+<p style="max-width:none">The earliest document that records this community does not call it
+al-Ḥaddādīn. The register of 1553–54 that finds the group at Bayt Jālā calls them the
 <b>Kasābra</b>, and lists thirty-six heads of household by first name and father’s name only. <b>No
 occurrence of <span class="ar">الحدادين</span> as a family or clan name anywhere in Bilād al-Shām
 has been found before the nineteenth century</b>{c('The 1553–54 register of Bayt Jālā names the group <span class="ar">الكسابرة</span> and lists 36 Christian heads of household by given name and patronymic — Ḥammūdeh (2014), 44–45. On the wider search: no pre-1800 occurrence of <span class="ar">الحدادين</span> as a Levantine Christian family name has been established. The earliest documented naming of a Ḥaddādīn clan at Karak reachable in this project is Latin Patriarchate material of the 1870s–80s; the earliest scholarly records are Dissard (1905) and Jaussen (1908), then Peake (1934). Earlier than all of these, Seetzen met Greek Christians from Karak at Ḥumaymāt on 24 March 1806 who “call themselves Ḥaddādīn” (Seetzen 1854, vol. I, p. 411). <b>Corpora still unsearched, and named here so the negative can be tested:</b> the Jerusalem sharīʿa <i>sijillāt</i> from 1529 onward beyond register 48; <b>the unpublished folios of the ʿAjlūn <i>mufaṣṣal</i> behind Hütteroth and Abdulfattah’s summary lines</b>; the Ḥaram al-Sharīf corpus; Franciscan and Greek Orthodox parish registers; and Christian Arabic manuscript colophons at Sinai, Jerusalem, Balamand and Dayr al-Mukhalliṣ. <i>A caution: <span class="ar">الحدادين</span> is not a unique name — there is an unrelated group among the Banū Asad in Iraq — so any hit must be shown to be Levantine and Christian before it counts.</i>')}.</p>
@@ -2095,17 +2032,15 @@ family names of this kind — <span class="ar">الحدّاد</span>, the smith 
 inherited surnames late, and a register that lists men by father’s name is not a register that would
 record a clan name even if one existed. <b>But we will not print “the family name, in a tax
 register, in the sixteenth century”, because the sixteenth-century register uses a different
-name.</b></p></div></div>
+name.</b>{c('Our reading, from the register as in the note before.')}</p></div></div>
 <p>One more caution comes from our family’s own Arabic books. Two clan histories exist in Arabic that
 we do not yet hold: <span class="ar">عشائر الحدادين حتى عام ١٩٩١م</span>, and a later
 <span class="ar">عشائر الحدادين</span> launched in Amman. The first <b>rejects the blacksmith
 meaning of the name</b>. It offers two other origins: <span class="ar">تحديد</span>, the marking
-out of the clan’s land in the Shawbak–Karak country, and the Yemeni port of al-Ḥudayda{c('<span class="ar">خلف خليل حدادين ومنير جريس حدادين وعواد جريس حدادين، عشائر الحدادين حتى عام ١٩٩١م</span>, as reported in <span class="ar">الرأي</span>, 27 November 2007. The book is said to reject the blacksmith derivation and to offer <span class="ar">تحديد</span> — the demarcation of the clan’s land at Shawbak and Karak — and descent from the Yemeni port of al-Ḥudayda. The same article records a Karak tradition of <b>two brothers, Ṣabra and Rāshid</b>, which does not appear in the Ramallah tradition and is worth chasing. <i>This project has not obtained either book; both should be acquired.</i> <b>The full citation of the first is in Géraldine Chatelard’s thesis on the Christians of Mādabā</b>: Kh. Ḥaddādīn, M. Ḥaddādīn and ʿO. Ḥaddādīn, <i>ʿAshāʾir al-Ḥaddādīn ḥattā ʿām 1991</i> (Amman: privately printed, 1991). Chatelard says it traces the clan’s origin “to Yemen, via the Ghassanids,” and Zahran (2006) cites its p. 854, so it is a long book. '+D('2000_Chatelard_Briser_la_mosaique_Chretiens_de_Madaba_1870-1997_these.pdf')+', bibliography and PDF p. 236.')}.</p>
-<p><i>The first is a strained reading of the word, but at least it puts the name on the plateau. The
+out of the clan’s land in the Shawbak–Karak country, and the Yemeni port of al-Ḥudayda{c('<span class="ar">خلف خليل حدادين ومنير جريس حدادين وعواد جريس حدادين، عشائر الحدادين حتى عام ١٩٩١م</span>, as reported in <span class="ar">الرأي</span>, 27 November 2007. The book is said to reject the blacksmith derivation and to offer <span class="ar">تحديد</span> — the demarcation of the clan’s land at Shawbak and Karak — and descent from the Yemeni port of al-Ḥudayda. The same article records a Karak tradition of <b>two brothers, Ṣabra and Rāshid</b>, which does not appear in the Ramallah tradition and is worth chasing. <i>This project has not obtained either book; both should be acquired.</i> <b>The full citation of the first is in Géraldine Chatelard’s thesis on the Christians of Mādabā</b>: Kh. Ḥaddādīn, M. Ḥaddādīn and ʿO. Ḥaddādīn, <i>ʿAshāʾir al-Ḥaddādīn ḥattā ʿām 1991</i> (Amman: privately printed, 1991). Chatelard says it traces the clan’s origin “to Yemen, via the Ghassanids,” and Zahran (2006) cites its p. 854, so it is a long book. '+D('2000_Chatelard_Briser_la_mosaique_Chretiens_de_Madaba_1870-1997_these.pdf')+', bibliography and PDF p. 236.')}. <i>The first is a strained reading of the word, but at least it puts the name on the plateau. The
 second cannot carry a sixth-century origin.</i></p>
-<p>Al-Ḥudayda did exist before the Ottomans reached Yemen. The Yemeni chronicler <b>Ibn al-Dayba’</b> (d. 944/1537) has a lord of al-Ḥudayda in <b>Shawwāl 859 / September 1455</b>, and in <b>868/1464</b> its lord, its qāḍī and its resident ascetic ride out together to meet the Ṭāhirid sultan. But it was a small place: it had no strategic importance when the Mamluks raided it in 1516, stayed second to Mocha for two more centuries, and rose only in the nineteenth. <b>And the name does not fit anyway: a man from al-Ḥudayda is a Ḥudaydī, not a Ḥaddād.</b>{c('Ibn al-Dayba’, <span class="ar">قرة العيون بأخبار اليمن الميمون</span>, ed. Muḥammad b. ʿAlī al-Akwaʿ, pp. 407 and 413; the second notice reads <span class="ar">فتوجه إليه صاحب الحديدة وقاضيها وزاهدها الشيخ إدريس الجبرتي</span>, with a plural verb for three separate men. Al-Akwaʿ’s note on the 1455 passage calls the place a cluster of huts of reed, straw and brushwood. <i>EI</i>² III, 539, gives the same 859/1454–5 notice as the town’s first appearance, citing al-Dayba’ and Abū Makhrama, and says al-Ḥudayda “had not yet any strategic importance” in 1516.')}</p>
-<p> Our family’s own historians disagree with each other about where its name comes from,
-and that disagreement belongs in our history.</p>
+<p>Al-Ḥudayda did exist before the Ottomans reached Yemen. The Yemeni chronicler <b>Ibn al-Dayba’</b> (d. 944/1537) has a lord of al-Ḥudayda in <b>Shawwāl 859 / September 1455</b>, and in <b>868/1464</b> its lord, its qāḍī and its resident ascetic ride out together to meet the Ṭāhirid sultan. But it was a small place: it had no strategic importance when the Mamluks raided it in 1516, stayed second to Mocha for two more centuries, and rose only in the nineteenth. <b>And the name does not fit anyway: a man from al-Ḥudayda is a Ḥudaydī, not a Ḥaddād.</b>{c('Ibn al-Dayba’, <span class="ar">قرة العيون بأخبار اليمن الميمون</span>, ed. Muḥammad b. ʿAlī al-Akwaʿ, pp. 407 and 413; the second notice reads <span class="ar">فتوجه إليه صاحب الحديدة وقاضيها وزاهدها الشيخ إدريس الجبرتي</span>, with a plural verb for three separate men. Al-Akwaʿ’s note on the 1455 passage calls the place a cluster of huts of reed, straw and brushwood. <i>EI</i>² III, 539, gives the same 859/1454–5 notice as the town’s first appearance, citing al-Dayba’ and Abū Makhrama, and says al-Ḥudayda “had not yet any strategic importance” in 1516.')} Our family’s own historians disagree with each other about where its name comes from,
+and that disagreement belongs in our history{c('Our reading, from the two clan histories and Ibn al-Dayba’ as in the notes before.')}.</p>
 <p><b>What we still don’t know.</b> The Syriac Chronicle of 1234 has been read only in its English
 parts, where the word Ghassān does not occur; its Syriac text has still to be searched. We do not yet hold the two Arabic histories of
 the Ḥaddādīn clans: the first, <i>ʿAshāʾir al-Ḥaddādīn ḥattā ʿām 1991</i>, we know only through the scholars who cite it. No published ancestry study has ever sampled Palestinian Christians as a group,
