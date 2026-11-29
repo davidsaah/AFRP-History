@@ -27,7 +27,7 @@ CAD = 'Joseph Jiryes Cadora, <i>Remembering Ramallah</i> (2023), from his 1954 h
 HAT = '<i>Hāthihi Rām Allāh</i>'
 READ = 'read on the page, 29 November 2026'
 OCR = 'read in the OCR text of our copy, 29 November 2026'
-CLAN = 'This rests on the clan thread’s check of the issue; we could not re-read it here'
+CLAN = 'As read for the AFRP family research (2026); not yet re-checked against the printed issue'
 
 
 def apply(g):
