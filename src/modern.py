@@ -62,7 +62,10 @@ CONTEXT_BOXES = [
     ('Magna Mahumeria', None, 'Crusaders and Mamluks, 1099–1516',
      'European armies, the Crusaders, took Jerusalem in 1099 and ruled much of the country for less than a century. Saladin won it back in 1187. From 1260 the Mamluks, soldier-sultans based in Cairo, ruled Palestine for over 250 years.',
      'The Crusaders built a town for European settlers at al-Bīra. Our hill was farmland given to a religious endowment; the Mamluk sultan Qalāwūn’s deed of 1279–80 already names Rām Allāh.',
-     'Rulers came and went; the people of these hills stayed and farmed. The Crusaders were the one group that came and truly left.'),
+     'Rulers came and went; the people of these hills stayed and farmed. The Crusaders were the one group that came and truly left.',
+     ('Nur Masalha, <i>Palestine: A Four Thousand Year History</i> (2018), file p. 13: “the Crusader invasion of Palestine in 1099, and the creation of the first Crusader Latin Kingdom of Jerusalem (1099‒1187)”; file p. 118: “the destruction of the first Latin Kingdom by Salah al-Din (Saladin) in 1187”; file p. 190: “the Ayyubid (1187‒1260), Mamluk (1260‒1517) and Ottoman (1517‒1917) eras.” From 1099 to 1187 is our count.',
+      'Denys Pringle, <i>The Churches of the Crusader Kingdom of Jerusalem</i>, I (1993), p. 161: the “‘new town’, which the canons of the Holy Sepulchre established at al-Bira.” Ḥammūdeh, <i>Jerusalem Quarterly</i> 59 (2014), p. 40: Ramallah “is registered among the villages and farms designated waqf of the Mamluk sultan Qalawun,” a designation that “goes back to 678 AH (1279–1280 CE).”',
+      'Our reading.')),
     ('The registers begin', None, 'The Ottomans, 1516–1917',
      'The Ottoman Turks took Palestine from the Mamluks in 1516–17 and ruled it for four centuries from Istanbul. It was a distant empire that mostly wanted taxes and, later, soldiers.',
      'The Ottomans reached Ramallah through their tax registers, not their armies. Our families came up by way of Bayt Jālā and appear by name in 1562–63. The worst violence was local: the Qays–Yaman feuds, and the Egyptian occupation of 1831–40, which crushed the peasants’ revolt of 1834.',
@@ -71,29 +74,47 @@ CONTEXT_BOXES = [
       'Shaheen (2005), p. 21, for the censuses, and Ḥammūdeh (2014), pp. 45–48, for the names of 1562 and the court record of 1561. The feuds and the revolt of 1834 are told, with their sources, in chapter 9; the years of the Egyptian occupation, 1831–40, rest on an earlier report.',
       'Our count, from the register of 1562–63 to today.')),
     ('The war, the locusts', None, 'The First World War, 1914–1918',
-     'The Ottomans joined Germany’s side. Britain invaded Palestine from Egypt. In 1917 Britain promised a “national home for the Jewish people” in Palestine, the Balfour Declaration, without asking the people who lived there.',
-     'Men were drafted or hid in the wadis. Locusts and requisitions brought famine, and typhus followed: by Shaheen’s count about 30 per cent of the town died. For nine months the front line ran just north of Ramallah.',
-     'Emigration to the Americas, already under way, became the town’s lifeline, and Balfour’s promise shaped the next century.'),
+     'The Ottomans entered the war on Germany’s side. Britain invaded Palestine, and in December 1917 its army took Jerusalem. That year Britain promised a “national home for the Jewish people” in Palestine, the Balfour Declaration, without asking the people who lived there.',
+     'Men were drafted or hid in the wadis. In 1915 locusts spared no crop and hunger followed; then came typhus: by Shaheen’s count about 30 per cent of the town died. For nine months the front line ran just north of Ramallah.',
+     'Emigration to the Americas, already under way, became the town’s lifeline, and Balfour’s promise shaped the next century.',
+     ('Karène Sanchez Summerer &amp; Sary Zananiri (eds), <i>European Cultural Diplomacy and Arab Christians in Palestine, 1918–1948</i> (2021, open access), file p. 92, of the writer Najīb Naṣṣār who hid after “opposing Turkey’s entry into the war alongside Germany”; Nur Masalha, <i>Palestine: A Four Thousand Year History</i> (2018), file p. 280: “Jerusalem was occupied by British forces in December 1917.” United Nations, <i>The Origins and Evolution of the Palestine Problem, 1917–1947</i>, Part I (on un.org/unispal), ch. II, for the text of the Declaration; ch. I: assurances given “in disregard of the inherent rights and the wishes of the Palestinian people.”',
+      'Nayrūz (2004), p. 55: the Turkish soldiers hunted the men down and “led them to the battlefield by force,” and those who escaped spent “days and nights in the wilderness and the wadis” (<span class="ar" dir="rtl">في البراري والوديان</span>); N. Shaheen, <i>A Pictorial History of Ramallah</i>, Part II (2005), chronology, p. 34: “1915 A locust plague hits Ramallah. No crops spared”; “1916 Typhus plague. About 30% of Ramallah’s population perish”; Nayrūz, p. 87, for the hunger. For the front: as in the entry below, from Allenby’s despatch (29 December 1917) and Cyril Falls (the line held until September 1918).',
+      'Our reading. The emigrants’ money and letters are told in chapter 10.')),
     ('Snow, then the earth shakes', None, 'British rule, 1917–1948',
      'Britain governed Palestine under a League of Nations mandate that wrote the Balfour promise into law. Jewish immigration from Europe grew fast, and land bought from absentee owners often meant Palestinian farmers were evicted. Palestinians protested in 1920, 1921 and 1929.',
-     'Ramallah grew: schools, a municipality, the radio station of 1936. Emigrants abroad, some shut out by the citizenship rules of 1925, organised to defend Palestine from New York.',
-     'The conflict over land and who decides Palestine’s future began here.'),
+     'Ramallah grew: electric light came in the 1930s, and in 1936 the country’s radio transmitter. Emigrants abroad, some shut out by the citizenship rules of 1925, organised in Palestine’s defence from New York.',
+     'The conflict over land and who decides Palestine’s future began here.',
+     ('Nur Masalha, <i>Palestine: A Four Thousand Year History</i> (2018), file p. 280: “The League of Nations formally awarded Britain a Mandate over Palestine in 1922”; United Nations, <i>The Origins and Evolution of the Palestine Problem, 1917–1947</i>, Part I (on un.org/unispal), ch. II: the Declaration “was incorporated in the Mandate”; ch. V, about 100,000 Jewish immigrants in the 1920s and “about 232,000 legal immigrants in the 1930s”; ch. VI, the riots of April 1920, the inquiries into “the disturbances” of 1920 and 1921, and the violence of August 1929. Nur Masalha, <i>Palestine: A Four Thousand Year History</i> (2018), file p. 320: land “purchased (‘redeemed’) by the Jewish National Fund from Arab absentee landlords, subsequently leading to the eviction of many Arab farmers.”',
+      'As told in chapter 10, with its notes: the Ramallah Municipality and Shāhīn (1982) for the electric light (1935; Shāhīn has 1936); Andrea Stanton, <i>Jerusalem Quarterly</i> 86, pp. 101 and 109–10, for the transmitter. Lauren Banko, <i>The Invention of Palestinian Citizenship, 1918–1947</i> (Edinburgh, 2016, open access), file p. 12: the press on “the 1925 Palestine Citizenship Order-in-Council and what most of their authors felt to be its detrimental effects upon the Arab emigrant population”; file p. 101: “the Palestine Renaissance Society in New York appealed in 1923 for continued support of the jihad (struggle) against colonialism in Palestine.”',
+      'Our reading.')),
     ('The revolt reaches the town', None, 'The Great Revolt, 1936–1939',
      'Palestinians held a six-month general strike, then rose in armed revolt against British rule and mass immigration. Britain put it down with troops, curfews, collective fines, house demolitions, detention and executions. About 5,000 Palestinians were killed, and many leaders were exiled.',
-     'Ramallah men joined the rebels; George Saah was hanged. In 1938 rebels took the police station, British planes bombed, and the town lived under curfew and checkpoints.',
-     'Many of the methods used against Palestinians today were first used by the British in these years, and the revolt’s defeat left Palestinians disarmed for 1948.'),
+     'Ramallah men joined the rebels; George Saah was hanged. In 1938 rebels took the police station; British troops came from Jerusalem and planes from Sarafand, and the town lived under long curfews.',
+     'Many of the methods used against Palestinians today were first used by the British in these years, and the revolt’s defeat left Palestinians disarmed for 1948.',
+     ('United Nations, <i>The Origins and Evolution of the Palestine Problem, 1917–1947</i>, Part I (on un.org/unispal), ch. VI: the general strike, called off in October 1936; “curfews,” “mass arrests, collective fines, and internments in concentration camps”; “large parts of the Arab quarter in the town of Jaffa were demolished”; “58 death sentences by the end of 1938”; leaders deported to the Seychelles. Rashid Khalidi, “Palestine Arab Revolt (1936–1939),” <i>Encyclopedia of the Modern Middle East and North Africa</i> (on encyclopedia.com): “Perhaps 5,000 had been killed and 15,000 to 20,000 wounded,” and “many of its leaders in exile from 1937 on.”',
+      'As told in the entries below, with their notes: Nayrūz (2004), pp. 95–96 and 260–261, and the register of martyrs, for George Saah, hanged on 16 November 1939; Cadora, <i>Remembering Ramallah</i>, p. 57: the rebels “occupied the police station and seized its arms”; “a British army rescue mission came from Jerusalem and airplanes flew in from Sarafand”; Khalīl Ṭūṭaḥ’s diary (Institute for Palestine Studies, 2023) for the long curfews.',
+      'Our reading. For the British methods: Matthew Hughes, “From Law and Order to Pacification,” <i>Journal of Palestine Studies</i> 39:2 (2010), file p. 1, on “collective punishments” and “reprisals” by the British army. Khalidi (as above): the British seized “over 13,000 weapons and 350,000 rounds of ammunition from Arabs,” losses “sorely felt” when the Palestinians met the war of 1947–48.')),
     ('The Second World War', None, 'The Second World War, 1939–1945',
-     'Britain fought Germany and Italy; Palestine was a British base. Rationing and shortages followed.',
-     'Ration cards came through the municipality; Ramallah men served in British, American and Transjordanian uniforms; emigrants were stranded abroad.',
-     'The war ended with Britain exhausted and the world sympathetic to the Jewish survivors of the Holocaust, which shaped what happened to Palestine next.'),
+     'Britain went to war with Germany in 1939, and Palestine, under British rule, went with it. People feared the hunger of the last war, and food was rationed.',
+     'Ration cards came through the municipality; Ramallah men served in the British Mandate forces, the Trans-Jordan Frontier Force and the United States army; some who were abroad could not get home.',
+     'The war ended with Britain exhausted and the world sympathetic to the Jewish survivors of the Holocaust, which shaped what happened to Palestine next.',
+     ('Cadora, <i>Remembering Ramallah</i>, p. 57: “In 1939, World War II began and people in Ramallah panicked that the penury in food and clothing of World War I would be repeated,” and “the government organized distribution through ration cards.”',
+      'Cadora, p. 57: “Everything was done through the municipality in an orderly and equitable manner”; N. Shaheen (2005), p. 48, ʿIssa Kassees, who in 1937 “entered the British Mandate Forces as a private”; p. 282, the discharge of Elias Nasrallah Oudeh of the Trans-Jordan Frontier Force; p. 92, Edward Salamy “in the United States army during World War II”; p. 77, Farhat Ziadeh, “Unable to return to Palestine on account of the outbreak of World War II.”',
+      'Our reading.')),
     ('The town guards itself', None, 'Partition and the Nakba, 1947–1949',
-     'In November 1947 the UN voted to divide Palestine, giving more than half the land to a Jewish state when Jews were about a third of the population. War followed. About 750,000 Palestinians, more than half the Arab population, were driven out or fled and were never allowed back. More than 400 villages were emptied and most were destroyed. Palestinians call it the <b>Nakba</b>, the catastrophe.',
+     'In November 1947 the UN voted to divide Palestine, giving more than half the land to a Jewish state when Jews were about a third of the population. War followed. About 750,000 Palestinians, about half the Palestinian population, were driven out or fled and were never allowed back. More than 400 villages were emptied and most were destroyed. Palestinians call it the <b>Nakba</b>, the catastrophe.',
      'In July 1948 the people of Lydda and Ramle were forced out and walked to Ramallah in the summer heat. The town’s population tripled, and in 1949 the camps of al-Amʿarī, al-Jalazūn and Qalandiyā were set up.',
-     'The refugees and their descendants, now millions, still hold the right of return. The Nakba is the event every later one refers back to.'),
+     'The refugees and their descendants, now millions, still hold the right of return. The Nakba is the event every later one refers back to.',
+     ('United Nations, <i>The Origins and Evolution of the Palestine Problem</i>, Part II, 1947–1977 (on un.org/unispal), the vote of 29 November 1947; the resolution “awarded 56 per cent of the territory of Palestine to 32 per cent of its population.” N. Shaheen (2005), p. 180: “some 750,000 Palestinians, one-half of the Palestinian population. Over 400 Palestinian villages were depopulated. Rather than allowing the refugees to return”; Nur Masalha, <i>Palestine: A Four Thousand Year History</i> (2018), file pp. 321–322: “the hundreds of Palestinian villages destroyed by Israel in 1948.”',
+      'As told in the entries below, with their notes: the march from Lydda and Ramle (Institute for Palestine Studies, <i>Palestinian Journeys</i>; Cadora); the town “tripled” (Shāhīn 1982, with the local count of 1953); the table of the district’s camps, with al-Amʿarī, al-Jalazūn and Qalandiyā each set up in 1949 (ARIJ and UNRWA).',
+      'Our reading. UN General Assembly resolution 194 (III), 11 December 1948, as quoted in the same UN study, Part II: “the refugees wishing to return to their homes and live at peace with their neighbours should be permitted to do so at the earliest practicable date.”')),
     ('Under the Jordanian crown', None, 'Jordanian rule, 1948–1967',
      'Jordan took the West Bank in 1948 and annexed it in 1950. Palestinians became Jordanian citizens but political parties were suppressed. Israeli raids across the armistice line punished whole villages, at Qibya in 1953 and al-Samūʿ in 1966.',
-     'Ramallah became a summer resort and a refugee town at once. Students marched against the Baghdad Pact; after the Samūʿ raid of 1966 the army put down protests in the town and at al-Jalazūn camp.',
-     'These were years of rebuilding, and of emigration: many families left for the Americas and the Gulf in this period.'),
+     'Ramallah became a summer resort and a refugee town at once. The town marched against the Baghdad Pact; after the Samūʿ raid of 1966 the army put down protests in the town and at al-Jalazūn camp.',
+     'These were years of rebuilding, and of emigration: many families left for the Americas and the Gulf in this period.',
+     ('As told in the entries below, with their notes: the Arab Legion in Ramallah in May 1948 (Cadora; Nayrūz); the annexation of April 1950 and the citizenship of December 1949 (Jalal Al Husseini, <i>Interactive Encyclopedia of the Palestine Question</i>); the Labour Party leaders arrested in 1951 and the crackdown of 1957 (Nayrūz; Shaheen 2005). For the raids: United Nations, S/3183 (1954), on “the retaliatory action at Qibya by armed forces of Israel on 14-15 October 1953”; <i>Time</i>, 2 December 1966: “Israel’s four-hour retaliatory raid against the Jordanian border village of Samu.”',
+      'The municipality’s centennial book, as in chapter 11, for the summer visitors from Lebanon and the Gulf before 1967; Mourid Barghouti, <i>I Saw Ramallah</i>, pp. 54–55, quoted by Nayrūz, p. 402, for the street politics against the Baghdad Pact; <i>Keesing’s Record of World Events</i> 13 (January 1967), p. 21819: Ramallah under curfew after refugees “fought a five-hour battle with troops and police,” and “the Arab Legion fired over the heads of the crowd.”',
+      'Our reading. Cadora, p. 63: in 1952 “life became unbearable. Many refugees and Palestinians, especially the educated, left for other Arab countries to seek a livelihood,” and from Ramallah “immigration to the United States increased.”')),
     # v128: the chapter 12 boxes carry a note on every paragraph (the seventh item: big, ground, why).
     # Read on 29 Nov 2026 unless the note says otherwise.
     ('Occupation, and the mayor in Houston', None, 'The June War and the occupation, 1967',
@@ -384,7 +405,7 @@ def apply(g):
             c('<i>al-Madīna News</i> (Amman), 6 October 2009: <span class="ar" dir="rtl">التمثيل العشائري: آل خلف، آل بدران، آل حرب (حدّادين فلسطين) / رام الله</span>, a series on the clans represented in Jordan’s governments, which gives the dates and traces each family through Shāhīn (1982) to the sons of Rāshid, and reports the dispute over which Jalīl Badrān was minister. ' + D('2009_AlMadina_Haddadin_of_Palestine_Ramallah.html') + '; the same series on Āl al-Zarw, 10 October 2009, for al-Zarw’s refusal in 1970; and its print edition, <i>al-Madīna</i> no. 175, 16 March 2009, p. 28, ' + D('2009_AbuGhneimeh_al-Haddadin_Ghassanids_of_Karak_al-Madina_175.pdf') + '. Every post and date here was checked against the Prime Ministry of Jordan’s database of ministers, pm.gov.jo (records 93, 97, 119, 127 and 192, read 26 November 2026), which lists al-Zarw as appointed and resigned on 19 April 1970. That Simʿān Dāwūd was of the al-Ballāṭ family of Ramallah is al-Madīna’s statement; the database gives only his name.')),
         plate('p045_3.jpg', 44, 'Ḥannā Khalaf of Ramallah addressing the Parliament of Jordan, 1961.')
         + plate('p337_2.jpg', 336, 'The Jordanian army band marches round al-Manāra and its five lion heads, probably in the 1960s.')
-        + _p('<b>The border raids.</b> The armistice line ran a few kilometres west of the town, and across it the Israeli army raided the villages of the district. '
+        + _p('The armistice line ran a few kilometres west of the town, and across it the Israeli army raided the villages of the district. '
              'On the night of <b>14–15 October 1953</b> it attacked <b>Qibya</b>, a village of what is now the Ramallah governorate, and killed sixty-nine people, most of them in their houses as they were blown up. '
              'Jordan laid the attack before the Security Council two days later{}. '
              'Three years on, on <b>10 October 1956</b>, a raid on Qalqīliya came days before Israel invaded Sinai on 29 October, in concert with Britain and France, the war the Arabs call the Tripartite Aggression{}. '
@@ -397,7 +418,7 @@ def apply(g):
 
 
     add_body('Ramallah becomes a city, clan by clan', _p(
-        '<b>The Ottoman governors of the town.</b> Nayrūz, after Yūsuf Qaddūra, lists them: Aḥmad Murād of Jerusalem, the first, 1902–1905; '
+        'Above the council sat a line of Ottoman governors. Nayrūz, after Yūsuf Qaddūra, lists them: Aḥmad Murād of Jerusalem, the first, 1902–1905; '
         'Jamīl al-ʿUmarī of Aleppo, 1905–1911; a Turkish officer whose name we cannot read clearly in our copy, 1911–1912; ʿAlī Riḍā, also a Turk, 1912–1916; '
         'and al-ʿUmarī again, 1916–1917, the last. Elias ʿAudeh, he adds, was chosen as first mayor because he was not born into any of Ramallah’s clans (his family, newcomers from Dibbīn, had attached themselves to the ʿAwwād): '
         'every clan had its own candidate, and a man raised in the town but born outside it settled the quarrel{}.'.format(
@@ -431,7 +452,7 @@ def apply(g):
 
     # ---- v87, second batch from Nayrūz (David, 16 Nov 2026: "3 its George Saah our relative")
     add_body('The revolt reaches the town', _p(
-        '<b>The fight at al-Maskūbiyya, and George Saah.</b> The revolt had already come into the town once. In a winter of the revolt (Nayrūz writes 1936; the capture “some days later” and the hanging in November 1939 point rather to the winter of 1938–39) rebels came over the hills and held '
+        'The revolt had already come into the town once. In a winter of the revolt (Nayrūz writes 1936; the capture “some days later” and the hanging in November 1939 point rather to the winter of 1938–39) rebels came over the hills and held '
         'al-Maskūbiyya, the Russian ground by the Orthodox church in the old town, and fought the British troops there through the day. The British sent to Jerusalem for more men, '
         'then marched the people of Ramallah to the Odeh Hotel, their headquarters, in heavy rain and cold, and kept them there until dark, with every house left open for the search{}. '
         'Ṭalʿat Ḥarb remembered a bullet coming through his family’s front door while they hid inside{}. At sunset the rebels were gone and no one had been caught. '
@@ -447,7 +468,7 @@ def apply(g):
               'Qandaḥ also names George with Yaʿqūb Ḥishma, ʿAṭallah Khashshān, Ilyās Samʿān and others among the Ramallah men who went with the rebels from 1936 (p. 95, note). '
               '<b>Inference, labelled.</b> Nayrūz writes the execution beside the year 1936. British military courts began hanging rebels only in November 1937, with Shaykh Farḥān al-Saʿdī, '
               'and McDowell’s diary of November–December 1938 and the West Yorkshire Regiment’s reports (Hughes 2015) record a search of the town and rebel fire on the Ramallah billets that winter; George Jaber al-Ṣāʿ was hanged in the Jerusalem prison on 16 November 1939. The AFRP family tree records his father as Jaber Yaʿcoub Saah and his death in 1938; he left two sons, Fareed and Fuad (AFRP family tree, record AWD1019; identification confirmed by David Saah, 17 November 2026). The Maskūbiyya in town and the prison in Jerusalem share a name: both were Russian ground (Cadora, <i>Remembering Ramallah</i>, 2023, editors’ note).'), c('WAFA, Palestinian News and Information Agency, <i>Shuhadāʾ aʿdamathum sulṭāt al-intidāb al-barīṭānī fī Filasṭīn</i> (2021): “George Jaber al-Ṣāʿ, Jifnā, 1908, 16/11/1939, Jerusalem prison, execution by hanging.” The register gives Jifnā, where he was taken, as his place, and 1908 as his birth year. Other dates differ: Shaheen (2005), p. 261, beside his photograph, says he was hanged “ca. 1937” at about forty, and the family tree has 1938. We print the register’s date, the only one given to the day.')))
-        + _p('<b>The town in the national movement.</b> A survey of 1935 counted a hundred leading figures of Palestinian politics. Twenty-three were Christians, and two of them were from Ramallah, one Orthodox and one Protestant, from a town of at most five thousand people. '
+        + _p('A survey of 1935 counted a hundred leading figures of Palestinian politics. Twenty-three were Christians, and two of them were from Ramallah, one Orthodox and one Protestant, from a town of at most five thousand people. '
              'Among the women, <b>Nelly Ziyāda</b> of Ramallah was a prominent member of the Syrian Social Nationalist Party{}.'.format(c(NIR + ', p. 62.'))))
     add_body('New families arrive', _p('The Saah family also gave the revolt a <i>shahīd</i>: George Saah, “George al-Aqraʿ”, son of Jaber Yaʿcoub Saah and father of Fareed and Fuad, whose story is told in “The revolt reaches the town”.'))
 
@@ -463,7 +484,7 @@ def apply(g):
         'to grind them again for bread; people searched the roads for orange peel to eat{}.'.format(c(NIR + ', p. 87.'), c(NIR + ', p. 87, from Fr Yūsuf Ḥarb.'))))
 
     add_body('The town guards itself', _p(
-        '<b>The battle of al-Maṣyūn.</b> Nayrūz tells the road war of early 1948 from the town’s side. A week after three Ramallah travellers were killed on the Jerusalem road, about twenty men from the settlement of ʿAṭarot, by Qalandiyā, lay in wait at dawn on the road to Rāfāt. '
+        'Nayrūz tells the road war of early 1948 from the town’s side, and its fight at al-Maṣyūn. A week after three Ramallah travellers were killed on the Jerusalem road, about twenty men from the settlement of ʿAṭarot, by Qalandiyā, lay in wait at dawn on the road to Rāfāt. '
         'A bus going from Ramallah to Jaffa drove into the ambush, and its ticket seller, a Ramallah man, was killed. As the attackers made their way back over the heights of al-Maṣyūn, close above the town, men of Ramallah and al-Bīra caught them, '
         'and young men came running from al-Bīra, al-Jīb, Baytūniyā, Rāfāt and al-Judayra. Qāsim al-Rīmāwī read the news on the radio from Ramallah. '
         'Nayrūz counts it the fight that took Ramallah off the list of towns to be taken{}.'.format(
@@ -489,12 +510,12 @@ def apply(g):
     FTB = 'Mogannam and Saah, <i>Ramallah Family Tree Book</i>, v117 (AFRP, 2026)'
 
     add_body('The war, the locusts', _p(
-        '<b>Shot for refusing.</b> “In 1914, three persons from Ramallah were executed in Jerusalem by the Turks. They were accused of treason for refusing to join the war.” '
+        'Some were executed for refusing to fight. “In 1914, three persons from Ramallah were executed in Jerusalem by the Turks. They were accused of treason for refusing to join the war.” '
         'One of them, the family record says, was <b>Ḥannā Jiryis al-Nāṭūr</b>, eighteen years old. The other two are not named{}.'.format(
             c(FTB + ', p. 651, record JIR3010. We have found no Ottoman or newspaper record of the executions.'))))
 
     add_body('The revolt reaches the town', _p(
-        '<b>In the courts.</b> The town also defended its rebels at law. <b>Mogannam E. Mogannam</b>, head of the Arab lawyers of Palestine and husband of Matiel Mogannam, '
+        'The town also defended its rebels at law. <b>Mogannam E. Mogannam</b>, head of the Arab lawyers of Palestine and husband of Matiel Mogannam, '
         '“was credited for arguing multiple cases of Palestinian rebel fighters and getting them saved from the death sentence by the British after 1936 uprising”{}.'.format(
             c(FTB + ', p. 144, record SHAR782.'))))
 
@@ -540,7 +561,7 @@ def apply(g):
 
     # CHAPTER 10 ---------------------------------------------------------
     add_body('The war, the locusts', _p(
-        '<b>The front line.</b> Before the British came, the town was a Turkish base, with a garrison and grain depots{}. '
+        'Then the front line came to the town. Before the British came, the town was a Turkish base, with a garrison and grain depots{}. '
         'The war shut it off from the world. The schools of the area closed in 1914, Bishop Gobat’s school among them, and emigration stopped because the sea was too dangerous{}. '
         'Men who fled the army hid in the wilderness and the wadis and came home at night for food; if they were caught they were usually executed{}. '
         'After December 1917 the front ran just north of the town for nine months. In Birzeit, the priest Niqūlā Khūrī remembered, his family was “traumatized because the British cannons were incessantly bombarding the town from Ramallah, since the Turks were still occupying” it{}. '
@@ -550,21 +571,21 @@ def apply(g):
             c(NIR + ', p. 55.'),
             c(KHURI + ', PDF p. 107.'),
             c('Cyril Falls, <i>Military Operations: Egypt and Palestine</i>, vol. 2 (London, 1930), the British official history, used for the dates.')))
-        + _p('<b>In three armies.</b> Ramallah’s sons fought on both sides. <b>Ibrāhīm Rashīd Ḥishmeh</b> was photographed in Turkish uniform about 1916{}. '
+        + _p('Ramallah’s sons fought on both sides. <b>Ibrāhīm Rashīd Ḥishmeh</b> was photographed in Turkish uniform about 1916{}. '
              '<b>Khalīl ʿŪdeh ʿAwwād</b> served in the British army and came home with two medals{}. '
              'From America <b>Mūsā Rabāḥ</b> and <b>Yaʿqūb Ḥanania</b> served in the United States army, and <b>Ibrāhīm Shiḥāda Qandaḥ</b> came home from it in 1919{}. '
              'That same year emigrants from Ramallah helped found the Palestine Anti-Zionism Society in New York{}.'.format(
             c(SH + ', p. 249.'), c(SH + ', p. 154.'), c(SH + ', pp. 249 and 251.'), c(NIR + ', p. 210.'))))
 
     add_body('The revolt reaches the town', _p(
-        '<b>The villages, 1936.</b> The revolt was fought in the district’s villages before it reached the town. In early July 1936 troops sweeping the Ramallah subdistrict '
+        'The revolt was fought in the district’s villages before it reached the town. In early July 1936 troops sweeping the Ramallah subdistrict '
         '“repeatedly fired on villagers, killing six and injuring four.” The searches spoiled their food stores, and the collective fines were taken at once, often in kind, in grain and animals{}. '
         'The rebels hid in the same villages. Ḥannā ʿĪsā Khalaf of Ramallah hid from the British night raids in a dry well at Ṭaybeh, and at Kafr Mālik and Kafr Niʿma{}.'.format(
             c('Charles Anderson, “The Suppression of the Great Revolt and the Destruction of Everyday Life in Palestine,” <i>Jerusalem Quarterly</i> 79 (2019), pp. 12–13, drawing on al-Sifrī and the British files.'),
             c(SH + ', p. 41.'))))
 
     add_body('The Second World War', _p(
-        '<b>The home front.</b> When the war began in 1939 people rushed to buy food. Then the municipality issued ration cards and handed out supplies and cloth “in an orderly and equitable manner”{}. '
+        'When the war began in 1939 people rushed to buy food. Then the municipality issued ration cards and handed out supplies and cloth “in an orderly and equitable manner”{}. '
         'The Italian priests left Palestine in 1940{}. <b>Farḥāt Ziadeh</b> finished his law degree in London that year and could not get home; he went to the United States and made his career there{}. '
         'The war also brought one man out of hiding. Ḥannā ʿĪsā Khalaf, wanted since the revolt, was allowed out once it began, through <b>Miriam Zaʿrūr</b>, a Ramallah woman in British service{}. '
         'In 1945 the church bells rang for the peace, and the town’s sects gave thanks together in the Greek Orthodox church{}.'.format(
@@ -573,13 +594,13 @@ def apply(g):
     # CHAPTER 11 ---------------------------------------------------------
     replace_in('Under the Jordanian crown',
         _p('<b>What we still don’t know.</b> What Ramallah did in the days of the Suez war of 1956, and in the protests after the raid on al-Samūʿ in November 1966.'),
-        _p('<b>Suez, 1956.</b> When Britain, France and Israel attacked Egypt, Ramallah drilled. Two photographs show the <b>National Security Force</b> in the town “at the time of the triple attack on Egypt.” '
+        _p('In 1956, when Britain, France and Israel attacked Egypt, Ramallah drilled. Two photographs show the <b>National Security Force</b> in the town “at the time of the triple attack on Egypt.” '
            'In them are the attorney <b>Ḥannā Saʿah</b>, George Shunnāra, Boulos Mogannam, the attorney ʿĪsā Qandaḥ and Elias Naṣrallah. Many of the men were refugees of 1948 living in Ramallah{}. '
            'The missionaries of the Evangelical Home left the town that year{}. '
            '“In Ramallah we rejoiced at Nasser’s decision to nationalize the Suez Canal,” Mourīd Barghūthī remembers, “and followed the news of Port Said and its resistance.” '
            'It came in a season of street politics in the town, against the Baghdad Pact and for the dismissal of Glubb Pasha{}.'.format(c(SH + ', p. 99.'), c(NIR + ', p. 369.'),
             c('Mourid Barghouti, <i>I Saw Ramallah</i> (1997), pp. 54–55, quoted in Arabic by ' + NIR + ', p. 402.')))
-        + _p('<b>al-Samūʿ, 1966.</b> After the Israeli raid on al-Samūʿ, near Hebron, in November 1966, the camps rose. At <b>al-Jalazūn</b>, north of the town, the Jordanian commander of the Ramallah brigade, Brigadier Kamāl al-Ṭāhir, put the protest down with what Jerusalem’s governor called “brutalities”{}. '
+        + _p('Ten years later came al-Samūʿ. After the Israeli raid on al-Samūʿ, near Hebron, in November 1966, the camps rose. At <b>al-Jalazūn</b>, north of the town, the Jordanian commander of the Ramallah brigade, Brigadier Kamāl al-Ṭāhir, put the protest down with what Jerusalem’s governor called “brutalities”{}. '
              'The wounded of the raid itself came north as well as south: United Nations observers saw “4 officers, 18 soldiers and 7 civilians who had been wounded” at the Hebron Government Hospital and “the Military Hospital in Ramallah.” '
              'The Federation’s magazine reported that Jordan passed its law of compulsory military service because of the raid{}. '
              'The town itself rose too. On 23 November, by the record of <i>Keesing’s</i>, some 5,000 refugees “demonstrating for arms and in support of Mr. Shukairy,” the head of the PLO, “fought a five-hour battle with troops and police,” and Ramallah was put under curfew the next day. '
@@ -890,7 +911,7 @@ def apply(g):
     BARG = 'Mourid Barghouti, <i>I Saw Ramallah</i>, trans. Ahdaf Soueif (Cairo: American University in Cairo Press, 2000)'
 
     add_before_unknown('The war, the locusts', _p(
-        '<b>The men who did not come home.</b> The family tree’s own notes name the dead of these years one by one. '
+        'Some did not come home. The family tree’s own notes name the dead of these years one by one. '
         '<b>Butrous Ibrahim Elias Saah</b> was drafted and never returned. <b>Ibrahim Daoud El-Karawat</b> died in the Turkish army, and <b>Anton Hanna Omran</b> was killed. '
         'The notes also mark as dying in the war years Mikhail Saleh Ayoub El-Safadi, Nicola and Elias Ayoub Danfoura, Yousef Hanna Mousa Ahwal, '
         'the brothers Bajis, Aziz and Mousa Khalil, and the infant Nicola Badran. Two sons of Ramallah who had emigrated, <b>Jameel Abdallah Mikhail</b> and <b>Najeeb Farhat</b>, died in the uniform of the United States army{}.'.format(
@@ -900,7 +921,7 @@ def apply(g):
         + plate('p247_1.jpg', 246, 'Four elders of Ramallah about 1916, photographed by Khalīl Raʿad: Farhat el-Muhawi, Yousef el-Katsha, Hanna el-Muhawi and Shaheen ʿAudi Muhawieh.'))
 
     add_before_unknown('The revolt reaches the town', _p(
-        '<b>The barricades.</b> On 1 October 1938, the lawyer ʿĪsā Qandaḥ remembered, the young men of the town built barricades of stone across the streets to stop the British armoured cars, '
+        'On 1 October 1938, the lawyer ʿĪsā Qandaḥ remembered, the young men of the town built barricades of stone across the streets to stop the British armoured cars, '
         'while British aircraft fought the rebels in the hills around{}.'.format(c(NIR + ', p. 96, from ʿĪsā Qandaḥ (interview, 2 August 2003).')))
         + _plate('matpc_18762.jpg', '../img/loc/matpc_18762.jpg', '“Airplane engagement over Ramallah with Arab rebels,” 1 October 1938. The dots in the sky are British aircraft.',
                  'Matson Photo Service, 1938. Library of Congress, Prints &amp; Photographs Division, Matson collection, matpc-18762. ' + RIGHTS['loc'], 'Photograph')
