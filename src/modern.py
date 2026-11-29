@@ -92,14 +92,14 @@ CONTEXT_BOXES = [
      'Ramallah men joined the rebels; George Saah was hanged. In 1938 rebels took the police station; British troops came from Jerusalem and planes from Sarafand, and the town lived under long curfews.',
      'Many of the methods used against Palestinians today were first used by the British in these years, and the revolt’s defeat left Palestinians disarmed for 1948.',
      ('United Nations, <i>The Origins and Evolution of the Palestine Problem, 1917–1947</i>, Part I (on un.org/unispal), ch. VI: the general strike, called off in October 1936; “curfews,” “mass arrests, collective fines, and internments in concentration camps”; “large parts of the Arab quarter in the town of Jaffa were demolished”; “58 death sentences by the end of 1938”; leaders deported to the Seychelles. Rashid Khalidi, “Palestine Arab Revolt (1936–1939),” <i>Encyclopedia of the Modern Middle East and North Africa</i> (on encyclopedia.com): “Perhaps 5,000 had been killed and 15,000 to 20,000 wounded,” and “many of its leaders in exile from 1937 on.”',
-      'As told in the entries below, with their notes: Nayrūz (2004), pp. 95–96 and 260–261, and the register of martyrs, for George Saah, hanged on 16 November 1939; Cadora, <i>Remembering Ramallah</i>, p. 57: the rebels “occupied the police station and seized its arms”; “a British army rescue mission came from Jerusalem and airplanes flew in from Sarafand”; Khalīl Ṭūṭaḥ’s diary (Institute for Palestine Studies, 2023) for the long curfews.',
+      'As told in the entries below, with their notes: Nayrūz (2004), pp. 95–96 and 260–261, and the register of martyrs, for George Saah, hanged on 16 November 1939; Cadora, <i>Remembering Ramallah</i>, p. 55: the rebels “occupied the police station and seized its arms”; “a British army rescue mission came from Jerusalem and airplanes flew in from Sarafand”; Khalīl Ṭūṭaḥ’s diary (Institute for Palestine Studies, 2023) for the long curfews.',
       'Our reading. For the British methods: Matthew Hughes, “From Law and Order to Pacification,” <i>Journal of Palestine Studies</i> 39:2 (2010), file p. 1, on “collective punishments” and “reprisals” by the British army. Khalidi (as above): the British seized “over 13,000 weapons and 350,000 rounds of ammunition from Arabs,” losses “sorely felt” when the Palestinians met the war of 1947–48.')),
     ('The Second World War', None, 'The Second World War, 1939–1945',
      'Britain went to war with Germany in 1939, and Palestine, under British rule, went with it. People feared the hunger of the last war, and food was rationed.',
      'Ration cards came through the municipality; Ramallah men served in the British Mandate forces, the Trans-Jordan Frontier Force and the United States army; some who were abroad could not get home.',
      'The war ended with Britain exhausted and the world sympathetic to the Jewish survivors of the Holocaust, which shaped what happened to Palestine next.',
-     ('Cadora, <i>Remembering Ramallah</i>, p. 57: “In 1939, World War II began and people in Ramallah panicked that the penury in food and clothing of World War I would be repeated,” and “the government organized distribution through ration cards.”',
-      'Cadora, p. 57: “Everything was done through the municipality in an orderly and equitable manner”; N. Shaheen (2005), p. 48, ʿIssa Kassees, who in 1937 “entered the British Mandate Forces as a private”; p. 282, the discharge of Elias Nasrallah Oudeh of the Trans-Jordan Frontier Force; p. 92, Edward Salamy “in the United States army during World War II”; p. 77, Farhat Ziadeh, “Unable to return to Palestine on account of the outbreak of World War II.”',
+     ('Cadora, <i>Remembering Ramallah</i>, p. 55: “In 1939, World War II began and people in Ramallah panicked that the penury in food and clothing of World War I would be repeated,” and “the government organized distribution through ration cards.”',
+      'Cadora, p. 55: “Everything was done through the municipality in an orderly and equitable manner”; N. Shaheen (2005), p. 48, ʿIssa Kassees, who in 1937 “entered the British Mandate Forces as a private”; p. 282, the discharge of Elias Nasrallah Oudeh of the Trans-Jordan Frontier Force; p. 92, Edward Salamy “in the United States army during World War II”; p. 77, Farhat Ziadeh, “Unable to return to Palestine on account of the outbreak of World War II.”',
       'Our reading.')),
     ('The town guards itself', None, 'Partition and the Nakba, 1947–1949',
      'In November 1947 the UN voted to divide Palestine, giving more than half the land to a Jewish state when Jews were about a third of the population. War followed. About 750,000 Palestinians, about half the Palestinian population, were driven out or fled and were never allowed back. More than 400 villages were emptied and most were destroyed. Palestinians call it the <b>Nakba</b>, the catastrophe.',
@@ -114,7 +114,7 @@ CONTEXT_BOXES = [
      'These were years of rebuilding, and of emigration: many families left for the Americas and the Gulf in this period.',
      ('As told in the entries below, with their notes: the Arab Legion in Ramallah in May 1948 (Cadora; Nayrūz); the annexation of April 1950 and the citizenship of December 1949 (Jalal Al Husseini, <i>Interactive Encyclopedia of the Palestine Question</i>); the Labour Party leaders arrested in 1951 and the crackdown of 1957 (Nayrūz; Shaheen 2005). For the raids: United Nations, S/3183 (1954), on “the retaliatory action at Qibya by armed forces of Israel on 14-15 October 1953”; <i>Time</i>, 2 December 1966: “Israel’s four-hour retaliatory raid against the Jordanian border village of Samu.”',
       'The municipality’s centennial book, as in chapter 11, for the summer visitors from Lebanon and the Gulf before 1967; Mourid Barghouti, <i>I Saw Ramallah</i>, pp. 54–55, quoted by Nayrūz, p. 402, for the street politics against the Baghdad Pact; <i>Keesing’s Record of World Events</i> 13 (January 1967), p. 21819: Ramallah under curfew after refugees “fought a five-hour battle with troops and police,” and “the Arab Legion fired over the heads of the crowd.”',
-      'Our reading. Cadora, p. 63: in 1952 “life became unbearable. Many refugees and Palestinians, especially the educated, left for other Arab countries to seek a livelihood,” and from Ramallah “immigration to the United States increased.”')),
+      'Our reading. Cadora, p. 61: in 1952 “life became unbearable. Many refugees and Palestinians, especially the educated, left for other Arab countries to seek a livelihood,” and from Ramallah “immigration to the United States increased.”')),
     # v128: the chapter 12 boxes carry a note on every paragraph (the seventh item: big, ground, why).
     # Read on 29 Nov 2026 unless the note says otherwise.
     ('Occupation, and the mayor in Houston', None, 'The June War and the occupation, 1967',
@@ -305,9 +305,9 @@ def apply(g):
         'The Latin Patriarchate paid for those who had lost their houses{}. '
         'One of the broken houses has a name. ʿAbdallah ʿĪsā Bateh’s home in Dār Ibrāhīm, near today’s Scout headquarters, was left unfit to live in. '
         'His family rented elsewhere for five years while he built again on Radio Street, near the Manāra{}.'.format(
-            c(CAD + ', p. 55.'),
+            c(CAD + ', p. 53.'),
             c(SHAHIN + ', English section, chronology, p. 75: “Only two inhabitants of Ramallah killed, but property damage heavy”; '
-              + SH + ', p. 34; ' + CAD + ', p. 56, for the old town and the Patriarchate.'),
+              + SH + ', p. 34; ' + CAD + ', p. 54, for the old town and the Patriarchate.'),
             c(SH + ', p. 100.')),
         locplate('03041v.jpg', '2019696336',
             'A house in Nablus left a shell by the earthquake of 11 July 1927. We have found no photograph of the damage in Ramallah.',
@@ -359,7 +359,7 @@ def apply(g):
         'At home the district was run by Palestinian officers of the Mandate: Mitri Farraj until 1941 (Nayrūz has 1940), then, from 1943, the historian ʿĀrif al-ʿĀrif{}. '
         'Nayrūz’s list of the subdistrict’s qāʾimmaqāms, its district governors, also names Jamīl al-Tājī, Naʿīm ʿAbd al-Hādī and Naẓīf al-Khayrī{}.'.format(
             c(SH + ', p. 282: the certificate of discharge, serial no. 3904, “W/T operator,” enlisted 4 October 1938, discharged 27 December 1943.'),
-            c(SH + ', p. 275.'), c(SH + ', p. 92.'), c(CAD + ', p. 55.'), c(NIR + ', p. 60.')),
+            c(SH + ', p. 275.'), c(SH + ', p. 92.'), c(CAD + ', p. 53.'), c(NIR + ', p. 60.')),
         plate('p283_3.jpg', 282, 'The certificate of discharge of Corporal Elias Nasrallah Oudeh, wireless operator of the Trans-Jordan Frontier Force, '
               'enlisted 4 October 1938 and discharged 27 December 1943, beside his photograph on horseback.', 'Document')
         + locplate('14899v.jpg', '2019705094',
@@ -377,13 +377,13 @@ def apply(g):
         'In April units of the Arab Liberation Army came to the town, first the Yarmūk battalion under the Iraqi officer ʿAbd al-Ḥamīd al-Rāwī, then the Qādisiyya. Once they came close to blows with the town’s own fighters by the gate of the Latin convent, until Jordanian officers made peace between them{}. '
         'From April the people of Bīr Nabālā, Bayt Maḥsīr and Jaffa came up the hill: “Churches and schools opened their doors to give them refuge and shelter.” '
         'On 15 May, at almost noon, the Arab Legion drove into the town{}.'.format(
-            c(CAD + ', p. 57.'), c(NIR + ', p. 64.'), c(CAD + ', p. 58.'), c(NIR + ', pp. 66–67.'), c(CAD + ', pp. 58–59. Cadora was acting mayor from 1 April 1948.')),
+            c(CAD + ', p. 55.'), c(NIR + ', p. 64.'), c(CAD + ', p. 56.'), c(NIR + ', pp. 66–67.'), c(CAD + ', pp. 56–57. Cadora was acting mayor from 1 April 1948.')),
         _testimony('What a wonderful hour that was when the Ramallah citizens called on God as the Arab army entered the town! '
                    'Fear dissipated, hope increased and souls felt at ease.',
-                   'Yūsuf Qaddūra, acting mayor, on 15 May 1948 (Cadora, p. 59)')
+                   'Yūsuf Qaddūra, acting mayor, on 15 May 1948 (Cadora, p. 57)')
         + _rec(['14 March 1948: the town guard beats off an attack on the Ramle bus.',
                 '18 April 1948: young men of the district shot dead at Nabī Yaʿqūb on their way to work in Jerusalem.',
-                '15 May 1948: the Arab Legion enters Ramallah (all from Cadora, pp. 58–59).'])
+                '15 May 1948: the Arab Legion enters Ramallah (all from Cadora, pp. 56–57).'])
         + plate('p380_1.jpg', 379, 'The permit of Harb Harb of Ramallah, clerk in the Port Manager’s office, to enter the port of Haifa, '
                 'issued on 19 April 1948, three days before Haifa fell.', 'Document'))
     insert_before('The catastrophe of 1948', [guard])
@@ -401,7 +401,7 @@ def apply(g):
         'Ramallah’s sons also sat in the king’s cabinets. The longest serving was <b>Simʿān Dāwūd</b>, of the al-Ballāṭ family: minister in twelve governments between May 1955 and August 1969, of commerce, reconstruction, the national economy, finance, communications and, from 1966, justice. '
         '<b>Jalīl Badrān</b> was minister of commerce and of reconstruction in the government of 15 December 1955, which fell five days later in the protests against the Baghdad Pact. Which Jalīl Badrān it was is disputed: the dentist born in Ramallah in 1913, later the town’s mayor, or the engineer Jalīl Ijḥā Badrān of the Amman municipality. '
         '<b>Jalīl Ḥarb</b> was minister of the national economy from 28 June 1961, and <b>Ḥannā Khalaf</b> was three times minister of justice, in 1962 and 1963. <b>Nadīm al-Zarw</b>, a pharmacist who was mayor when the occupation came, was named minister for municipal affairs in April 1970 and stood down the same day, unwilling to take office while comrades of his were still in prison; he was minister of transport from 1972 to 1974{}.'.format(
-            c(NIR + ', pp. 69–70; ' + CAD + ', p. 61, for 26 December 1948.'), c(CAD + ', p. 62.'), c(SH + ', p. 54.'), c(CAD + ', p. 63.'),
+            c(NIR + ', pp. 69–70; ' + CAD + ', p. 59, for 26 December 1948.'), c(CAD + ', p. 60.'), c(SH + ', p. 54.'), c(CAD + ', p. 61.'),
             c('<i>al-Madīna News</i> (Amman), 6 October 2009: <span class="ar" dir="rtl">التمثيل العشائري: آل خلف، آل بدران، آل حرب (حدّادين فلسطين) / رام الله</span>, a series on the clans represented in Jordan’s governments, which gives the dates and traces each family through Shāhīn (1982) to the sons of Rāshid, and reports the dispute over which Jalīl Badrān was minister. ' + D('2009_AlMadina_Haddadin_of_Palestine_Ramallah.html') + '; the same series on Āl al-Zarw, 10 October 2009, for al-Zarw’s refusal in 1970; and its print edition, <i>al-Madīna</i> no. 175, 16 March 2009, p. 28, ' + D('2009_AbuGhneimeh_al-Haddadin_Ghassanids_of_Karak_al-Madina_175.pdf') + '. Every post and date here was checked against the Prime Ministry of Jordan’s database of ministers, pm.gov.jo (records 93, 97, 119, 127 and 192, read 26 November 2026), which lists al-Zarw as appointed and resigned on 19 April 1970. That Simʿān Dāwūd was of the al-Ballāṭ family of Ramallah is al-Madīna’s statement; the database gives only his name.')),
         plate('p045_3.jpg', 44, 'Ḥannā Khalaf of Ramallah addressing the Parliament of Jordan, 1961.')
         + plate('p337_2.jpg', 336, 'The Jordanian army band marches round al-Manāra and its five lion heads, probably in the 1960s.')
@@ -522,7 +522,7 @@ def apply(g):
     add_body('The town guards itself', _p(
         'One of the dead of Nabī Yaʿqūb may be ours by name. The family tree records that <b>Ayyūb Rizq Yaʿqūb Mīkhāʾīl</b> of Ramallah “was killed in Naby Ya’coub … in the war … between Arabs and Jews in 1947.” '
         'Cadora dates the shooting of the district’s young men there to 18 April 1948. We print both dates{}.'.format(
-            c(FTB + ', p. 91, record AWD469; ' + CAD + ', pp. 58–59.'))))
+            c(FTB + ', p. 91, record AWD469; ' + CAD + ', pp. 56–57.'))))
 
 
 
@@ -566,7 +566,7 @@ def apply(g):
         'Men who fled the army hid in the wilderness and the wadis and came home at night for food; if they were caught they were usually executed{}. '
         'After December 1917 the front ran just north of the town for nine months. In Birzeit, the priest Niqūlā Khūrī remembered, his family was “traumatized because the British cannons were incessantly bombarding the town from Ramallah, since the Turks were still occupying” it{}. '
         'In March 1918 the battle of Tell ʿĀṣūr fixed the line from Kafr Mālik to Nabī Ṣāliḥ, and there it stayed until September{}.'.format(
-            c(CAD + ', p. 53.'),
+            c(CAD + ', p. 51.'),
             c(NIR + ', pp. 358 and 213.'),
             c(NIR + ', p. 55.'),
             c(KHURI + ', PDF p. 107.'),
@@ -589,7 +589,7 @@ def apply(g):
         'The Italian priests left Palestine in 1940{}. <b>Farḥāt Ziadeh</b> finished his law degree in London that year and could not get home; he went to the United States and made his career there{}. '
         'The war also brought one man out of hiding. Ḥannā ʿĪsā Khalaf, wanted since the revolt, was allowed out once it began, through <b>Miriam Zaʿrūr</b>, a Ramallah woman in British service{}. '
         'In 1945 the church bells rang for the peace, and the town’s sects gave thanks together in the Greek Orthodox church{}.'.format(
-            c(CAD + ', p. 57.'), c(NIR + ', p. 288.'), c(SH + ', p. 77.'), c(SH + ', p. 41.'), c(CAD + ', p. 57.'))))
+            c(CAD + ', p. 55.'), c(NIR + ', p. 288.'), c(SH + ', p. 77.'), c(SH + ', p. 41.'), c(CAD + ', p. 55.'))))
 
     # CHAPTER 11 ---------------------------------------------------------
     replace_in('Under the Jordanian crown',
@@ -646,7 +646,7 @@ def apply(g):
         + _p('Jordan’s Ramallah brigade, under the same Brigadier al-Ṭāhir, held the heights of Nabī Ṣamwīl above Jerusalem, and on the second day it pulled back without a fight. '
              'Anwar al-Khaṭīb, Jordan’s governor of Jerusalem, called it “a lion unto the refugees and a rabbit in the face of the enemy”{}. '
              'Flights that had used the Jerusalem airport at Qalandiyā were sent to Lod{}.'.format(
-            c(JPS67 + ', pp. 90–91.'), c(JPS67 + ', with Rūḥī al-Khaṭīb’s memorandum of 26 August 1967; ' + CAD + ', p. 57, note.')))
+            c(JPS67 + ', pp. 90–91.'), c(JPS67 + ', with Rūḥī al-Khaṭīb’s memorandum of 26 August 1967; ' + CAD + ', p. 55, note.')))
         + _p('New refugees came up the hill. Families driven out of ʿImwās, Yālū and Bayt Nūbā found shelter at Baytūniyā and in Ramallah{}. '
              'Some 5,500 people were driven out of the three villages, and Nayrūz writes that they were sent toward Ramallah{}. '
              'Our people abroad sent help. The Federation sent its relief through ʿAzīz Shāhīn, back in Ramallah since 1958, and about $24,000 passed through his hands in 1967–68 alone. '

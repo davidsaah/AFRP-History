@@ -1,5 +1,9 @@
 # Changelog
 
+## v136 — Cadora's pages are the printed pages (29 Nov 2026)
+
+David: "Yes" (re-pin every Cadora page). The book cited Cadora, *Remembering Ramallah* (2023), by the PDF page of the shelf copy. Wherever a note quotes him, the quotation was on the cited PDF page. That PDF scans printed pp. 48–49 twice (PDF 48–51) and pp. 62–63 twice (PDF 64–67). The printed page is the PDF page up to p. 49, two less from PDF 52 to 65, and four less from PDF 68 on; the page headers (PDF 60 = p. 58, PDF 93 = p. 89, PDF 125 = p. 121, PDF 160 = p. 156) confirm it. 61 page references (in the book and the Questions page) now give the printed page, and one more was corrected outright: the New York Young Men's Association of 1914 is on p. 76, not p. 81 (PDF 80). Left alone: pages up to 49 (the same either way), the Arabic edition of 1954, Cadora as cited by Shāhīn, al-Dabbāgh or Nayrūz, and the one note that already gave a printed page (p. 110, for 1561).
+
 ## v135 — the families, first batch (29 Nov 2026)
 
 David: "Keep going" (plan lot 3, the families). The 30 family hand-offs of 29 November (AI-Memory) hold 581 history notes. Most are about the tree or the diaspora clubs, and many are already in the book. This first batch adds the ones that change the history, each read again on its page:
