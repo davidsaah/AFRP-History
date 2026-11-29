@@ -4,6 +4,10 @@
 
 David: "Always want citation and fact checking on every point." The seven "What was happening" boxes from the Crusaders to Jordanian rule now carry a note on each of their three paragraphs, as chapter 12's do (v128): the UN's study *The Origins and Evolution of the Palestine Problem* (partition's 56 per cent to 32 per cent of the population; the measures of 1936–39), Rashid Khalidi (perhaps 5,000 killed in the revolt), Masalha, Pringle, Ḥammūdeh, Shaheen, Cadora, Nayrūz, Lauren Banko, Keesing's and *Time*, each read on its page. Lines no source supports are reworded: Britain's army "took Jerusalem" (not "invaded from Egypt"); "locusts spared no crop and hunger followed" (no "requisitions"); planes "came from Sarafand" (not "bombed"); "about half" the Palestinian population (Shaheen's "one-half"); "the town marched" against the Baghdad Pact (no source says students); the WWII uniforms named as the sources name them.
 
+## v132 — chapter 10 in one voice (29 Nov 2026)
+
+Chapter 10, "Emigration and the Mandate": the 43 bold-labelled add-on paragraphs now open as part of the story ("Their money rebuilt the town.", "Some did not come home.", "Behind the fifth candidate lay a quarrel."), with every fact and note kept. The 1932 conference of Orthodox Arab priests at Ramallah was printed twice, from two research rounds; it is now one paragraph, with both notes. The twelve "What was happening" box paragraphs keep their labels, as in chapter 12.
+
 ## v130 — chapters 9 and 7 in one voice (29 Nov 2026)
 
 Chapter 9 (the Ottoman town) and chapter 7 (Karak and the road) are retold in one voice by the chapter 12 method. No facts were dropped. Every story paragraph now carries a note with its source and page, and the notes were checked against the shelf texts where we hold them. Nothing in chapters 8, 10, 11 or 12 changed except note numbers.
@@ -102,21 +106,17 @@ Seetzen (1854) vol. I p. 411 read: on 24 March 1806 Greek Christians from Karak 
 
 Also (v122b): Ḥumaymāt placed just inside Karak's farmland by Musil III p. 88 (the northern boundary "from Khirbet Fuḥāra to Shīḥān"), so the 1806 tents stood by the town's own fields.
 
-
 ## v121 — the original texts (26 Nov 2026)
 
 Chapter 4 faith entry: cites Philostorgius (Walford 1855; Bidez 1913) and Sozomen (NPNF; Migne PG 67) directly; Robin 2021 on the 380–384 break and on Theophilus's mission (p. 186); the gods of al-Azd from the Book of Idols (Faris 1952), labelled inference for Ghassān; Faris file named in the swords note; al-Maʿlūf caution on Shahîd p. 333; the two Shahîd 1989 works told apart. LITERATURE.md: Shahîd's 1989 article now held.
-
 
 ## v120 — Shahîd, “Ghassān post Ghassān” (25 Nov 2026)
 
 Chapter 4, “When did we become Christian?”: adds Irfan Shahîd's 1989 chapter (from David's page photos). p. 333: the Ghassanids who stayed in Bilād al-Shām remained Christian, and many Christian families of the Ḥawrān, Lebanon and Jordan trace their descent to them. p. 327: Ghassanids who were Monophysite before Islam appear as Orthodox two centuries later.
 
-
 ## v119 — what we were before, and how the faith reached us (24 Nov 2026)
 
 - Chapter 4, "When did we become Christian?" gains four paragraphs: the faiths before (ʿAlmaqah in Yemen, Ḥimyar's turn to Judaism, the Arab idols, Aelia's Jupiter), how Christianity reached the Arabs (Theophilus, Ḥayyān of Najrān, Zokomos, the martyrs of Najrān), Ghassān's own church (St Sergius, Theodora's bishops, the swords at Manāt) and how the line became Greek Orthodox (Zahran after Rabbath; al-Btoush on Karak's see under Jerusalem). Sources: Robin 2002, Shahîd 1984/1989/2002, Masalha 2018, Zahran 2006, al-Btoush 2024, Ibn al-Kalbī (source note).
-
 
 ## v118 — when did we become Christian? (24 Nov 2026)
 
@@ -152,7 +152,6 @@ David: "the maps in the book need improvement".
 - On wide screens a margin note could run over the top of the next map (figures 3.3, 4.4, 11.5). Figures now start below any margin note beside them.
 - Captions said "the ochre circle/ring is the site of Ramallah", but the maps draw a red ring. Now "the red ring".
 
-
 ## v112 — Ṣabra's witnesses, his brothers, and "founded" (18 Nov 2026)
 David said yes to all three held rulings.
 - Ṣabra as Rāshid's brother: one Karak tradition written down three times (ʿAdnān 1953, Abū Rayya 1980, the Karak wheel 2024), adopted by Shāhīn (1982); not four independent witnesses. Mogannam's p. 18 argument is Shāhīn's.
@@ -175,13 +174,11 @@ David: "use all the literature to answer the question when you can resolve thing
 - Dissard to Cadora is half a century. The Ḥaddādīn rest at Maʿīn (Shāhīn's Arabic). Plateau Christian life "much reduced and possibly interrupted". The 1374 village is a queried reading. The 1553–54 register names the Kasābra, not the Ḥaddādīn.
 - Held for David: Ṣabra's witnesses, Ṣabra's brothers, the "founded fifteen centuries later" wording.
 
-
 ## v109 — desktop reading layout (18 Nov 2026)
 David: "the desktop view is hard to read, the mobile version is great". Screens 1000 px and wider only (src/desktop.py); phone and print untouched.
 - The phone's calm page reused on the desktop; one reading column of about 75 letters, larger and darker text.
 - From 1240 px: footnotes beside their paragraph in the right margin (sidenotes); figures a little wider than the text.
 - From 1600 px: a chapter list at the left edge that marks the chapter being read.
-
 
 ## v108 · 18 November 2026 · the review's last items
 
@@ -243,7 +240,6 @@ David, 18 Nov 2026: "Fold it in", then "everything is non-commercial" and "ok to
 - **Three charts** (src/build_figs9.py): the dead of the district by year, demolitions by year, and the share of the family tree born abroad by decade.
 - **Steadfast** (src/steadfast.py): the close of chapter 12 for younger readers, from the Steadfast doc: the four answers by era, the memorial (names to 1967, counts after), and the youth-group page. Budrus's "eight months" and the Qaddūra-camp line are left out for want of a source.
 
-
 ## v104 — 18 November 2026: the War list sources on the shelf
 
 David: "There were some new literature added to the literature folder … make sure that it is added to the shelf."
@@ -259,7 +255,6 @@ David: "There were some new literature added to the literature folder … make s
 - The bibliography's count is now 567 entries. Every file on the shelf is named in it.
 - Penny Johnson's two JPS articles came in with v102.
 - The pass is in Claud_Migration `literature_reorg/shelf_pass_4.py`. It never renames or deletes a source file. The `_Text` copies made by the War list work were already in place.
-
 
 ## v103 — 18 November 2026: photographs, charts and maps for the wars
 
@@ -886,7 +881,6 @@ photographic survey of the Ḥaram corpus on the Internet Archive, open access.
 
 **38 figures · 223 notes.** QA clean.
 
-
 ## v5.6 — 7 September 2026
 
 ### A Jesus section, an al-Bīra section, and a full audit
@@ -983,7 +977,6 @@ PCBS 2017 · Taha on the Palestinian Department of Antiquities.
 
 **38 figures · 219 notes · 1,844,165 bytes.** QA clean.
 
-
 ## v5.5 — 7 September 2026
 
 ### The Bible as a map of this district
@@ -1029,7 +1022,6 @@ all of them local.
 
 **37 figures · 187 notes · 1,765,492 bytes.** QA clean.
 
-
 ## v5.4 — 7 September 2026
 
 ### Who was on this ridge in 1000 BC — a new entry and two new plates
@@ -1070,7 +1062,6 @@ entry is untouched; nothing about the passion has been added, altered or removed
 from what the fourth edition carried.
 
 **36 figures · 181 notes · 1,738,007 bytes.**
-
 
 ## v5.3 — 21 August 2026
 
@@ -1116,7 +1107,6 @@ The claim is corrected in both places it appeared.
   1596–97 are printed in al-Furqān volume 6. What remains is buying it.
 - New §4b records the Ḥaram search and what would change the result — Little's
   catalogue index (print only) and the CALD database.
-
 
 ## v5.2 — 21 August 2026
 
@@ -1177,7 +1167,6 @@ without pretending it finds anybody of ours.
   scholar of the 1390s whose library survives item by item, a day's walk from
   this ridge and in the exact century our line is silent.
 
-
 ## v5.1 — 21 August 2026
 
 ### Ramallah's own people, told through their own scholarship
@@ -1212,7 +1201,6 @@ the people of this place rather than through the people who studied them.
 Also: the Philistine arrival is now described as **southern-European-related**
 ancestry of unpinned source in the Canaanite entry too, matching the correction
 already made in the Iron Age entry.
-
 
 ## v5 — 19 August 2026
 
