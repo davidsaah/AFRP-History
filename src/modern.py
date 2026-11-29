@@ -384,7 +384,7 @@ def apply(g):
             c('<i>al-Madīna News</i> (Amman), 6 October 2009: <span class="ar" dir="rtl">التمثيل العشائري: آل خلف، آل بدران، آل حرب (حدّادين فلسطين) / رام الله</span>, a series on the clans represented in Jordan’s governments, which gives the dates and traces each family through Shāhīn (1982) to the sons of Rāshid, and reports the dispute over which Jalīl Badrān was minister. ' + D('2009_AlMadina_Haddadin_of_Palestine_Ramallah.html') + '; the same series on Āl al-Zarw, 10 October 2009, for al-Zarw’s refusal in 1970; and its print edition, <i>al-Madīna</i> no. 175, 16 March 2009, p. 28, ' + D('2009_AbuGhneimeh_al-Haddadin_Ghassanids_of_Karak_al-Madina_175.pdf') + '. Every post and date here was checked against the Prime Ministry of Jordan’s database of ministers, pm.gov.jo (records 93, 97, 119, 127 and 192, read 26 November 2026), which lists al-Zarw as appointed and resigned on 19 April 1970. That Simʿān Dāwūd was of the al-Ballāṭ family of Ramallah is al-Madīna’s statement; the database gives only his name.')),
         plate('p045_3.jpg', 44, 'Ḥannā Khalaf of Ramallah addressing the Parliament of Jordan, 1961.')
         + plate('p337_2.jpg', 336, 'The Jordanian army band marches round al-Manāra and its five lion heads, probably in the 1960s.')
-        + _p('<b>The border raids.</b> The armistice line ran a few kilometres west of the town, and across it the Israeli army raided the villages of the district. '
+        + _p('The armistice line ran a few kilometres west of the town, and across it the Israeli army raided the villages of the district. '
              'On the night of <b>14–15 October 1953</b> it attacked <b>Qibya</b>, a village of what is now the Ramallah governorate, and killed sixty-nine people, most of them in their houses as they were blown up. '
              'Jordan laid the attack before the Security Council two days later{}. '
              'Three years on, on <b>10 October 1956</b>, a raid on Qalqīliya came days before Israel invaded Sinai on 29 October, in concert with Britain and France, the war the Arabs call the Tripartite Aggression{}. '
@@ -463,7 +463,7 @@ def apply(g):
         'to grind them again for bread; people searched the roads for orange peel to eat{}.'.format(c(NIR + ', p. 87.'), c(NIR + ', p. 87, from Fr Yūsuf Ḥarb.'))))
 
     add_body('The town guards itself', _p(
-        '<b>The battle of al-Maṣyūn.</b> Nayrūz tells the road war of early 1948 from the town’s side. A week after three Ramallah travellers were killed on the Jerusalem road, about twenty men from the settlement of ʿAṭarot, by Qalandiyā, lay in wait at dawn on the road to Rāfāt. '
+        'Nayrūz tells the road war of early 1948 from the town’s side, and its fight at al-Maṣyūn. A week after three Ramallah travellers were killed on the Jerusalem road, about twenty men from the settlement of ʿAṭarot, by Qalandiyā, lay in wait at dawn on the road to Rāfāt. '
         'A bus going from Ramallah to Jaffa drove into the ambush, and its ticket seller, a Ramallah man, was killed. As the attackers made their way back over the heights of al-Maṣyūn, close above the town, men of Ramallah and al-Bīra caught them, '
         'and young men came running from al-Bīra, al-Jīb, Baytūniyā, Rāfāt and al-Judayra. Qāsim al-Rīmāwī read the news on the radio from Ramallah. '
         'Nayrūz counts it the fight that took Ramallah off the list of towns to be taken{}.'.format(
@@ -573,13 +573,13 @@ def apply(g):
     # CHAPTER 11 ---------------------------------------------------------
     replace_in('Under the Jordanian crown',
         _p('<b>What we still don’t know.</b> What Ramallah did in the days of the Suez war of 1956, and in the protests after the raid on al-Samūʿ in November 1966.'),
-        _p('<b>Suez, 1956.</b> When Britain, France and Israel attacked Egypt, Ramallah drilled. Two photographs show the <b>National Security Force</b> in the town “at the time of the triple attack on Egypt.” '
+        _p('In 1956, when Britain, France and Israel attacked Egypt, Ramallah drilled. Two photographs show the <b>National Security Force</b> in the town “at the time of the triple attack on Egypt.” '
            'In them are the attorney <b>Ḥannā Saʿah</b>, George Shunnāra, Boulos Mogannam, the attorney ʿĪsā Qandaḥ and Elias Naṣrallah. Many of the men were refugees of 1948 living in Ramallah{}. '
            'The missionaries of the Evangelical Home left the town that year{}. '
            '“In Ramallah we rejoiced at Nasser’s decision to nationalize the Suez Canal,” Mourīd Barghūthī remembers, “and followed the news of Port Said and its resistance.” '
            'It came in a season of street politics in the town, against the Baghdad Pact and for the dismissal of Glubb Pasha{}.'.format(c(SH + ', p. 99.'), c(NIR + ', p. 369.'),
             c('Mourid Barghouti, <i>I Saw Ramallah</i> (1997), pp. 54–55, quoted in Arabic by ' + NIR + ', p. 402.')))
-        + _p('<b>al-Samūʿ, 1966.</b> After the Israeli raid on al-Samūʿ, near Hebron, in November 1966, the camps rose. At <b>al-Jalazūn</b>, north of the town, the Jordanian commander of the Ramallah brigade, Brigadier Kamāl al-Ṭāhir, put the protest down with what Jerusalem’s governor called “brutalities”{}. '
+        + _p('Ten years later came al-Samūʿ. After the Israeli raid on al-Samūʿ, near Hebron, in November 1966, the camps rose. At <b>al-Jalazūn</b>, north of the town, the Jordanian commander of the Ramallah brigade, Brigadier Kamāl al-Ṭāhir, put the protest down with what Jerusalem’s governor called “brutalities”{}. '
              'The wounded of the raid itself came north as well as south: United Nations observers saw “4 officers, 18 soldiers and 7 civilians who had been wounded” at the Hebron Government Hospital and “the Military Hospital in Ramallah.” '
              'The Federation’s magazine reported that Jordan passed its law of compulsory military service because of the raid{}. '
              'The town itself rose too. On 23 November, by the record of <i>Keesing’s</i>, some 5,000 refugees “demonstrating for arms and in support of Mr. Shukairy,” the head of the PLO, “fought a five-hour battle with troops and police,” and Ramallah was put under curfew the next day. '

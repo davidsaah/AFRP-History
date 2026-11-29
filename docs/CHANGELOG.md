@@ -24,6 +24,9 @@ David approved the pass. Chapter 12 ("1967 to now") is retold as one continuous 
 ## v129 — chapter 8 in one voice (29 Nov 2026)
 
 David: "Keep going" (the one-voice and citations plan, lot 1 and 2, one chapter at a time; chapter 12 is v128). Chapter 8, "The founding families": the sixteen bold-labelled add-on paragraphs now open as part of the story ("A decade before that feud, the town had sheltered a fugitive from Jerusalem…"), with every fact and note kept. The clan names gain their note (Shāhīn 1982, English text, p. 22, read on the page: the Sharaka "lived in the eastern (shark) part"; the Jaghab ox). One line no source supports ("a community that still organises its conventions in Detroit by these names") is softened to what can be said.
+## v131 — chapter 11 in one voice (29 Nov 2026)
+
+David: "What's next on the history" (this thread takes chapters 11 and 10; 12 is v128, 8 is v129, 9 and 7 are v130). Chapter 11, "1948 and after": the sixteen bold-labelled add-on paragraphs now open as part of the story ("Then came the march.", "The town took them in.", "On the site the work fell to ʿAzīz Shāhīn…"), with every fact and note kept. The "What was happening" boxes keep their three labels, as in chapter 12; their notes follow once v128's box-note mechanism is merged.
 
 ## v127.1 — more gaps filled from the shelf (28 Nov 2026)
 
