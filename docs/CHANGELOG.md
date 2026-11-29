@@ -21,6 +21,9 @@ David approved the pass. Chapter 12 ("1967 to now") is retold as one continuous 
 - Removed as unsourced: the Muqāṭaʿa as a 1930s Tegart fort and then Jordanian and Israeli headquarters (now "built by the British as a fortress in the 1940s", Jaber), and Arafat's office "from 1996" and home "from the end of 2001" (now Taraki p. 9 and Nayrūz p. 27 n. 30). The 2002 curfew sentence in the city entry and the second "We have found no list" box were duplicates and are merged.
 - The chapter epigraph is now attributed to Adania Shibli, *Jerusalem Quarterly* 26.
 - Report: /mnt/project-files/history/editorial/ch12_voice_v128_report.md.
+## v129 — chapter 8 in one voice (29 Nov 2026)
+
+David: "Keep going" (the one-voice and citations plan, lot 1 and 2, one chapter at a time; chapter 12 is v128). Chapter 8, "The founding families": the sixteen bold-labelled add-on paragraphs now open as part of the story ("A decade before that feud, the town had sheltered a fugitive from Jerusalem…"), with every fact and note kept. The clan names gain their note (Shāhīn 1982, English text, p. 22, read on the page: the Sharaka "lived in the eastern (shark) part"; the Jaghab ox). One line no source supports ("a community that still organises its conventions in Detroit by these names") is softened to what can be said.
 
 ## v127.1 — more gaps filled from the shelf (28 Nov 2026)
 
