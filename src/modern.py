@@ -66,7 +66,10 @@ CONTEXT_BOXES = [
     ('The registers begin', None, 'The Ottomans, 1516–1917',
      'The Ottoman Turks took Palestine from the Mamluks in 1516–17 and ruled it for four centuries from Istanbul. It was a distant empire that mostly wanted taxes and, later, soldiers.',
      'The Ottomans reached Ramallah through their tax registers, not their armies. Our families came up by way of Bayt Jālā and appear by name in 1562–63. The worst violence was local: the Qays–Yaman feuds, and the Egyptian occupation of 1831–40, which crushed the peasants’ revolt of 1834.',
-     'The registers are why we can trace our families back 460 years.'),
+     'The registers are why we can trace our families back 460 years.',
+     ('N. Shaheen, <i>A Pictorial History of Ramallah</i>, Part II (2005), ch. 4, p. 21: “The Turks conquered Palestine in 1516-17. In order to collect taxes from its inhabitants, they took five censuses”; and the chronology, p. 34: on 27 December 1917 “The British army occupies Ramallah.”',
+      'Shaheen (2005), p. 21, for the censuses, and Ḥammūdeh (2014), pp. 45–48, for the names of 1562 and the court record of 1561. The feuds and the revolt of 1834 are told, with their sources, in chapter 9; the years of the Egyptian occupation, 1831–40, rest on an earlier report.',
+      'Our count, from the register of 1562–63 to today.')),
     ('The war, the locusts', None, 'The First World War, 1914–1918',
      'The Ottomans joined Germany’s side. Britain invaded Palestine from Egypt. In 1917 Britain promised a “national home for the Jewish people” in Palestine, the Balfour Declaration, without asking the people who lived there.',
      'Men were drafted or hid in the wadis. Locusts and requisitions brought famine, and typhus followed: by Shaheen’s count about 30 per cent of the town died. For nine months the front line ran just north of Ramallah.',
@@ -469,9 +472,7 @@ def apply(g):
              'On 26, 27 and 29 May aircraft bombed the town, and above all the refugees at Baṭn al-Hawā. Jiryis Rayyān remembered a pedlar at al-Manāra killed by a shard, and the town sleeping more than a week under the olive trees{}.'.format(
             c(NIR + ', p. 99, from Jiryis Rayyān, born 1920 (interview, 23 July 2003).'))))
 
-    add_body('The peasants’ revolt of 1834', _p(
-        'Nayrūz keeps a place name from that year. <i>Maḥaṭṭ al-madāfiʿ</i>, “where the guns stood,” is the ground where the Friends Boys School stands today. '
-        'There, he writes, Ibrāhīm Pasha’s army set its cannon in 1834 and fired on the men of al-Bīra, who held Rās al-Ṭāḥūna in defence of their town{}.'.format(c(NIR + ', p. 93.'))))
+    # v130: the Maḥaṭṭ al-madāfiʿ paragraph is now told inside 'The peasants’ revolt of 1834' (build_v5.py).
 
     add_body('Elihu Grant writes the town down', _p(
         'Grant saw older Ramallah too. Nayrūz reports his account of rock-cut tombs in the garden of Dr Saʿdallāh al-Qassīs, near the Friends Girls School, reached by a horizontal passage and finely carved: '

@@ -1,5 +1,17 @@
 # Changelog
 
+## v130 — chapters 9 and 7 in one voice (29 Nov 2026)
+
+Chapter 9 (the Ottoman town) and chapter 7 (Karak and the road) are retold in one voice by the chapter 12 method. No facts were dropped. Every story paragraph now carries a note with its source and page, and the notes were checked against the shelf texts where we hold them. Nothing in chapters 8, 10, 11 or 12 changed except note numbers.
+- Chapter 9: 74 paragraphs before and 76 after. Paragraphs opening with a bold label went from 30 to 4: one is a name (Dr Maʿlouf) and three are "What we have found" answers. Paragraphs without a note went from 26 to 7: the epigraph, the bibliography line, the answers and the gaps. The add-on paragraphs of the revolt, church, schools, twin town, "How the town lived" and "The first doctors" are folded into their entries in date order. The Maḥaṭṭ al-madāfiʿ paragraph moved from src/modern.py into the revolt entry. Shāhīn notes now give printed English pages: the bride-price is at pp. 47–48 and 48–49, not 41–43, and the midwife is at p. 47, not p. 41. Gobat is printed as back in Jerusalem in 1846, with his Ramallah school at work from about 1848 or 1850 (Shāhīn), which keeps both dates. Removed as unsourced: "on the site of the first church of 1807". Cadora says the first church stood until 1951/52.
+- Chapter 7: 123 paragraphs before and 106 after. Bold labels went from 57 to 8: the three "What was happening" lines and five answers. Paragraphs without a note went from 70 to 9. The add-ons for "What the family remembers", "Karak was a Christian town", "Musil asked them himself", the Christian settlement, the registers, "When the Ḥaddādīn name enters the record" and "Two false leads" are folded into their entries. Duplicates merged:
+  - Cadora's account and "Cadora remembers the land";
+  - al-Maʿlūf's Adhraʿ line (now told once, in "When the Ḥaddādīn name enters the record");
+  - the stages of the move to Maʿīn.
+  The dated items in "When the Ḥaddādīn name enters the record" now run in date order (1806, 1812, 1867, 1879, 1905, the 1920s, 1934, 1979). Two correction boxes in "Who was Rāshid’s father?" are now plain paragraphs. The Ottoman "What was happening" box now carries notes.
+- No year or number present before is missing after, in either chapter.
+- Report: /mnt/project-files/history/editorial/ch9_7_voice_v130_report.md.
+
 ## v128 — chapter 12 in one voice (29 Nov 2026)
 
 David approved the pass. Chapter 12 ("1967 to now") is retold as one continuous story in one voice, with no facts dropped, and every paragraph now carries a note with its source and page (or URL and date read).
