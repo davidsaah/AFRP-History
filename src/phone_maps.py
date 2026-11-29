@@ -90,6 +90,12 @@ class Live:
                 d = dict(re.findall(r'([\w-]+)="([^"]*)"', a))
                 w = float(d['width'])
                 self.marks.append((float(d['x']) + w / 2, float(d['y']) + w / 2, w * .72))
+            elif 'data-mark="seat"' in a:
+                # v138: a shaykh's seat drawn as a placed mark (src/visuals_v138.py)
+                d = dict(re.findall(r'([\w-]+)="([^"]*)"', a))
+                w = float(d['width'])
+                if w < 14:
+                    self.marks.append((float(d['x']) + w / 2, float(d['y']) + w / 2, w * .6))
         # leader lines: a two-point path or line with one end in a panel
         self.leaders = []
         for m in re.finditer(r'<path d="M([-\d.]+)[ ,]([-\d.]+) L([-\d.]+)[ ,]([-\d.]+)"([^>]*)/?>', svg):

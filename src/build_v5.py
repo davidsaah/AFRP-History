@@ -4827,6 +4827,7 @@ WWSDK_RE = re.compile(r'<p><b>What we still don’t know\.</b>\s*(.*?)</p>', re.
 import answers as ANSWERS_V107   # v107: src/answers.py
 import modern; modern.apply(globals())   # v83: 1914 to today (src/modern.py)
 import families_v135; families_v135.apply(globals())   # v135.1: the clan hand-offs, woven in (src/families_v135.py)
+import visuals_v138; visuals_v138.apply(globals())   # v138: lot 4, visuals for the thin chapters (src/visuals_v138.py)
 # v97: the film's plates for the entries modern.py adds, set the same way as the others.
 _late = {}
 for key in _LATE97:
@@ -5209,16 +5210,17 @@ def renumber(body, cites):
     return body, [cites[old_n - 1] for old_n in order], fign[0]
 
 FIG_KINDS = [  # by the start of the title
- ('Map', ('Where the newcomers came from', 'Five lights in the silence', 'June 1967: the occupation')),
+ ('Map', ('Where the newcomers came from', 'Five lights in the silence', 'June 1967: the occupation', 'The town and its neighbours')),
  ('Map', ('The oldest ground', 'The ridge in the Iron Age', 'The roads he used', 'The district when Rome',
           '“They scattered', 'The road, and the ground', 'The hills around Ramallah', 'The road the family',
           'Where Ramallah went', 'The town, as Shāhīn', 'Where the road stopped', 'The Saah builders', 'The front, March to September 1918', 'The armistice line and the raids')),
  ('Timeline', ('Six sovereigns', 'The dam, and a date', 'Who ruled, and who stayed', 'Five datings',
-               'Six denominations', 'The Ḥaddādīn and the Ḥalasa', 'The dark half-decade')),
+               'Six denominations', 'The Ḥaddādīn and the Ḥalasa', 'The dark half-decade',
+               'Who wrote the ridge down', 'Ghassān after al-Ḥārith', 'The hill on paper')),
  ('Table', ('The chain, link by link', 'Every biblical place', 'The same people, nine years', 'John Mogannam')),
  ('Chart', ('The dead of the district', 'Homes torn down', 'Born abroad: each war', 'A line to Adam', 'The highlands fill up', 'Forty-five is the wrong', 'The households, counted',
             'The ladder of a day', 'Every number anyone', 'The family’s account', 'Karak’s Christians',
-            'The emigration', 'The population, one honest', 'The camps, with', 'What the land gave', 'One hill, in thirds', 'The settlements around Ramallah', 'A century of wars')),
+            'The emigration', 'The population, one honest', 'The ridge, measured', 'The schools of 1903', 'The camps, with', 'What the land gave', 'One hill, in thirds', 'The settlements around Ramallah', 'A century of wars')),
 ]
 def fig_kind(title):
     plain = re.sub(r'<[^>]+>', '', title)
