@@ -219,21 +219,9 @@ ADD70 = {
  'The name appears in 1186': [lambda: _P(
   "The register that runs to 1531–32 gives Ramallah a revenue of 500 akçe; Ḥammūdeh reports no count of households from it. So the hill was settled again between 1528 and 1532. In all these registers no lord of Ramallah is ever named. Its revenue stayed with the two sanctuaries and was managed by their officers: Ḥammūdeh names Muḥammad ibn Mūsā al-Kurdī, “the endowment collector for the two sites,” and Muḥammad Jalabī, “overseer of the two holy sanctuaries.” Al-Bīra next door was different. In the court case of 1565 it is the <i>tīmār</i>, the military fief, of one Muṣṭafā Bey. <b>Ramallah had no lord, and its neighbour did</b>{n}.",
   "Ḥammūdeh (2014), pp. 41–43, for register T.D. 131 and the two officers; the IRCICA edition of sijill 48, printed p. 54, for al-Bīra as Muṣṭafā Bey’s <i>tīmār</i>.")],
- 'Karak was a Christian town': [lambda: _P(
-  "<b>One endowment at both ends of the road.</b> The Ottoman registers of 1548 and 1596 list, in the district of Karak, a share for the sanctuary of Abraham at Hebron: 2,000 akçe, then 2,500. This is the endowment that owned the hill of Ramallah. It is not evidence that anyone moved. By inference it shows only that, in the decades when our tradition has the family on the road, one endowment’s collectors worked at both ends of it{n}.",
-  "The entry “Hisse-i Vakf-ı Hz. Halîl” in the Karak registers, as published in <i>GTTAD</i> (2023), p. 187, read online. Jordanian scholarship reads the register of 1596 as this book does, 78 Muslim and 103 Christian households at Karak: Al Btoush (2024), in a University of Jordan journal, citing Hind Abū al-Shaʿr.")],
- 'When the Ḥaddādīn name enters the record': [lambda: _P(
-  "<b>They went back and forth.</b> Frederick Peake, writing of the Christian clans of Transjordan, says: “Most of the Christian clans hail from Palestine … In el-Karak, many of them have come from Hebron, Bethlehem and Jerusalem.” Heikki Palva, who quotes him, adds that the clans’ claims of Ghassanid origin are as impossible to prove as the Muslim clans’ claims of Bedouin descent. Set beside Burckhardt, this does not refute our tradition. It shows that Christian families moved in both directions between Karak and the Jerusalem hills, over centuries, and ours may have done both{n}.",
-  "Heikki Palva, in the <i>Journal of Arabic and Islamic Studies</i> 8 (2008), pp. 54–55, quoting Peake. Read online;")],
  'The registers begin': [lambda: _P(
   "Two small facts from the same papers. A second group called Kasābra is recorded at Dayr Abān, also “from Khirbat Kusbar.” So the name marks people who came from Kusbār, not one family. And a man of al-Bīra called Ḥijāz ibn Ḥusayn appears in a court record of 947 AH, 1540–41. It is a father’s name and no more. It neither supports nor contradicts al-Bīra’s own tradition of its Ḥusayn founders{n}.",
   "Ḥammūdeh (2014), pp. 41–42 and his discussion of the Kasābra.")],
- 'The registers do give names': [lambda: _P(
-  "<b>Two court records put the names on the hill.</b> Ḥammūdeh found them in the Jerusalem registers. On 27 November 1604 the court recorded a reconciliation between ʿUbayd ibn Ghānim “of the clan of the sons of Hadid” and Muṣliḥ ibn Ibrāhīm “of the sons of al-Naqqāsh,” both Christians of Ramallah. On 3 July 1605 it names “Muṣliḥ son of the Christian Shuqayr, from the families of Ramallah.” These are the only mentions of the town in the court records we have between 1596 and 1800. They put a Ḥadīd clan and a Shuqayr here within forty-three years of the register of 1562, where Shuqayr is missing. They bear on whether the old name was Ḥadīd or Ḥaddād. They do not settle it{n}.",
-  "Sijill 84, p. 541, and sijill 85, p. 188, as Ḥammūdeh (2014) reports them at p. 49 and in his notes 74 and 76. The registers themselves are unpublished.")],
- 'The Christian settlement of 1561–62': [lambda: _P(
-  "The case of 1565 also drew the town’s edges. The judge went out to the ground in person. Ramallah’s limits were set at Dayr Fazṭām to the south, the “Roman” chain wall along the road to the east, and Burj Salmiya to the north. Ḥammūdeh’s English prints the southern limit as “Dayr Qurtam,” and the reading of that word is not settled. The same volume names a Ramallah man, Ḥammād ibn Aḥmad, in 1566{n}.",
-  "The IRCICA edition of sijill 48, printed p. 54, read from the page images on 9 November 2026.")],
  'Feuds, a pasha and a faction': [lambda: _P(
   "<b>The ʿAzzouz incident, as the town tells it.</b> A marriage was refused in a Hānī family, and the killing followed. The whole town left. The Shakara went to Baytūniyā, the Sharaka to Beit Ijza, the Jaghab to Silwad, the Yousef to Abu Qash, the Hasasneh to ʿAin Yabroud, the ʿAwwād to Mazraʿa al-Gharbiyya, the Ibrahim to Mazraʿa al-Sharqiyya and the Jirius to al-Fandaqumiyya. They were home within the year, and the ʿAzzouz who survived joined the Jaghab. This is oral tradition, written down by Cadora in 1954. No outside source confirms it{n}.",
   "Shāhīn (1982), pp. 33–34, after Cadora (1954), Arabic edition p. 59 (pp. 40–41 of the 2023 edition); Shaheen (2005), p. 18, for the ʿAzzouz joining the Jaghab."),
@@ -321,12 +309,6 @@ ADD72 = {
  'Ramallah becomes a city, clan by clan': [lambda: _P(
   "Cadora, who later sat in the mayor’s chair himself, gives the day: the municipality was “established on April 1, 1908,” and Elias ʿAudeh served as mayor from 1908 to 1921{n}.",
   "Cadora, <i>Remembering Ramallah</i>, p. 65.")],
- 'Musil asked them himself': [lambda: _P(
-  "<b>What Peake’s Arabic edition adds.</b> Peake’s Arabic volume of 1935 gives two Karak entries that touch this table. Of al-Ḥalasa he writes that “they are said to be the sons of an Egyptian who came to Karak and married a girl of the Ḥaddādīn clan; their rite is Greek Orthodox; they live in Karak and the village of Ḥammūd, and they have kin in Nazareth called al-Ḥanādisa.” So one Karak Christian clan kept kin west of the Jordan. Of al-Ṭanāshāt he says the opposite of Musil. Musil counts them among the old lineages “who built the town”; Peake lists them under a Muslim clan, “descendants of one of the old Ottoman officials.” We print both views by name. Cadora’s Sheikh Ṭanāsh, who flees with Rāshid, belongs to this same name{n}.",
-  "F. G. Peake, <span class='ar'>تاريخ شرقي الأردن وقبائلها</span> (Jerusalem, 1935), p. 351, page image read: <span class='ar' dir='rtl'>يقال انهم ابناء رجل مصري قدم الى الكرك وتزوج فتاة من عشيرة الحدادين، ومذهبهم روم ارثودكس. يقطنون في الكرك وقرية حمود ولهم اقارب في الناصرة يدعون بالحنادسه</span>; for al-Ṭanāshāt, <span class='ar' dir='rtl'>من اعقاب أحد الموظفين العثمانيين القدماء</span>."),
-  lambda: _P(
-  "<b>Peake’s two Ḥaddādīn.</b> Peake’s own Ḥaddādīn entries sit among the Christians of the al-Salṭ district, and there are two of them. The Orthodox Ḥaddādīn “come from Ḥawrān, and were given this name because they work at smithing,” about seventy souls. The Protestant Ḥaddādīn he describes from Iskandar al-Maʿlūf’s <i>Mashāhīr al-Milla</i>: “the Ḥaddādīn are of the Ghassanids,” once living at Biskintā on Mount Ṣannīn, from where branches spread to Lebanon’s Ḥaddād, Muslim, Ṣāyigh, Kūrī and Riyāshī families, and an East Jordan branch to ʿAnbeh, Samūʿ, Khanzīra and Dayr Abū Saʿīd near ʿAjlūn, and to al-Salṭ. This is a Lebanese family tradition about one Ḥaddādīn line, not about Karak or Ramallah, but it is the same claim of Ghassanid descent that our families tell, written down in Transjordan in 1935. ʿĪsā Iskandar al-Maʿlūf’s family history of 1907 confirms that it is a different family: this Ḥaddād line came from Adhraʿ in the Ḥawrān to al-Furzul in the sixteenth century, and some of it moved on to Biskintā{n}.",
-  "Peake (1935), p. 246, page image read: <span class='ar' dir='rtl'>الحدادين (روم ارثودكس) — أصلهم من حوران وأطلق عليهم هذا الاسم لأنهم يشتغلون بصناعة الحدادة</span>; <span class='ar' dir='rtl'>الحدادين (بروتستانت) — جاء في كتاب مشاهير الملة لاسكندر المعلوف أن الحدادين من الغساسنة</span>. Al-Maʿlūf, <i>Dawānī al-quṭūf</i> (1907–08), p. 179, for the family’s road from Adhraʿ. " + D('1907_Maalouf_Dawani_al-Qutuf_fi_Tarikh_Bani_al-Maaluf.pdf'))],
  'The revolt reaches the town': [lambda: _P(
   "<b>The officer who was killed.</b> The British police officer killed on 1 October has a name. The Palestine Police report for 1938 lists, among the British police killed that year, “Assistant Inspector W. E. Birch. Killed by unknown persons during an engagement at Ramallah on 1st October.” The Quaker teacher knew him. On 8 October she wrote: “Of the British, only one, our friend, Sargent Birch, was killed. He had taken refuge in the house of our laundress, where the Arabs shot him down and burned the house. The poor widow who owned it had worked years and just finished building her home.” So one house that burned that day can be named by its owner’s work, though not by her name, and it burned in the fight, not by a British demolition order. The next day “burned houses were still smoldering.” She adds that the roads “had been blocked off with rocks so that British armored cars couldn’t get by,” and the telephone wires were cut. Cadora, writing in Ramallah, tells the same day from the town’s side: the rebels under ʿUmar al-Nūbānī took the police station, and “a British police inspector and an Arab policeman were killed.” Troops came from Jerusalem and planes from Sarafand, thirty Arabs died, and the rebels brought down a British plane near Bayt ʿŪr{n}.",
   "Palestine Police, <i>Annual Administrative Report 1938</i>, s. 17(a), British entry 7, page image read. McDowell, <i>Notes from Ramallah, 1939</i>, printed pp. 14–17. " + D('1939_McDowell_Notes_from_Ramallah.pdf') + ". Cadora, <i>Remembering Ramallah</i>, p. 57."),
@@ -524,27 +506,9 @@ ADD75 = {
  'The silence starts later than the chart': [lambda: _P(
   "<b>The king on the Karak road, about 600.</b> Shahîd gives one more text from after the restoration. The poet Ḥātim al-Ṭāʾī, about 600, found the Ghassanid king “south of the Sharāt … from Maʾāb to Zughar,” that is, from Rabba to the south end of the Dead Sea. Shahîd writes of “the road that leads from Karak to the Dead Sea and south to Zogar … This was the Ghassānid territory, visited by the poet Ḥātim ca. 600.” Karak lies on that road between the two places. The poet does not name it, so tying Karak itself to the king is our inference{n}.",
   "Shahîd, BASIC II.1 (2002), pp. 247–248, and p. 112 n. 137. " + D('2002_Shahid_Byzantium_and_the_Arabs_6th_Century_v2p1.pdf') + '.')],
- 'What the family remembers': [lambda: _P(
-  "<b>The oldest outside witness to the origin, 1907.</b> Two years after Dissard, a Lebanese historian wrote Ramallah’s origin into a footnote. ʿĪsā Iskandar al-Maʿlūf, writing the history of his own family, stopped at the name Rām Allāh: <span class='ar' dir='rtl'>وسكانها مسيحيون عددهم نحو الفين اصلهم من الكرك والشوبك وهم قسمان الحدادون والشراقيون (اي سكان الجهة الشرقية) وكان بينهم عند مجيئهم من الكرك اسرة اسلامية سكنت البيرة</span>, “its people are Christians, about two thousand, whose origin is from Karak and Shawbak. They are two divisions, the Ḥaddādūn and the Sharāqiyyūn, that is, the people of the eastern side. With them, when they came from Karak, was a Muslim family that settled al-Bīra.” <b>It is the earliest written record we hold of the Karak and Shawbak origin, the two halves of the town and the Muslim family at al-Bīra</b>, and it was written by a man with no stake in Ramallah, forty-seven years before Cadora. One more thing is worth noticing. Al-Maʿlūf was busy proving a Ghassanid descent for his own family, and he makes no such claim for Ramallah’s. That supports what we argue elsewhere: our families’ claim was not borrowed from the al-Maʿlūfs{n}.",
-  "ʿĪsā Iskandar al-Maʿlūf, <span class='ar'>دواني القطوف في تاريخ بني المعلوف</span> (Baabda, 1907–08), p. 371 n. 1, page image read; the same note gives the town’s olives, vines, figs and schools, about three hours from Jerusalem. For his own family’s claim, p. 73: <span class='ar' dir='rtl'>وانتهت بقاياها الى الاسر النصرانية الى اليوم ولاسيما في الاسرة المعلوفية</span>. " + D('1907_Maalouf_Dawani_al-Qutuf_fi_Tarikh_Bani_al-Maaluf.pdf') + ', with a searchable copy, ' + D('1907_Maalouf_Dawani_al-Qutuf_fi_Tarikh_Bani_al-Maaluf_OCR.pdf') + '.'),
-  lambda: _P(
-  "<b>Karak was not the first home the family remembered.</b> ʿAdnān al-Ḥaddādīn’s account of 1953 has them at the spring of Udhruḥ near Maʿān, then spreading to Shawbak, and settling at Karak “at the beginning of the sixteenth century.” Shawbak and Karak were one district under one shaykh, and the Karak Christians held land at both. A Shawbak tradition, printed by al-Rawāshida, says the flight itself began at Shawbak, at the village of al-Maqāriʿiyya, where land is still called Khirbat al-Ḥaddādīn. Most tellings, and al-Maʿlūf in 1907, have Rāshid leave from Karak. The Ottoman registers name no one, but they put Christians “from al-Karak” on the land at Kusbār after 1539 and at Bayt Jālā by 1553{n}.",
-  "ʿAdnān al-Ḥaddādīn, 8 August 1953, as printed by Shāhīn, <i>Kashf al-Niqāb</i> (1982), English text pp. 16–17, Arabic PDF pp. 18–19: <span class='ar' dir='rtl'>هاجرت من أذرح الى الشوبك ومنها الى الكرك</span>. Shāhīn’s English writes “Edreh, twenty miles west of Maʿān”; <b>that this is Udhruḥ is our inference</b> from the distance. One district under one shaykh: Kaddoura (1954) via Shāhīn, English pp. 20–21, “chief of the Shoubek and El Karak district”; land at both: Cadora, <i>Remembering Ramallah</i>, p. 33. The Shawbak tradition: Muḥammad Ismāʿīl al-Rawāshida, <span class='ar'>الشوبك… الأرض والإنسان</span>, from Capt. Muḥammad ʿAlī al-Ghanmiyyīn, interviewed 27 March 2000, as reported in <i>al-Madīna News</i>, 6 October 2009, " + D('2009_AlMadina_Haddadin_of_Palestine_Ramallah.html') + "; Ibrāhīm Salāma Khūrī, on ʿAyn ʿArīk, in the same report, also has Rāshid come from Shawbak. The registers: Sāmiḥ Ḥammūdeh, <i>Jerusalem Quarterly</i> 59 (2014), pp. 44–45: Kusbār was idle land to 1538–39 and “cannot have been populated prior to 1539”; 36 households of the “Christian Kasābra group” at Bayt Jālā in 961/1553–54.")],
- 'Karak was a Christian town': [lambda: _P(
-  "<b>One claim about the Mamluk years rests on our clan book.</b> Yasmine Zahran, a Palestinian archaeologist born in Ramallah, writes that “in 1300 they found favour with the Mamluks and were the only Christians exempt from wearing the head-dress prescribed for Christians and Jews,” and that “many Haddadeen under the Mamluks lived in Cairo and worked in the sugar industry.” Her source is not a Mamluk text. It is the Arabic history of the Ḥaddādīn clans of 1991, pp. 25–26. Al-Nuwayrī, above, gives the exemption to all the Christians of Karak and Shawbak, not to the Ḥaddādīn alone; the narrowing may be the clan book’s (our inference). The Cairo sugar trade has no other source we know. We print it as the clan’s own tradition, and the book is worth finding{n}.",
-  "Yasmine Zahran, <i>Ghassan Resurrected</i> (2006), p. 150 and n. 45 (“Haddadeen, K.M.A., 1992, pp. 25, 26”). " + D('2006_Zahran_Ghassan_Resurrected.pdf') + '.'),
-  lambda: _P(
-  "<b>The Christian quarter and its church.</b> In the nineteenth century the Christians held the north-north-east third of Karak, and in the town’s politics they stood with the Western alliance, the Gharābā, “not on particularly good terms with the Majali.” Their bishop was a Greek. The metropolitan of Karak visited “every five or six years” and took his income in kind through priests sent from Jerusalem. The parish priest and the deacon were local men, often succeeding father to son, and the seminary of the Holy Cross took Arab students only from the early 1850s. In 1842 the Russian Uspenski came to win over “the Arab clergy, which was in open conflict with its Hellenic hierarchy,” and a new church was consecrated in 1849 with Russian money. When Tristram came in 1872, the schoolmaster was “a native of Kerak … educated at the convent of the Holy Cross at Jerusalem,” in a plain room with matting and books from the Church Missionary Society. <b>This is the Arab-against-Greek struggle of our own church, seen at the family’s place of origin</b>{n}.",
-  "Thomas Connell, <i>Colonial Ottomanism in al-Karak</i> (MA thesis, American University of Beirut, 2022), p. 75; Géraldine Chatelard, <i>Briser la mosaïque</i> (thesis, 2000), PDF pp. 40–41, citing Burckhardt; H. B. Tristram, <i>The Land of Moab</i> (London, 1873), pp. 94–98. " + D('2022_Connell_Colonial_Ottomanism_in_al-Karak_1893-1918_MA_AUB.pdf') + ', ' + D('2000_Chatelard_Briser_la_mosaique_Chretiens_de_Madaba_1870-1997_these.pdf') + ', ' + D('1873_Tristram_The_Land_of_Moab.pdf') + '.'),
-  lambda: _P(
-  "<b>The road was used both ways, and by our town too.</b> When Mādabā was resettled from 1880, the new town “drew in particular peasants from the Christian villages of Palestine: Bethlehem, Beit Jala or Ramallah,” who came as sharecroppers, and some stayed and married there. Karak had its own precedent for a whole clan leaving: in 1880 the ʿAzayzāt went to Mādabā after one of their daughters was carried off by a Muslim of the Ṣarāyra. A squeezed Christian lineage left as a body, and part of it often came back. That is the shape of the Rāshid and Ṣabra story too, though the likeness is our inference{n}.",
-  "Chatelard (2000), PDF p. 84, citing Jaussen (1908), pp. 241–242; Jaussen (1908), appendix C, « Exode des ʿAzeizât », pp. 417–421. " + D('1908_Jaussen_Coutumes_des_Arabes_au_pays_de_Moab.pdf') + '.')],
  'New families arrive': [lambda: _P(
   "<b>A second road for the Ḥishmeh.</b> Peake’s Arabic volume of 1935 gives another origin. Under al-Sawāqir of Shaṭnā he tells of four brothers from a village in Jabal ʿAjlūn. One “settled at the village of Burqīn in Palestine, then moved to Ramallah: he is the ancestor of Dār Ḥishmeh.” Another went to al-Reina, as ancestor of Dār al-Sakrān. So there are two accounts: the family’s, through Safad and the Saah daughter, and Peake’s, through ʿAjlūn and Burqīn. We print both by name{n}.",
   "Peake (1935), p. 284, page image read: <span class='ar' dir='rtl'>استوطن … قرية برقين بفلسطين ثم هاجر الى رام الله وهو جد دار حشمه</span>. " + D('1935_Peake_Tarikh_sharqi_al-Urdun_wa-qabailiha.pdf') + '.')],
- 'Two false leads': [lambda: _P(
-  "<b>What Haddadin’s book says.</b> Munther Haddadin names the Ḥaddādīn, with the Qaʿwār, among Jordan’s Ghassanid families, and writes that the clan’s “origins are in Shawbak.” He says the Ghassanids of Palestine, “most of whose origins go back to the Ḥaddādīn in Jordan,” founded the Ramallah Club in America, citing Zahran. And he is frank about the evidence: many Arab claims to Ghassanid descent are “not based on evidence,” though the tradition is strong among Christian families. His statement that the Ḥaddādīn rebuilt Karak in 650 has no source behind it, since Zahran does not give that year, and we do not use it{n}.",
-  "Munther Haddadin, <span class='ar'>دولة الغساسنة؛ أصيلها ورحيلها</span> (Amman, 2024), pp. 155–156: <span class='ar' dir='rtl'>وعشيرة الحدادين وأصولها في الشوبك</span>; <span class='ar' dir='rtl'>فالغساسنة من فلسطين (ومعظمهم تعود أصولهم إلى الحدادين في الأردن) أسسوا نادي رام الله</span>; <span class='ar' dir='rtl'>غير مستندة إلى دليل</span>. " + D('2024_Haddadin_Dawlat_al-Ghasasina_SCAN.pdf') + '.')],
 }
 
 
@@ -2155,20 +2119,22 @@ CH(11)
 
 sect('And in our own line', 'One name, carried by tradition alone, at the far edge of the void')
 ent('about 1500', 'oral', True, 'Rāshid al-Ḥaddādīn',
- f"""Around 1500, the family remembers, our people still lived across the Jordan, at Karak. Within a generation the Ottomans would rule this land and begin counting every household in it. <b>Rāshid al-Ḥaddādīn, generation 66, is the last ancestor our family’s own texts name, and the first whose children a document reaches.</b> He himself is in no register. The earliest Ottoman survey of this district, made in 1525–28, comes a generation after his time. The family chart ends at his name. ʿAzīz Shāhīn, in his Arabic history of the town (1982), prints the family’s two accounts of his road, and then weighs them{c('Shāhīn (1982), ch. 1, printing ʿAdnān al-Ḥaddādīn’s 1953 manuscript account and Joseph Jiryes Cadora’s 1954 account, with his own adjudication.')}.""",
+ f"""Around 1500, the family remembers, our people still lived across the Jordan, at Karak. Within a generation the Ottomans would rule this land and begin counting every household in it. <b>Rāshid al-Ḥaddādīn, generation 66, is the last ancestor our family’s own texts name, and the first whose children a document reaches.</b> He himself is in no register. The earliest Ottoman survey of this district, made in 1525–28, comes a generation after his time. The family chart ends at his name. ʿAzīz Shāhīn, in his Arabic history of the town (1982), prints the family’s two accounts of his road, and then weighs them{c('Shāhīn (1982), ch. 1, printing ʿAdnān al-Ḥaddādīn’s 1953 manuscript account and Joseph Jiryes Cadora’s 1954 account, with his own adjudication; English section, pp. 16–21.')}.""",
  f"""
-<p><b>The Ḥaddādīn account.</b> The family live at Shawbak and Karak among the Kaysoom, the ruling tribes of the plateau. The
+<p>In ʿAdnān al-Ḥaddādīn’s account, the family live at Shawbak and Karak among the Kaysoom, the ruling tribes of the plateau. The
 chief demands a Christian daughter for his Muslim son. Sabra Haddad answers with the unsalted feast,
 a meal without salt, which binds no one to keep faith:
 <i>“Treachery, O Haddad!”</i> The clan flees by night across al-Lisān, the ford of the Dead Sea, to
-Ḥalḥūl, and then to the Bayt Jālā country.</p>
-<p><b>The Cadora account.</b> Rāshid is a blacksmith, a <i>ḥaddād</i> in Arabic. He plants forged
+Ḥalḥūl, and then to the Bayt Jālā country{c(_SHA82 + ', pp. 17–18, printing ʿAdnān al-Ḥaddādīn’s account of 8 August 1953: “the Haddadeen settled in El Karak with the Kaysoom tribes all around them”; Sabra “instructed the womenfolk to put no salt in the food”; “Treachery, O Haddad, treachery!”; “into Palestine by way of El Lisan”; “The escapees reached Halhoul, near Hebron.”')}.</p>
+<p>In Cadora’s account, Rāshid is a blacksmith, a <i>ḥaddād</i> in Arabic. He plants forged
 blades in the ford, so that the pursuers’ horses turn the water red. He settles first at al-Bīra beside
-Sheikh Ṭanāsh. Then he buys the wooded hill next door from the Ghazāwneh, for the sake of kindling for
-his forge.</p>
+Sheikh Ṭanāsh. Then he buys the wooded hill next door from the Ghazāwneh, “the original Bireh natives,” for the
+sake of kindling for his forge. Cadora makes Sheikh Ṭanāsh of Karak, who fled with Rāshid, the father
+of the Ḥusayn clan at al-Bīra. Rāshid goes back to Karak and leaves his five sons, who divide the land
+in fifths, as the next chapter tells{c(_SHA82 + ', p. 21, Cadora’s account: Rashed “made swords, spears, and other sharp instruments” and planted them at El Lisan; the horses “began bleeding. The water turned red”; “Sheik Tanash became the father of the Hussein clan in Bireh”; Ramallah “had plenty of wood to kindle for his blacksmith trade. He purchased the area of Ramallah from the Ghazawneh clan who were the original Bireh natives”; Rashed “returned to El Karak, leaving his five sons behind.” Joseph Jiryes Cadora, <i>History of the City of Ramallah</i> (New York, 1954), as printed in N. Shaheen (2005), ch. 3, pp. 17–18. Shaheen notes where Cadora differs from ʿAdnān: the girl is Rāshid’s daughter, Rāshid returns to Karak, and Ṣabra is Rāshid’s son. The two accounts name different founders for the Ḥusayn clan of al-Bīra — al-Banawiyya’s Ḥusayn or Sheikh Ṭanāsh.')}.</p>
 <p>Shāhīn weighs both and decides. The eldest son was named Haddad, and that is where the name
 <i>Hadadeh</i> comes from. <b>Sabra was Rāshid’s brother.</b> He returned to Karak, where the Karak
-Ḥaddādīn still count themselves his line.</p>
+Ḥaddādīn still count themselves his line{c(_SHA82 + ', p. 21: “it appears that Sabra Haddad was the one who returned to El Karak … all the Haddadeen in El Karak claim that they are Sabra’s descendants”; “the name of Rashed’s oldest son was Haddad and not Sabra, since the name of the clan from which the five sons descended became known as the Hadadeh. Thus Sabra was Rashed’s brother.”')}.</p>
 {fig(ATLAS.fig_karak(),'The road the family actually walked',
  'Karak to the ridge in three moves: one documented, one carried by a name, and one by tradition. Bayt Jālā to Ramallah is in the registers name by name; Kusbār is carried by the name al-Kasābra; Karak to Kusbār is the family’s memory alone. The southern anchors are the plateau’s Christian record: Shawbak, Karak, and Gharandal, where Ghassān is named in 890. The northern legs are carried by the Ottoman registers. The tradition’s Ḥalḥūl matches the registers’ Kusbār-by-Ḥalḥūl. The tradition’s Bayt Jālā stage is where the 1553–54 defter, the Ottoman tax register, finds the group. The tradition’s purchase matches endowment land acquiring an owner. Two memories and a tax ledger tell one story in three voices.',
  'Hammoudeh, Jerusalem Quarterly 59 (2014); Hütteroth and Abdulfattah (1977); Piccirillo (2001); al-Yaʿqūbī.')}"""),
@@ -2176,14 +2142,14 @@ his forge.</p>
 ent('1953 · as remembered', 'oral', False, 'What the family remembers',
  f"""<b>In 1953 the town sent two teachers across the Jordan to ask the Ḥaddādīn where Ramallah came from.</b> Mayor Dr Jalīl Badrān sent Khalīl Abū Rayya and ʿAbdallah Mogannam. They came back with ʿAdnān al-Ḥaddādīn’s written account, which is still on file at Ramallah city hall{c('Naseeb Shaheen, <i>A Pictorial History of Ramallah, Part II</i> (Birzeit University Press, 2005), ch. 1, p. 10. Shaheen says the ʿAdnān and Cadora accounts in his chapters 2–3 are taken from ʿAzeez Shāhīn’s book of the family trees (1982).')}. Everything here is our family’s own memory, and we give it as memory.""",
  f"""
-<p><b>Ṣabra had three brothers</b> (Shāhīn’s English; his Arabic says four). In ʿAdnān’s account the brothers come down from Karak together.
+<p>Karak was not the first home the family remembered. ʿAdnān al-Ḥaddādīn’s account of 1953 has them at the spring of Udhruḥ near Maʿān, then spreading to Shawbak, and settling at Karak “at the beginning of the sixteenth century.” Shawbak and Karak were one district under one shaykh, and the Karak Christians held land at both. A Shawbak tradition, printed by al-Rawāshida, says the flight itself began at Shawbak, at the village of al-Maqāriʿiyya, where land is still called Khirbat al-Ḥaddādīn. Most tellings, and al-Maʿlūf in 1907, as we tell below, have Rāshid leave from Karak. The Ottoman registers name no one, but they put Christians “from al-Karak” on the land at Kusbār after 1539 and at Bayt Jālā by 1553{c("ʿAdnān al-Ḥaddādīn, 8 August 1953, as printed by Shāhīn, <i>Kashf al-Niqāb</i> (1982), English text pp. 16–17, Arabic PDF pp. 18–19: <span class='ar' dir='rtl'>هاجرت من أذرح الى الشوبك ومنها الى الكرك</span>. Shāhīn’s English writes “Edreh, twenty miles west of Maʿān”; <b>that this is Udhruḥ is our inference</b> from the distance. One district under one shaykh: Kaddoura (1954) via Shāhīn, English pp. 20–21, “chief of the Shoubek and El Karak district”; land at both: Cadora, <i>Remembering Ramallah</i>, p. 33. The Shawbak tradition: Muḥammad Ismāʿīl al-Rawāshida, <span class='ar'>الشوبك… الأرض والإنسان</span>, from Capt. Muḥammad ʿAlī al-Ghanmiyyīn, interviewed 27 March 2000, as reported in <i>al-Madīna News</i>, 6 October 2009, " + D('2009_AlMadina_Haddadin_of_Palestine_Ramallah.html') + "; Ibrāhīm Salāma Khūrī, on ʿAyn ʿArīk, in the same report, also has Rāshid come from Shawbak. The registers: Sāmiḥ Ḥammūdeh, <i>Jerusalem Quarterly</i> 59 (2014), pp. 44–45: Kusbār was idle land to 1538–39 and “cannot have been populated prior to 1539”; 36 households of the “Christian Kasābra group” at Bayt Jālā in 961/1553–54.")}.</p>
+<p>In ʿAdnān’s account Ṣabra had three brothers (Shāhīn’s English; his Arabic says four), and the brothers come down from Karak together.
 They stop six months at Ḥalḥūl, then settle in the Bayt Jālā and Bethlehem country. Rāshid stays in
 Ramallah. A second brother stays in Bayt Jālā. The third goes to al-Salṭ, “where his offspring, the
-Haddadeen, remain until this day.”</p>
-<p>Their Muslim neighbours from the south, the seven brothers of al-Banawiyya under one Ḥusayn, settle
+Haddadeen, remain until this day.” Their Muslim neighbours from the south, the seven brothers of al-Banawiyya under one Ḥusayn, settle
 beside them at al-Bīra. After six years Ṣabra goes home to
 Karak{c('N. Shaheen (2005), ch. 2, pp. 13–16, printing ʿAdnān al-Ḥaddādīn’s account dated 8 August 1953. The Bayt Jālā and al-Salṭ brothers are not named.')}.</p>
-<p><b>The daughter the whole flight was about stays in the story.</b> “An Egyptian Christian named
+<p>The daughter the whole flight was about stays in the story. “An Egyptian Christian named
 Haleesa came as a refugee to Sabra. Sabra gave him his daughter as a bride (the daughter that was the
 center of the dispute), along with one-third of his property. From them descended the Halasa
 clan, which still lives in Karak”{c('N. Shaheen (2005), ch. 2, p. 16. A separate Karak list gives the same origin for el-Ḥalasa — an Egyptian who married a girl of the Ḥaddādīn — see the Karak clan table in this chapter.')}.</p>
@@ -2191,12 +2157,12 @@ clan, which still lives in Karak”{c('N. Shaheen (2005), ch. 2, p. 16. A separa
 ancestor had come to Karak four or five hundred years before and married a girl of the Ḥaddādīn. That
 puts the Ḥaddādīn at Karak in the fifteenth century or about 1500, which fits the Karak register of 1596.
 Thomas Connell, following Peake, puts the Egyptian’s arrival in the seventeenth. That the bride was
-Ṣabra’s own daughter is family tradition. <b>The marriage left a lasting mark.</b> Antonin Jaussen, the
+Ṣabra’s own daughter is family tradition. The marriage left a lasting mark. Antonin Jaussen, the
 Dominican of the École biblique who lived among the tribes of Moab, explains that a stranger adopted
 into a tribe by marriage founded a new clan, which kept “privileged relations, above all in marriage
 exchange,” with the clan of his wife. Géraldine Chatelard found the Ḥaddādīn still keeping such ties
 with the Ḥalasa in the 1990s{c('Chatelard (2000), PDF p. 45 n. 36, citing Oppenheim (1947), p. 261: « leur ancêtre serait venu à Kérak quatre cents ou cinq cents ans auparavant et aurait épousé une fille de la tribu chrétienne des Haddadin »; PDF p. 45, summarising Jaussen (1908), pp. 115–116; PDF p. 236 for the Ḥaddādīn and the Ḥalasa. Connell (2022), p. 70, after Peake. '+D('2000_Chatelard_Briser_la_mosaique_Chretiens_de_Madaba_1870-1997_these.pdf')+', '+D('2022_Connell_Colonial_Ottomanism_in_al-Karak_1893-1918_MA_AUB.pdf')+'.')}.</p>
-<p><b>The story’s danger, recorded as fact.</b> In May 1906, at al-Salṭ, Jaussen wrote down that a
+<p>Jaussen recorded the story’s danger as fact. In May 1906, at al-Salṭ, he wrote down that a
 Christian girl of the Ḥaddādīn family had been carried off, with her consent, by a Muslim, and that her
 own kin stabbed her to death. He gives the rule behind it, that “any grave fault against morals … is
 punished by death,” and he shows it applied among Christians as among Muslims. The flight story turns
@@ -2204,21 +2170,7 @@ on the same danger: a Christian daughter claimed by a Muslim chief. Jaussen also
 bride-price. “The mahr really is a price or a purchase,” he writes; the father kept it, and at Karak it
 was called the <i>sīqa</i>{c('Antonin Jaussen, <i>Coutumes des Arabes au pays de Moab</i> (Paris, 1908), p. 39 n.: « Une fille chrétienne, de la famille des Haddad’in, a été enlevée, de son consentement, par un musulman … [ses parents] l’ont poignardée »; p. 18: « toute faute grave contre les mœurs … est punie de la peine de mort »; p. 49: « le mahar constitue vraiment un prix ou un achat ». '+D('1908_Jaussen_Coutumes_des_Arabes_au_pays_de_Moab.pdf')+'.')}. <i>These are the lives of women that our men’s lines leave
 out.</i></p>
-<p>In 1892 the Ḥaddādīn and Ḥalasa moved from Karak to the village of Maʿīn. After four years the
-Ḥalasa and some Ḥaddādīn went back. The rest stayed and built up Maʿīn, owning much of its farmland, and numbered “over
-800 souls by 1953”{c('N. Shaheen (2005), ch. 2, p. 16. The move to Mādabā in 1882 that the same page records was by other Karak Christian families — al-ʿAzāzāt, al-Karādsha and al-Maʿāyʿa — not the Ḥaddādīn.')}.</p>
-<p>At Karak the Ḥaddādīn kept the Greek Orthodox rite, all but one branch, which joined the Greek Catholic church. In the 1870s and 1880s some branches of the Christian clans of both rites became Latin. In the Emirate a Ḥaddādīn man sat on Karak’s council of 1929–33, and the Emir gave ʿĪsā al-Ḥaddādīn the rank of captain, <i>yüzbaşı</i>{c('Bassam ʿAbd al-Salām Al Btoush, “Christian Elite in Al-Karak and their Political Roles between 1893 and 1946 AD,” <i>Dirasat: Human and Social Sciences</i> 51, no. 6, suppl. 1 (University of Jordan, 2024), pp. 264, 269 and 270, after Hind Abū al-Shaʿr (2010), p. 111, Kildānī (1993), p. 243, and al-Ziriklī (2009), p. 108. The council member is Ibrāhīm Khalīl Ḥaddādīn. '+D('2024_AlBtoush_Christian_Elite_of_Karak_Dirasat51.pdf')+'.')}.</p>
-<p><b>The move to Maʿīn came in stages.</b> The sources give different dates because the move took
-years. A first move with the Ḥalasa came in 1892, or 1894 in a press summary of the 1991 clan history,
-and part of the clan went back. Jaussen still lists the Ḥaddādīn at Karak under their own sheikh about
-1905. The same clan history, as Chatelard cites it, has them take refuge at Maʿīn about 1901 after a
-quarrel with the Ḥalasa, and settle there for good only in 1909, after they had gone over to the
-Melkite rite{c('Chatelard (2000), PDF p. 53 n. 56, citing <i>ʿAshāʾir al-Ḥaddādīn ḥattā ʿām 1991</i>: « s’étaient réfugiés une première fois à Maʿin vers 1901 après une dispute avec les Halasa et ne s’y établirent définitivement qu’en 1909, après être passés au rite melkite »; '+D('2000_Chatelard_Briser_la_mosaique_Chretiens_de_Madaba_1870-1997_these.pdf')+'. <span class="ar">الرأي</span>, 27 November 2007, for 1894. Jaussen (1908), p. 396, for Karak about 1905.')}.</p>
-<p><b>Cadora remembers the land.</b> In his version it is Sheikh Ṭanāsh of Karak who flees with
-Rāshid and becomes the father of the Ḥusayn clan at al-Bīra. Rāshid buys the hill of Ramallah from
-the Ghazāwneh, “the original Bireh natives.” He goes back to Karak and leaves his five sons, who
-divide the land in fifths, as the next chapter tells{c('Joseph Jiryes Cadora, <i>History of the City of Ramallah</i> (New York, 1954), as printed in N. Shaheen (2005), ch. 3, pp. 17–18. Shaheen notes where Cadora differs from ʿAdnān: the girl is Rāshid’s daughter, Rāshid returns to Karak, and Ṣabra is Rāshid’s son. The two accounts name different founders for the Ḥusayn clan of al-Bīra — al-Banawiyya’s Ḥusayn or Sheikh Ṭanāsh.')}.</p>
-<p>Abū Rayya also wrote down what he was told at Maʿīn.</p>
+<p>Abū Rayya also wrote down what he was told at Maʿīn in 1953{c('Khalīl Abū Rayya, <i>Rām Allāh qadīman wa-ḥadīthan</i>, pp. 14–15, as quoted in <i>Qiṣṣat madīnat Rām Allāh wa-l-Bīra</i>, p. 24; the full reference is under the quotation.')}.</p>
 <blockquote><span class="ar">لما ذهبت إلى قرية ماعين في شرقي الأردن عام ١٩٥٣ م للبحث عن أصل سكان رام الله، اجتمعنا
 مع وجوه الحدادين ومعمريهم، فأطلعونا على شجرة عائلة الحدادين المنحدرين من شيخ صبرة، فلم أر لأي من أبناء
 صبرة اسماً ينطبق على اسم أي من جدود حمائل رام الله الخمس، وقالوا لنا أن حدادي شرقي الأردن هم أبناء صبرة،
@@ -2229,14 +2181,23 @@ people, we met the notables and elders of the Ḥaddādīn. They showed us the f
 of Ramallah’s five clans. They told us that the Ḥaddādīn of Transjordan are <b>the sons of Ṣabra</b>,
 and we in Ramallah are <b>the sons of Rāshid, brother of Ṣabra</b>.”
 <span class="cite">Khalīl Abū Rayya, <i>Rām Allāh qadīman wa-ḥadīthan</i>, pp. 14–15, quoted in <i>Qiṣṣat madīnat Rām Allāh wa-l-Bīra</i> (ALECSO and the PLO, “Palestinian Cities” series), p. 24{c('<i>Qiṣṣat madīnat Rām Allāh wa-l-Bīra</i>, p. 24, citing Abū Rayya pp. 14–15; the same page cites Dissard, <i>Revue Biblique</i> 1905. The author and year of the ALECSO volume are not on the copy this project holds.')}</span></blockquote>
-<p><b>The oldest printed telling is French, and it comes from Karak.</b> In January 1905 J. Dissard,
+<p>In 1892 the Ḥaddādīn and Ḥalasa moved from Karak to the village of Maʿīn. After four years the
+Ḥalasa and some Ḥaddādīn went back. The rest stayed and built up Maʿīn, owning much of its farmland, and numbered “over
+800 souls by 1953”{c('N. Shaheen (2005), ch. 2, p. 16. The move to Mādabā in 1882 that the same page records was by other Karak Christian families — al-ʿAzāzāt, al-Karādsha and al-Maʿāyʿa — not the Ḥaddādīn.')}.</p>
+<p>The move to Maʿīn came in stages. The sources give different dates because the move took
+years. A first move with the Ḥalasa came in 1892, or 1894 in a press summary of the 1991 clan history,
+and part of the clan went back. Jaussen still lists the Ḥaddādīn at Karak under their own sheikh about
+1905. The same clan history, as Chatelard cites it, has them take refuge at Maʿīn about 1901 after a
+quarrel with the Ḥalasa, and settle there for good only in 1909, after they had gone over to the
+Melkite rite{c('Chatelard (2000), PDF p. 53 n. 56, citing <i>ʿAshāʾir al-Ḥaddādīn ḥattā ʿām 1991</i>: « s’étaient réfugiés une première fois à Maʿin vers 1901 après une dispute avec les Halasa et ne s’y établirent définitivement qu’en 1909, après être passés au rite melkite »; '+D('2000_Chatelard_Briser_la_mosaique_Chretiens_de_Madaba_1870-1997_these.pdf')+'. <span class="ar">الرأي</span>, 27 November 2007, for 1894. Jaussen (1908), p. 396, for Karak about 1905.')}.</p>
+<p>At Karak the Ḥaddādīn kept the Greek Orthodox rite, all but one branch, which joined the Greek Catholic church. In the 1870s and 1880s some branches of the Christian clans of both rites became Latin. In the Emirate a Ḥaddādīn man sat on Karak’s council of 1929–33, and the Emir gave ʿĪsā al-Ḥaddādīn the rank of captain, <i>yüzbaşı</i>{c('Bassam ʿAbd al-Salām Al Btoush, “Christian Elite in Al-Karak and their Political Roles between 1893 and 1946 AD,” <i>Dirasat: Human and Social Sciences</i> 51, no. 6, suppl. 1 (University of Jordan, 2024), pp. 264, 269 and 270, after Hind Abū al-Shaʿr (2010), p. 111, Kildānī (1993), p. 243, and al-Ziriklī (2009), p. 108. The council member is Ibrāhīm Khalīl Ḥaddādīn. '+D('2024_AlBtoush_Christian_Elite_of_Karak_Dirasat51.pdf')+'.')}.</p>
+<p>The oldest printed telling is French, and it comes from Karak. In January 1905 J. Dissard,
 a priest of the Latin Patriarchate, read a lecture at the École biblique in Jerusalem on the Bedouin
-of Moab. Into it he put the story the Christians of Karak told him.</p>
-<p>“The little tribe of Ḥaddādīn is made up of a number of families, exclusively Christian.” A man of
+of Moab. Into it he put the story the Christians of Karak told him. “The little tribe of Ḥaddādīn is made up of a number of families, exclusively Christian.” A man of
 the tribe named Rcheid, that is Rāshid, promised his newborn daughter in jest to the Muslim chief
 Diāb. Years later Diāb came to claim her for his son. Rāshid asked for “a few days to make my
 daughter a complete trousseau.” He was “a blacksmith by trade,” and he forged a great quantity of
-blades.</p>
+blades{c('Dissard (1905), the lecture of 18 January 1905, as in the next two notes; the story of the Ḥaddādīn is at pp. 418–421.')}.</p>
 <p>Then, in the Karak telling, he went to “the chiefs of the Muslim tribes of his quarter, with whom he
 was on good terms,” and “all promised to back him.” At midnight he “called his Muslim allies.” Dissard
 names the chief Diāb ibn Qaysūm{c('Dissard (1905), pp. 418–421: « alla trouver les chefs des tribus musulmanes de son quartier, avec lesquels il était en bonnes relations … Tous lui promirent de le seconder »; « appela les musulmans ses alliés »; the tyrant « Diâb ebn Gaïsoum ». '+D('1905_Dissard_Tribu_des_Amer_Revue_Biblique_ns2_full_volume.pdf')+', PDF pp. 436–439.')}. <b>So the Karak side, too, gives Rāshid Muslim friends in
@@ -2255,9 +2216,11 @@ Cadora, at its beginning, and Sharab, copying the same paragraph, at its end. Th
 too, and <b>the register of 1562 decides</b>{c('Dissard (1905), p. 421, for Khalīl al-Majālī « vers 1820 ». <span class="ar">مصطفى مراد الدباغ، بلادنا فلسطين</span> viii/2, p. 235, citing Cadora pp. 14–15: <span class="ar">الى اوائل القرن السابع عشر</span>; '+D('1965_Dabbagh_Biladuna_Filastin_v8_pt2.pdf')+'. Sharab, <i>Muʿjam buldān Filasṭīn</i>, p. 408: <span class="ar">إلى أواخر القرن السابع عشر</span>; '+D('1987_Sharab_Mujam_Buldan_Filastin.pdf')+'.')}. What Dissard keeps is the shape of the
 story, told at Karak half a century before Cadora wrote it down in New York: the forge, the blades
 in the ford, the five sons, and the father going home.</p>
+<p>The oldest outside witness to the origin came two years after Dissard. In 1907 a Lebanese historian wrote Ramallah’s origin into a footnote. ʿĪsā Iskandar al-Maʿlūf, writing the history of his own family, stopped at the name Rām Allāh: <span class='ar' dir='rtl'>وسكانها مسيحيون عددهم نحو الفين اصلهم من الكرك والشوبك وهم قسمان الحدادون والشراقيون (اي سكان الجهة الشرقية) وكان بينهم عند مجيئهم من الكرك اسرة اسلامية سكنت البيرة</span>, “its people are Christians, about two thousand, whose origin is from Karak and Shawbak. They are two divisions, the Ḥaddādūn and the Sharāqiyyūn, that is, the people of the eastern side. With them, when they came from Karak, was a Muslim family that settled al-Bīra.”{c("ʿĪsā Iskandar al-Maʿlūf, <span class='ar'>دواني القطوف في تاريخ بني المعلوف</span> (Baabda, 1907–08), p. 371 n. 1, page image read; the same note gives the town’s olives, vines, figs and schools, about three hours from Jerusalem. " + D('1907_Maalouf_Dawani_al-Qutuf_fi_Tarikh_Bani_al-Maaluf.pdf') + '.')}</p>
+<p>It is the earliest written record we hold of the Karak and Shawbak origin, the two halves of the town and the Muslim family at al-Bīra, and it was written by a man with no stake in Ramallah, forty-seven years before Cadora. One more thing is worth noticing. Al-Maʿlūf was busy proving a Ghassanid descent for his own family, and he makes no such claim for Ramallah’s. That supports what we argue elsewhere: our families’ claim was not borrowed from the al-Maʿlūfs{c('ʿĪsā Iskandar al-Maʿlūf, <i>Dawānī al-quṭūf</i> (1907–08), p. 371 n. 1, as in the note above, for the date and the stake; p. 73 for his own family’s claim: <span class="ar" dir="rtl">وانتهت بقاياها الى الاسر النصرانية الى اليوم ولاسيما في الاسرة المعلوفية</span>. The comparison with Cadora’s 1954 is our count. ' + D('1907_Maalouf_Dawani_al-Qutuf_fi_Tarikh_Bani_al-Maaluf.pdf') + ', with a searchable copy, ' + D('1907_Maalouf_Dawani_al-Qutuf_fi_Tarikh_Bani_al-Maaluf_OCR.pdf') + '.')}.</p>
 <p>So the family’s tellings, written down on both sides of the river, keep the same shape: brothers
 left Karak together, and one went back. <b>The registers do not name them, and they correct the
-dates.</b></p>"""),
+dates</b>{c('Our reading of the tellings above: ʿAdnān in N. Shaheen (2005), pp. 13–16; Cadora in Shāhīn (1982), English section, p. 21; Dissard (1905), pp. 419–421. For the registers, see “The registers do give names” in this chapter.')}.</p>"""),
 
 ent('1005 / 1596', 'documents', False,
     'Karak was a Christian town',
@@ -2270,12 +2233,12 @@ fifty-seven in every hundred are Christian{c('Hütteroth &amp; Abdulfattah, <i>H
 {FIX('“The Karak and Shawbak <i>tahrir defterleri</i> are not in Hütteroth and Abdulfattah” — printed in this book as a list of corpora still unsearched.',
  '<b>They are, and this book should have known it.</b> Karak and Shawbak are <i>nāḥiyas</i> of liwāʾ ʿAjlūn in the survey of 1596, and their settlements are in the gazetteer at pp. 169–173 like everybody else’s.',
  'The error came of assuming a liwāʾ of Karak-Shawbak because a <i>sanjaqbey</i> of Karak-Shawbak existed as a military office. <b>The political command and the fiscal survey unit were not the same thing.</b> <i>The correction costs this book a line of alibi and gains it a page of evidence.</i>')}
-<p><b>First, a caution.</b> A <i>tahrir</i>, an Ottoman tax survey, counts taxable households, not
+<p>First, a caution. A <i>tahrir</i>, an Ottoman tax survey, counts taxable households, not
 people. The castle garrison, the officials and soldiers, and everyone exempt are left out. And
 “Christian” here is a tax category: the <span class="ar">نصارى</span> who paid the poll tax. It is
 not a census of belief. So the careful phrase is “a Christian majority of the taxable households in
-the register of 1596,” and we do not shorten it to “a Christian town” anywhere it matters.</p>
-<p><b>The Mamluk chroniclers said the same three centuries earlier.</b> In 1301 (700 AH) Cairo ordered
+the register of 1596,” and we do not shorten it to “a Christian town” anywhere it matters{c('N. Shaheen (2005), ch. 4, p. 21: the Turks took their censuses “to collect taxes,” and the registers record “whether those polled were Muslim, Christian, or Jewish, and whether they were married heads of households, or bachelors old enough to pay taxes.” That the garrison and the exempt are left out is our inference from what the registers were for.')}.</p>
+<p>The Mamluk chroniclers said the same three centuries earlier. In 1301 (700 AH) Cairo ordered
 the Christians of the realm into blue turbans and the Jews into yellow. At Karak the order was not
 carried out. Al-Nuwayrī served the same state and wrote within a generation. He records the excuse
 that was made for them: <span class="ar">أهل الكرك نصارى وأن
@@ -2283,7 +2246,9 @@ that was made for them: <span class="ar">أهل الكرك نصارى وأن
 few.”</i> Marking them, it was said, would show strangers how many they were. “And so it remained at
 Karak and Shawbak to this day.”{c('Al-Nuwayrī, <i>Nihāyat al-arab fī funūn al-adab</i> XXXI, pp. 418–419: <span class="ar">أهل الكرك نصارى وأن المسلمين بها قليل</span> … <span class="ar">فاستقر ذلك بالكرك والشوبك إلى الآن</span>. Al-Maqrīzī, <i>al-Sulūk</i>, ed. Ziyāda, I/3, p. 912 (= ed. ʿAṭā, II, p. 339): <span class="ar">اعتذر بأن أكثر أهل الكرك نصارى … فلم يغيّر أهل الكرك والشوبك من النصارى العمائم البيض</span>. <b>Cite Ziyāda, not ʿAṭā:</b> Ziyāda marks the part of the sentence he restores from al-Nuwayrī, and the name of the official who made the excuse is not secure. Read in the printed editions for this book, 6 October 2026.')}
 A Mamluk official, three hundred years before the Ottoman clerk, saw the same picture.</p>
-<p>The 1596 figure stands apart from every later count. The table sets them side by side.</p>
+<p>One claim about the Mamluk years rests on our clan book. Yasmine Zahran, a Palestinian archaeologist born in Ramallah, writes that “in 1300 they found favour with the Mamluks and were the only Christians exempt from wearing the head-dress prescribed for Christians and Jews,” and that “many Haddadeen under the Mamluks lived in Cairo and worked in the sugar industry.” Her source is not a Mamluk text. It is the Arabic history of the Ḥaddādīn clans of 1991, pp. 25–26. Al-Nuwayrī, above, gives the exemption to all the Christians of Karak and Shawbak, not to the Ḥaddādīn alone; the narrowing may be the clan book’s (our inference). The Cairo sugar trade has no other source we know. We print it as the clan’s own tradition, and the book is worth finding{c("Yasmine Zahran, <i>Ghassan Resurrected</i> (2006), p. 150 and n. 45 (“Haddadeen, K.M.A., 1992, pp. 25, 26”). " + D('2006_Zahran_Ghassan_Resurrected.pdf') + '.')}.</p>
+<p>One endowment worked at both ends of the road. The Ottoman registers of 1548 and 1596 list, in the district of Karak, a share for the sanctuary of Abraham at Hebron: 2,000 akçe, then 2,500. This is the endowment that owned the hill of Ramallah. It is not evidence that anyone moved. By inference it shows only that, in the decades when our tradition has the family on the road, one endowment’s collectors worked at both ends of it{c("The entry “Hisse-i Vakf-ı Hz. Halîl” in the Karak registers, as published in <i>GTTAD</i> (2023), p. 187, read online. Jordanian scholarship reads the register of 1596 as this book does, 78 Muslim and 103 Christian households at Karak: Al Btoush (2024), in a University of Jordan journal, citing Hind Abū al-Shaʿr.")}.</p>
+<p>The 1596 figure stands apart from every later count. The table sets them side by side{c('Each row names its witness. Those we cite by page in this chapter are Hütteroth and Abdulfattah (1977), p. 171; Seetzen (1854), I, p. 411; Burckhardt (1822), p. 381; Musil (1908), III, pp. 87–88 and 99; and Jaussen (1908), p. 396. The rows for Irby and Mangles, Tristram, Hill and the census of 1961 rest on an earlier report.')}.</p>
 {NUMTABLE('THE CHRISTIAN SHARE AT KARAK, 1596 TO 1961',
  ['when', 'who counted', 'what they found', 'share'],
  [['<b>1596</b>', 'the Ottoman <i>mufaṣṣal</i>', '<b>103 Christian households · 78 Muslim</b>', '<b>~57%</b>'],
@@ -2296,7 +2261,7 @@ A Mamluk official, three hundred years before the Ottoman clerk, saw the same pi
   ['about 1905', 'Jaussen, on the spot', 'eight Christian tribes · 200 households; the Ḥaddādīn under Khalīl bin Ibrāhīm', 'not given'],
   ['1961', 'the Jordanian census', '7,422 persons · 1,622 Orthodox', '22%']],
  '<b>Nothing after 1596 confirms a Christian majority.</b> The nearest is Irby and Mangles at parity. <i>What the series does show is a large, stable and strikingly secure Christian community</i> — between a fifth and two-fifths of the town in every count from 1806 to 1961 but two (Irby and Mangles at parity, Musil at about 18 per cent, probably an undercount), armed on the same terms as its Muslim neighbours, which both Burckhardt and Irby stress independently and with some surprise. <b>So we print the 1596 majority, but we do not read it as continuity with the community the travellers met.</b>')}
-<p><b>One sentence of Burckhardt’s runs the family’s road backwards.</b> Of the Karak Christians he
+<p>One sentence of Burckhardt’s runs the family’s road backwards. Of the Karak Christians he
 writes that they are “for the greater part, descendants of refugees from Jerusalem, Bethlehem, and
 Beit Djade,” that is, Bayt
 Jālā{c('J. L. Burckhardt, <i>Travels in Syria and the Holy Land</i> (London: John Murray, 1822), <b>p. 381</b>, from his stay at Karak in July–August 1812. The same sentence continues on the Muslims: “settlers from all parts of southern Syria, but principally from the mountains about Hebron and Nablous.” <b>Bayt Jālā is the stage the family’s own tradition puts between Karak and this ridge.</b>')}.</p>
@@ -2304,7 +2269,10 @@ Jālā{c('J. L. Burckhardt, <i>Travels in Syria and the Holy Land</i> (London: J
 arriving from Bayt Jālā. The roads have the same two ends and run in opposite directions, and
 <b>nothing in either record says they cannot both have been travelled</b>. Christian families on this
 plateau moved in both directions for centuries. A tradition of flight out and a report of refuge in
-do not contradict each other. Our family’s story tells only one of them.</p>"""),
+do not contradict each other. Our family’s story tells only one of them{c('Our reading of Burckhardt (1822), p. 381, as in the note above, beside the family’s tellings in “What the family remembers.”')}.</p>
+<p>The Christians of Karak had a quarter and a church of their own. In the nineteenth century they held the north-north-east third of Karak, and in the town’s politics they stood with the Western alliance, the Gharābā, “not on particularly good terms with the Majali.” Their bishop was a Greek. The metropolitan of Karak visited “every five or six years” and took his income in kind through priests sent from Jerusalem. The parish priest and the deacon were local men, often succeeding father to son, and the seminary of the Holy Cross took Arab students only from the early 1850s.{c('Connell (2022), p. 75; Chatelard (2000), PDF pp. 40–41, citing Burckhardt; as in the next note.')}.</p>
+<p>In 1842 the Russian Uspenski came to win over “the Arab clergy, which was in open conflict with its Hellenic hierarchy,” and a new church was consecrated in 1849 with Russian money. When Tristram came in 1872, the schoolmaster was “a native of Kerak … educated at the convent of the Holy Cross at Jerusalem,” in a plain room with matting and books from the Church Missionary Society. <b>This is the Arab-against-Greek struggle of our own church, seen at the family’s place of origin</b>{c("Thomas Connell, <i>Colonial Ottomanism in al-Karak</i> (MA thesis, American University of Beirut, 2022), p. 75; Géraldine Chatelard, <i>Briser la mosaïque</i> (thesis, 2000), PDF pp. 40–41, citing Burckhardt; H. B. Tristram, <i>The Land of Moab</i> (London, 1873), pp. 94–98. " + D('2022_Connell_Colonial_Ottomanism_in_al-Karak_1893-1918_MA_AUB.pdf') + ', ' + D('2000_Chatelard_Briser_la_mosaique_Chretiens_de_Madaba_1870-1997_these.pdf') + ', ' + D('1873_Tristram_The_Land_of_Moab.pdf') + '.')}.</p>
+<p>The road was used both ways, and by our town too. When Mādabā was resettled from 1880, the new town “drew in particular peasants from the Christian villages of Palestine: Bethlehem, Beit Jala or Ramallah,” who came as sharecroppers, and some stayed and married there. Karak had its own precedent for a whole clan leaving: in 1880 the ʿAzayzāt went to Mādabā after one of their daughters was carried off by a Muslim of the Ṣarāyra. A squeezed Christian lineage left as a body, and part of it often came back. That is the shape of the Rāshid and Ṣabra story too, though the likeness is our inference{c("Chatelard (2000), PDF p. 84, citing Jaussen (1908), pp. 241–242; Jaussen (1908), appendix C, « Exode des ʿAzeizât », pp. 417–421. " + D('1908_Jaussen_Coutumes_des_Arabes_au_pays_de_Moab.pdf') + '.')}.</p>"""),
 
 ent('1908', 'oral', False,
     'Musil asked them himself',
@@ -2320,12 +2288,12 @@ Palestine.</i>''',
 {FIX('This project’s own first reading of the page: “the Karak Ḥaddādīn said they came from <i>b. el-Ḥaddād</i> — a lineage name, Banū al-Ḥaddād.”',
  '<b><span class="ar">ḫ.</span> not <span class="ar">b.</span></b> — Musil’s abbreviation for <i>ḫirbe</i>, a ruin-site. <b>The answer is a place-name: Khirbet al-Ḥaddād.</b>',
  'The page was rendered at 500 dots per inch to settle it; two separate machine transcriptions of the volume had both misread the character. The same glyph stands in <i>el-Ḫalîl</i> — الخليل, Hebron — two lines below, against the visibly different <i>Ḥ</i> in <i>el-Ḥaddâd</i> itself. <b>The correction strengthens the finding rather than weakening it:</b> a lineage name is a claim about ancestry, and a ruin is a claim about ground.')}
-<p><b>And the ruin can be found.</b> Musil’s own first volume walks past it. One stage of his journey
+<p>And the ruin can be found. Musil’s own first volume walks past it. One stage of his journey
 runs <i>“from Ǧaʿfar to ḫ. el-Ḥaddâde”</i> and the next <i>“from ḫ. el-Ḥaddâde to Mâdaba.”</i> In this
 volume Musil spells the name el-Ḥaddâde, with a final vowel. The site
 lies south of Khirbet Abū Ḥammūr, on the wadi that drains the el-Feǧǧ hollow. <b>From there, he notes,
 the fortress of Karak is in sight</b>{c('Musil, <i>Arabia Petraea</i> I (<i>Moab</i>), itinerary stages at pp. 366 and 369, with the topography in the body of the volume. <b>One caution, and it is real:</b> volume III writes <i>el-Ḥaddâd</i> and volume I writes <i>el-Ḥaddâde</i>. The identification is highly probable and one vowel short of certain, and this project could not corroborate it in any modern gazetteer. An older witness does: Seetzen, in 1806, was given a list of the ruined places of the land of Karak, and <i>Haddâde</i> is among them, beside Robba (Rabba) and Ḥmeimât. '+D('1854_Seetzen_Reisen_durch_Syrien_Bd1.pdf')+', p. 416.')}.</p>
-<p><b>How Karak’s Christians shared their land.</b> Musil also wrote down how the fields were divided.
+<p>Musil also wrote down how Karak’s Christians shared their land.
 Every tract of conquered land was split three ways, one part to each of the town’s groups, and the
 Christians’ share was halved again. <b>The Christians numbered 180 families, and “of these, 80 belong
 to the Ḥalasa and Ḥaddādīn”</b>; with ten other families they made one half. A man held a pebble and a
@@ -2333,8 +2301,7 @@ twig behind his back, one for the western half and one for the eastern, and the 
 ninety chose a hand{c('Musil, <i>Arabia Petraea</i> III (1908), pp. 87–88: „Die Naṣâra bilden 180 Familien. Von diesen gehören 80 den Ḥalasa und Ḥaddâdîn, mit ihnen geben 10 andere Familien — also 90 — die Hälfte.“ Printed page = PDF page − 18.')}. So the Ḥaddādīn and the Ḥalasa, joined by
 the marriage Musil records, farmed as a single bloc.</p>
 <p><i>So the Ḥaddādīn of Karak told Musil they came from a ruin on their own plateau, within sight of
-their own castle.</i></p>
-<p>Now look at the whole table, because the pattern is what matters.</p>
+their own castle.</i> Now look at the whole table, because the pattern is what matters{c('Our summary of Musil, <i>Arabia Petraea</i> III (1908), pp. 84–85, and I, pp. 366 and 369, as in the notes above. The table is from III, pp. 84–85, and the Christian clans from p. 99.')}.</p>
 {NUMTABLE('WHAT EACH KARAK LINEAGE TOLD MUSIL, 1896–1902',
  ['lineage', 'where they said they came from'],
  [['<b>el-Ḥaddâdîn</b>', '<b>ḫ. el-Ḥaddâd — a ruin on the Karak plateau</b>'],
@@ -2351,11 +2318,13 @@ their own castle.</i></p>
   ['el-Aṛawât · aṭ-Ṭanâšât · el-Mḫâmîd', 'old lineages, come centuries ago, <i>“who built the town”</i>'],
   ['el-Ḳdaʾ · el-Bašâbše', '<b>the original inhabitants of el-Kerak</b>']],
  '<b>Read the third column of Musil’s Christians.</b> He names eight Christian clans at p. 99 — Ḥalasāʾ, Ḥegāzīn, ʿAkāse, <b>Ḥaddādīn</b>, Mdānāt, Zrejkāt, Ṣunnāʿ, Beqāʿīn — and gives every one of them a non-Palestinian origin: Egypt, the Ḥijāz, Khirbet Mkhēlle, Middīn, el-Beqʿe, Damascus, Khirbet al-Ḥaddād. <i>Jerusalem, Bethlehem and Bayt Jālā appear nowhere in the list.</i>')}
+<p>Peake’s Arabic volume of 1935 gives two Karak entries that touch this table. Of al-Ḥalasa he writes that “they are said to be the sons of an Egyptian who came to Karak and married a girl of the Ḥaddādīn clan; their rite is Greek Orthodox; they live in Karak and the village of Ḥammūd, and they have kin in Nazareth called al-Ḥanādisa.” So one Karak Christian clan kept kin west of the Jordan. Of al-Ṭanāshāt he says the opposite of Musil. Musil counts them among the old lineages “who built the town”; Peake lists them under a Muslim clan, “descendants of one of the old Ottoman officials.” We print both views by name. Cadora’s Sheikh Ṭanāsh, who flees with Rāshid, belongs to this same name{c("F. G. Peake, <span class='ar'>تاريخ شرقي الأردن وقبائلها</span> (Jerusalem, 1935), p. 351, page image read: <span class='ar' dir='rtl'>يقال انهم ابناء رجل مصري قدم الى الكرك وتزوج فتاة من عشيرة الحدادين، ومذهبهم روم ارثودكس. يقطنون في الكرك وقرية حمود ولهم اقارب في الناصرة يدعون بالحنادسه</span>; for al-Ṭanāshāt, <span class='ar' dir='rtl'>من اعقاب أحد الموظفين العثمانيين القدماء</span>.")}.</p>
+<p>Peake’s own Ḥaddādīn entries sit among the Christians of the al-Salṭ district, and there are two of them. The Orthodox Ḥaddādīn “come from Ḥawrān, and were given this name because they work at smithing,” about seventy souls. The Protestant Ḥaddādīn he describes from Iskandar al-Maʿlūf’s <i>Mashāhīr al-Milla</i>: “the Ḥaddādīn are of the Ghassanids,” once living at Biskintā on Mount Ṣannīn, from where branches spread to Lebanon’s Ḥaddād, Muslim, Ṣāyigh, Kūrī and Riyāshī families, and an East Jordan branch to ʿAnbeh, Samūʿ, Khanzīra and Dayr Abū Saʿīd near ʿAjlūn, and to al-Salṭ. This is a Lebanese family tradition about one Ḥaddādīn line, not about Karak or Ramallah, but it is the same claim of Ghassanid descent that our families tell, written down in Transjordan in 1935. It is a different family, as we show in “When the Ḥaddādīn name enters the record”{c("Peake (1935), p. 246, page image read: <span class='ar' dir='rtl'>الحدادين (روم ارثودكس) — أصلهم من حوران وأطلق عليهم هذا الاسم لأنهم يشتغلون بصناعة الحدادة</span>; <span class='ar' dir='rtl'>الحدادين (بروتستانت) — جاء في كتاب مشاهير الملة لاسكندر المعلوف أن الحدادين من الغساسنة</span>. Al-Maʿlūf, <i>Dawānī al-quṭūf</i> (1907–08), p. 179, for the family’s road from Adhraʿ. " + D('1907_Maalouf_Dawani_al-Qutuf_fi_Tarikh_Bani_al-Maaluf.pdf'))}.</p>
 <p>This puts Musil and Burckhardt on opposite sides of the same question, and here we must be
 careful. Musil’s traditions <i>agree</i> with Burckhardt on the Muslim clans. The Maʿāyṭa come from the
 Hebron highlands, and the Ḍmūr from Hebron and Bani Naʿim, exactly the “mountains about Hebron and
-Nablous” Burckhardt names.</p>
-<p><b>They disagree with him on the Christians at every single entry.</b> <i>But Musil never cites
+Nablous” Burckhardt names{c('Musil (1908), III, pp. 84–85, as above; Burckhardt (1822), p. 381, as in “Karak was a Christian town.”')}.</p>
+<p>They disagree with him on the Christians at every single entry. <i>But Musil never cites
 Burckhardt, never mentions him, and is not arguing with him</i>{c('The whole of <i>Arabia Petraea</i> III was searched for <i>Burckhardt</i>, <i>Seetzen</i>, <i>Doughty</i> and <i>Travels in Syria</i>: not one occurrence. Volume III is a report of oral tradition collected in the field, with no engagement with earlier travellers at all. <b>So this is divergence between two independently gathered bodies of evidence, not a correction of one man by another</b>, and it must be written that way.')}.
 Two men asked, some ninety years apart, and got different answers. That tells us about the evidence.
 It is not a judgement on either man.</p>
@@ -2369,18 +2338,17 @@ It is not a judgement on either man.</p>
  '<b>These do not reconcile, and we will not force them to.</b> Two say the family left Karak; one says the Karak Christians arrived from the Bayt Jālā country; one says the Ḥaddādīn never came from anywhere but the next valley; one puts Shawbak before Karak. <i>Printed as five, with the date and the method of collection attached to each, they are more use to a reader than any one of them smoothed into a story.</i>')}
 <p><i>Notice what all five accounts share.</i> <b>Every account agrees that the Ḥaddādīn were at Karak,
 were Christian, and were many enough to need an explanation.</b> What none of them can settle is
-which way they travelled.</p>
-<p>Our family’s memory of a road is older and more detailed than anything that contradicts it. It
-remains the reading we follow, with four other readings now standing beside it, as they should.</p>"""),
+which way they travelled. Our family’s memory of a road is older and more detailed than anything that contradicts it. It
+remains the reading we follow, with four other readings now standing beside it, as they should{c('Our reading and our judgement, from the five accounts in the table above and their notes.')}.</p>"""),
 
 ent('three names above Rāshid', 'oral', False, 'Who was Rāshid’s father?',
  'For years we worked from the Mogannam chart, which ends at row 36 (generation 66 in our recount). All along it has carried <b>three more names, inside that row’s own title</b>. John Mogannam writes it in full: <b>Rāshid bin Essaye bin Eyad bin Dhahdouheh al-Ghassani</b>, <span class="ar">راشد بن عيسى بن عياد بن ضهدوحة الغساني</span>{}.'.format(c('John Aziz Mogannam, chart of thirty-six named generations, generation 36, given in full as “Rashed bin Essaye bin Eyad bin Dhahdouheh al-Ghassani.” The full form keeps three named ancestors that a shortened “Rāshid” would lose.')),
  f"""
 <p>So on the Ramallah side the answer is this. Rāshid’s father was <b>ʿĪsā</b>, his grandfather
 ʿIyād, and his great-grandfather Ḍahdūḥa. <i>These three generations were printed on every copy of
-the chart, and never once read out.</i></p>
-<p><b>On the Karak side the answer is different.</b> The diwan, the family council, of the Ḥaddādīn
-of Karak says it in print, and says it about itself:</p>
+the chart, and never once read out.</i>{c('The Mogannam chart, row 36, as in the note above.')}</p>
+<p>On the Karak side the answer is different. The diwan, the family council, of the Ḥaddādīn
+of Karak says it in print, and says it about itself{c('<i>ʿAmmūn News</i> (Amman), 30 August 2022, as in the note under the quotation.')}:</p>
 <blockquote><span class="ar">راشد بن صقر الحدادين وأبناؤه ونسله، وكان قدم إليها مع شقيقه صبرة بن صقر
 الحدادين من الكرك… وما لبث صبرة أن عاد إلى قواعده في الكرك</span><br>
 “Rāshid <b>son of Ṣaqr</b> al-Ḥaddādīn and his sons and his line — he came to it with <b>his brother
@@ -2391,9 +2359,8 @@ delegation, August 2022{c('<i>ʿAmmūn News</i> (Amman), 30 August 2022, reporti
 <p>Two things in that sentence are a real gain, and we should say so first. The Karak side, speaking
 about itself and without prompting from Ramallah, confirms that <b>Ṣabra was Rāshid’s brother and not
 his son</b>. That settles an old disagreement in Shāhīn’s favour against
-Cadora. It also confirms that Ṣabra went back.</p>
-<p><i>The two ends of the tradition were written down separately, on opposite sides of the Jordan, and
-they tell the same story about the same two men.</i></p>
+Cadora. It also confirms that Ṣabra went back. <i>The two ends of the tradition were written down separately, on opposite sides of the Jordan, and
+they tell the same story about the same two men.</i>{c('<i>ʿAmmūn News</i>, 30 August 2022, as above; Shāhīn (1982), English section, p. 21, for his choice of Ṣabra as Rāshid’s brother, against Cadora. The reading is ours.')}</p>
 <div class="fix"><div class="fixhead">And then they name different fathers</div>
 <div class="fixgrid">
 <div><span class="fl">Ramallah says</span>Rāshid <b>bin ʿĪsā</b> bin ʿIyād bin Ḍahdūḥa — the
@@ -2413,38 +2380,34 @@ Ottoman register. He is well attested in the Arabic family literature from Abū 
 <i>which is why he is drawn in a broken outline on every ladder in our history: named by the tradition,
 named by nobody’s clerk.</i>{c('Checked and negative for both names: F. G. Peake, <i>History and Tribes of Trans-Jordan</i> ii, the Karak clan tables; Kaḥḥāla, <span class="ar">معجم قبائل العرب</span>, s.v. <span class="ar">الحدادين</span>; the Jordanian clan registers, which all carry one recycled sentence from Peake and no genealogy; and <span class="ar">الرأي</span>, 27 November 2007, digesting <span class="ar">عشائر الحدادين حتى عام ١٩٩١م</span> — which uses no date between the seventh century and 1937. On <span class="ar">عياد</span>: an ordinary and well-attested Levantine Christian name, from <span class="ar">عيد</span> — its very ordinariness argues mildly for authenticity, since nobody inserts it for prestige.')}</div>
 </div></div>
-<div class="fix"><div class="fixhead">One reading that would make both traditions right</div>
-<div style="font-size:.95rem;line-height:1.65;color:#46423B">
-<p style="max-width:none"><b><span class="ar">صقر</span> — “falcon” — is a byname, not a baptismal
-name.</b> No Christian of sixteenth-century Karak was christened Ṣaqr. Levantine men of this period
+<p>One reading would make both traditions right. <span class="ar">صقر</span>, “falcon,” is a byname, not a baptismal
+name. No Christian of sixteenth-century Karak was christened Ṣaqr. Levantine men of this period
 routinely carry a given name and a byname. A family diwan on the east bank is exactly the kind of
 memory that keeps the byname and loses the given name. A genealogy written in Ramallah is exactly
 the kind that does the opposite. <b>If Ṣaqr and ʿĪsā are one man, both traditions are
-right</b> — and generation sixty-five is <i>ʿĪsā, called Ṣaqr</i>.</p>
-<p style="max-width:none"><i>We cannot prove that and do not assert it.</i> It is set down
+right</b>, and generation sixty-five is <i>ʿĪsā, called Ṣaqr</i>{c('Our reading, not a finding. The two names are the Mogannam chart’s, row 36, and the Karak diwan’s, <i>ʿAmmūn News</i>, 30 August 2022, as above.')}.</p>
+<p><i>We cannot prove that and do not assert it.</i> It is set down
 because it could be checked: a single Karak or Ramallah document giving both names together would settle
 it, and because it is the only reading yet proposed under which nobody in this argument is wrong.
-<b>This is only a guess, and we do not add it to the ladder.</b></p></div></div>
-<div class="fix"><div class="fixhead">The date at the centre of the Karak chart cannot mean what it looks like</div>
-<div style="font-size:.95rem;line-height:1.65;color:#46423B">
-<p style="max-width:none">The radial chart reproduced in the family’s own presentation carries
+<b>This is only a guess, and we do not add it to the ladder</b>{c('Our proposal. No document we hold gives both names together.')}.</p>
+<p>The date at the centre of the Karak chart cannot mean what it looks like. The radial chart reproduced in the family’s own presentation carries
 <b><span class="ar">صقر — عام ١٥٦١</span></b> at its hub. <i>Read as Ṣaqr’s lifetime, that is
 impossible on the family’s own evidence.</i> <b>Ṣaqr is Rāshid’s father. Rāshid’s grandchildren
 brought the Kasābra up the ridge road in 1562, with forty-four further Christian households behind
 them.</b> A father cannot flourish in
-1561 and have great-grandchildren settling the hill the following year.</p>
-<p style="max-width:none"><b>It lands on a document.</b> On <b>1 April 1561</b> three men of this
+1561 and have great-grandchildren settling the hill the following year{c('Haddadin (2024), plate 84, for the hub; Ḥammūdeh (2014), pp. 45–47, for the register of 1562, and p. 49 for the movers as “the grandchildren of Rashid and not his sons.” The forty-four further households are our count from the 1562 list, sixty-three less the nineteen; the arithmetic is ours.')}.</p>
+<p>It lands on a document. On <b>1 April 1561</b> three men of this
 community — Ghunaym bin Sālim <i>al-Kasbūrī</i>, Mūsā bin Baraka and Isḥāq bin Yaʿqūb — stand in a
 Jerusalem court and swear to plough this hill, and the qāḍī divides Ramallah in thirds between them
 and the Muslim householders. <i>A hub date sitting exactly on the earliest document in which these
 families can be found is a document date, or a compiler’s back-count from one — not a birth
 year.</i> No record-keeping in Ottoman Karak could produce a birth year for a
 Christian villager of the 1500s. <b>We print 1561 as a date we cannot yet explain, and we will
-not enter it as a lifetime.</b></p>
-<p style="max-width:none"><b>What the rest of that chart does say is the subject of the next
-entry</b> — and it is a good deal better than a caution. Read outward from the hub, as a radial
+not enter it as a lifetime</b>{c('Ḥammūdeh (2014), p. 48, for the court record of 16 Rajab 968, 1 April 1561. That the hub date is a document date or a back-count is our inference.')}.</p>
+<p>What the rest of that chart does say is the subject of the next
+entry, and it is a good deal better than a caution. Read outward from the hub, as a radial
 genealogy is meant to be read, the Karak wheel is coherent, it is generous to Ramallah, and on four
-separate points it says what Ramallah says.</p></div></div>"""),
+separate points it says what Ramallah says{c('Haddadin (2024), plate 84, read as in the next entry.')}.</p>"""),
 
 ent('the Karak wheel, read outward', 'oral', True, 'The Karak chart, read outward',
  f"""The family chart kept on the Karak side is drawn as a wheel. <b>Ṣaqr sits at the hub, and each
@@ -2456,7 +2419,7 @@ side of the Jordan.</b>{c('<b>Munther Haddadin, <span class="ar">دولة الغ
  'The hub of the Karak chart, set straight so that it can be read. <b>Ṣaqr has two sons, the two lines the wheel follows (ʿAdnān’s account of 1953 gives Ṣabra two more brothers, unnamed, at Bayt Jālā and al-Salṭ, whom the wheel does not draw). One keeps Karak and the diwan traces his line to the present day; one goes to Ramallah, and the chart writes the destination under his name, records his five sons, and stops.</b> That is not the shape of a chart trying to annex somebody else’s ancestor. It is the shape of a family recording where its brother went.',
  'Redrawn from the radial chart, plate 84; the outer rings, which carry the modern Karak clan, are summarised rather than transcribed.')}
 <p>So what does the wheel tell us about Rāshid? It says four things that Ramallah says too, and there
-is one point on which the two sides part.</p>
+is one point on which the two sides part{c('The Karak wheel, plate 84 of Haddadin (2024), as in the note above.')}.</p>
 <div class="fix"><div class="fixhead">Where Karak and Ramallah agree</div>
 <div class="fixgrid">
 <div><span class="fl">His brother</span>Ṣabra is Rāshid’s <b>brother</b>, and Ṣabra <b>went back</b>.
@@ -2472,19 +2435,17 @@ own.</div>
 </div></div>
 <p>Set this beside the two fathers in “Who was Rāshid’s father?” just before. On his brother, his
 sons, where he went and the way the family parted, <b>the two traditions agree</b>. They agree
-separately, in two languages, on two sides of the Jordan.</p>
-<p>They disagree on exactly one thing: his father. On his grandfather the Karak side says nothing at
+separately, in two languages, on two sides of the Jordan. They disagree on exactly one thing: his father. On his grandfather the Karak side says nothing at
 all. <i>The wheel has nothing above Ṣaqr</i>, so ʿIyād and Ḍahdūḥa rest on the Mogannam chart
-alone.</p>
+alone{c('The Karak wheel, plate 84; the Mogannam chart, row 36; and the box above. The comparison is ours.')}.</p>
 {KFIX('Cadora: Ṣabra was Rāshid’s son, and the eldest of the five.',
  '<b>Ṣabra was Rāshid’s brother</b>, and the eldest of the five was <b>Ḥaddād</b>.',
  'One Karak tradition says so, and it was written down three times: in ʿAdnān al-Ḥaddādīn’s account of 1953; in the Maʿīn family tree that <b>Khalīl Abū Rayya</b> saw that year and printed in 1980; and on the Karak wheel (2024), which puts Ṣabra beside Rāshid at the hub and Ḥaddād first among the sons. <b>Shāhīn (1982)</b> weighed it against Cadora and chose it, “since all the Haddadeen in El Karak claim that they are Sabra’s descendants”. <b>Ḥammūdeh (2014)</b> prints it from Abū Rayya, and the argument on p. 18 of John Mogannam’s book is Shāhīn’s, nearly word for word. <i>That is one tradition, well kept, and one Ramallah historian’s judgement of it. It is not four witnesses.</i> <b>Cadora’s reading is retired, with thanks — it is the reason the question was ever asked.</b>' + c('Cadora, <i>Taʾrīkh Rām Allāh</i>; Shāhīn (1982), ch. 1, English text pp. 10–15; Ḥammūdeh (2014), p. 43 n. 53; Mogannam, ch. 2, p. 18; the Karak wheel, plate 84.'))}
 <p><i>One caution remains.</i> The wheel has no dates except at its hub. It was first published in this
 form in the twenty-first century, and the man who compiled it is alive and speaks to a Ramallah
 audience. That does not make it wrong. A family diwan is exactly the kind of source that keeps such
-memories.</p>
-<p>But it means the agreement above is the agreement of two traditions, not of two documents.
-<b>No Ottoman register names Rāshid, Ṣabra or Ṣaqr.</b> That has not changed.</p>"""),
+memories. But it means the agreement above is the agreement of two traditions, not of two documents.
+<b>No Ottoman register names Rāshid, Ṣabra or Ṣaqr.</b> That has not changed{c('Haddadin (2024), as in the first note of this entry; <i>ʿAmmūn News</i>, 30 August 2022, for the compiler’s reception of the Ramallah delegation. For the registers, see “The registers do give names.”')}.</p>"""),
 
 sect('What the ground says', 'The state begins writing down every household in every village on this ridge')
 ent('1517–1554', 'documents', False, 'The registers begin',
@@ -2508,20 +2469,19 @@ with Ḥusām al-Dīn bin Yaʿqūb, deputy overseer of the Ḥaram al-Sharīf. S
 </table></div>
 <p>All three Christians appear in the Ottoman registers too. One of them carries the road in his own
 name: <b><i>al-Kasbūrī</i></b>, “of Kusbār,” the stage by Ḥalḥūl that the family’s tradition names.
-The family’s memory and the court record use the same word for the same people.</p>
+The family’s memory and the court record use the same word for the same people{c('Ḥammūdeh (2014), p. 48: “the Kasburi Christian Ghunaym son of Salim; the Christian Musa son of Baraka; and the Christian Ishaq son of Yaʿqub”; Registers 289 and 516, as transliterated by John Mogannam (see “The registers do give names”).')}.</p>
 <blockquote>They swore an oath that from that day on they will develop the lands of the same village,
 and that none of them will farm any other land until all of its lands were cultivated [sic]. Should any of
 them violate this, he pledges to pay one hundred gold <i>sulṭānī</i> to the charitable kitchen of our
 prophet Khalīl al-Raḥmān.
 <span class="cite">Jerusalem sharīʿa court, 16 Rajab 968 / 1 April 1561, in Ḥammūdeh (2014), p. 48</span></blockquote>
-<p><b>Then the court divides the hill in three.</b> One third goes to ʿAlī bin Ḥasan, his brother
+<p>Then the court divides the hill in three. One third goes to ʿAlī bin Ḥasan, his brother
 ʿUmar, Aḥmad bin Muḥammad and their people: the Muslims who were already there. One third goes to
-Ghunaym and his people. One third goes to Mūsā and Isḥāq and their people.</p>
-<p>So two thirds of Ramallah went to the newcomers, and one third to the men who had held it. It was
-agreed in front of a judge and backed by the promised fine.</p>
+Ghunaym and his people. One third goes to Mūsā and Isḥāq and their people. So two thirds of Ramallah went to the newcomers, and one third to the men who had held it. It was
+agreed in front of a judge and backed by the promised fine{c('Ḥammūdeh (2014), p. 48: “responsibility for one-third of the village lands falls upon ʿAli bin Hasan [al-Labud], his brother ʿUmar, and Ahmad bin Muhammad [Abi al-Thana] and his people; responsibility for developing one-third … falls upon Ghunaym and his people; and responsibility for the remaining third falls upon the abovementioned ʿAli Musa and Ishaq and their people.”')}.</p>
 <p>No sultan or king appears here, and no family tree. Six farmers stand in a Jerusalem court. They
 promise to plough one hill and no other until it is all under crop, and they share it between two
-religions by agreement.</p>
+religions by agreement{c('Our reading of the court record of 1 April 1561, in Ḥammūdeh (2014), pp. 47–48.')}.</p>
 <p>The Ramallah tradition remembers the land divided into fifths among Rāshid’s five sons. The court
 record shows <b>a division into thirds in 1561, the year before the census of 1562, between Muslims and Christians</b>.
 Both can be true. One is the arrangement with the neighbours, the other the arrangement inside the
@@ -2555,6 +2515,7 @@ ent('1561 · 1562', 'documents', True, 'The Christian settlement of 1561–62',
 (Ḥammūdeh gives 29 June) the qāḍī, the judge, of Jerusalem entered in the court’s register (sijill 48, p. 88) the fact of an
 endowment of 678 AH: this ground belongs to the Ibrāhīmī sanctuary at Hebron. The case was a boundary
 dispute with al-Bīra, and the overseer of the endowment brought the deed of 678 AH into court. The deed does not survive{c('The IRCICA edition of sijill 48 prints the entry (register p. 88, <i>ḥujja</i> 1) on its p. 54, dated 23 Dhū al-Qaʿda 972; its summary says the overseer produced the endowment deed dated 678 AH. Ḥammūdeh (2014), n. 17, gives “the end of Dhu al-Qiʿda,” and he may have read the folio itself, so we print both days.')}.</p>[[C32]]
+<p>The case of 1565 also drew the town’s edges. The judge went out to the ground in person. Ramallah’s limits were set at Dayr Fazṭām to the south, the “Roman” chain wall along the road to the east, and Burj Salmiya to the north. Ḥammūdeh’s English prints the southern limit as “Dayr Qurtam,” and the reading of that word is not settled. The same volume names a Ramallah man, Ḥammād ibn Aḥmad, in 1566{c("The IRCICA edition of sijill 48, printed p. 54, read from the page images on 9 November 2026.")}.</p>
 <p>That is not a title for the family. <b>It is the reason there was room on the hill at all.</b> This
 was endowment land, worked by tenants, with the tithe going to the endowment and not to a landlord.
 The early registers split that revenue. In 1538–39 the larger share, 3,000 akçe, went to the Dome
@@ -2562,8 +2523,8 @@ of the Rock in Jerusalem and 2,000 to Hebron. By 1553–54 the whole village sup
 Abraham{c('Ḥammūdeh (2014), pp. 40–42, for the shares in the registers of 1538–39 and 1553–54: by the latter “the entire village is an endowment supporting the shrine of Abraham.”')}.
 This is the hill that, as we saw, already had a name, and the family paid Hebron for the privilege
 of settling it.</p>
-<p><b>A second register, kept by a different office for a different purpose, counts the same
-seventy-one.</b> The endowment survey of the district of Jerusalem was delivered to the treasury in
+<p>A second register, kept by a different office for a different purpose, counts the same
+seventy-one. The endowment survey of the district of Jerusalem was delivered to the treasury in
 970, that is 1562–63, the same year as the census. It lists Ramallah on its first folio, under the
 endowment of Hebron: the whole village, and “71 persons at 80 akçe, 5,680” from its Christians. The
 akçe was the Ottoman silver coin. Bayt Jālā, on the same folio, has 218 at the same rate, matching
@@ -2589,14 +2550,13 @@ name.</i>{c('John Mogannam, <i>The Ramallah Family Tree Book</i>, ch. 4, charts 
 {FIX('“The registers give counts, not names.”',
  '<b>Not true of any of them.</b> All three are <i>mufaṣṣal</i> — detailed — registers, and a <i>mufaṣṣal</i> names every household head with his father’s name. <b>The eighty names of Ramallah in 1596 are in the Ankara register: Shaheen read them, and the seventy-one Christian names repeat 1562; only the nine Muslim names are still to be read.</b>',
  'The claim confused the register with the book about it. What gives counts and not names is <b>Hütteroth and Abdulfattah’s published tabulation</b> of the 1596 defter, not the defter itself: an <i>icmāl</i> register gives a settlement and a revenue, a <i>mufaṣṣal</i> gives every household head and his patronym, and all three of these are <i>mufaṣṣal</i>. <b>The correction is not a new source. It is a shelf this book had not read to the end — and a folio in Ankara we have not yet asked for.</b>')}
-<p><b>What the nineteen prove.</b> The Kasābra, <span class="ar">الكسابرة</span>, were the Christians
+<p>Here is what the nineteen prove. The Kasābra, <span class="ar">الكسابرة</span>, were the Christians
 of Bayt Jālā. Until now, the link between them and the Christians who settled Ramallah rested on
 Ḥammūdeh’s reading of the two registers together. That was a good argument, but only an argument.
 <b>Now it can be shown name by name.</b> Our count also revises his: Ḥammūdeh has all thirty-six
-households move, and the names show nineteen.</p>
-<p>More than half the households move as a body. The rest show the ordinary losses and gains of nine
+households move, and the names show nineteen. More than half the households move as a body. The rest show the ordinary losses and gains of nine
 years. The Ramallah list is longer because more than fifty further Christian names are on it that
-are not on the Bayt Jālā list at all.</p>
+are not on the Bayt Jālā list at all{c('Registers 289 and 516, as transliterated by John Mogannam, as in the note above; Ḥammūdeh (2014), p. 45, for the Kasābra families that “left Bayt Jala and inhabited Ramallah.” The count of nineteen, and the matching, are ours.')}.</p>
 <p>Ḥammūdeh, reading the same register, counts <b>sixty-three households and eight single men</b>,
 and the heading of our family’s own transcription says the same. <i>Every reading agrees on the
 total: <b>seventy-one Christian taxpayers, sixty-three households and eight single men</b>.</i> One
@@ -2620,27 +2580,25 @@ two households, Sālim and Dīb. Shuqayr is absent altogether. <i>The one worth 
 </div></div>
 <p>The name itself has a Palestinian and Jordanian literature of its own.
 <span class="ar">الحدادين</span> means <i>the blacksmiths</i>. Hind Abū al-Shaʿr shows that Christian
-families of Transjordan specialised in the trade and carry the name to this day.</p>
-<p>Travellers in the nineteenth century met Christian blacksmiths in the villages of ʿAjlūn in 1868,
+families of Transjordan specialised in the trade and carry the name to this day. Travellers in the nineteenth century met Christian blacksmiths in the villages of ʿAjlūn in 1868,
 1877 and 1884. Tamīmī and Bahjat recorded that most Nablus Christians were blacksmiths or
 leather-dyers. And the Jerusalem court records of the seventeenth century treat blacksmithing as a
 trade for Christians only{c('Hind Abū al-Shaʿr, <span class="ar">تاريخ شرق الأردن في العهد العثماني</span> (Amman: Jordanian Ministry of Culture, 2010), p. 364; Rafīq al-Tamīmī and Muḥammad Bahjat, <span class="ar">ولاية بيروت</span> (1917), p. 123; Maḥmūd ʿAṭāllah on seventeenth-century Jerusalem; all cited in Ḥammūdeh (2014), n. 52. <b>The family name is an occupation, and the occupation was a Christian one in this country. That is not a lesser origin than a dynasty; it is a better-documented one.</b>')}.</p>
 <p><i>A trade name is not a family tree, and it does not contradict one. But <b>it is the explanation
-the record supports</b>, and it should come first.</i></p>
-<p>This brings the register question into focus. <span class="ar">حديد</span> and
+the record supports</b>, and it should come first.</i>{c('Our judgement, from the sources in the note above.')} This brings the register question into focus. <span class="ar">حديد</span> and
 <span class="ar">حداد</span>, “iron” and “blacksmith”, share the same root and differ by one letter.
 In an Ottoman clerk’s hand, in a register written without the dots that tell letters apart, they look
-almost the same. <b>John transliterated it Hadeed.</b></p>
-<p>And it is not new in 1562. Jareer bin Hadeed is in the Bayt Jālā register of 1553 as well, one of
+almost the same. <b>John transliterated it Hadeed.</b> And it is not new in 1562. Jareer bin Hadeed is in the Bayt Jālā register of 1553 as well, one of
 the nineteen who make the move. <i>If that reading is right, the family name is in a document nine
 years before the Christian settlement</i>{c('Jareer bin Hadeed appears in both registers; Ghneim bin Hadeed and Ghanayem bin Hadeed appear at Ramallah in 1562. <b>The reading cannot be settled from a transliteration.</b> It requires the Arabic of Registers 289 and 516 — the Istanbul <i>tapu tahrir</i> series, I.S. 289 and I.S. 516 — read for the pointing. Until then this is a lead, not a finding, and it is exactly the kind of surname resemblance this book warns against three eras earlier, in the <span class="ar">الحدادة</span> entry.')}.</p>
+<p>Two court records put the names on the hill. Ḥammūdeh found them in the Jerusalem registers. On 27 November 1604 the court recorded a reconciliation between ʿUbayd ibn Ghānim “of the clan of the sons of Hadid” and Muṣliḥ ibn Ibrāhīm “of the sons of al-Naqqāsh,” both Christians of Ramallah. On 3 July 1605 it names “Muṣliḥ son of the Christian Shuqayr, from the families of Ramallah.” These are the only mentions of the town in the court records we have between 1596 and 1800. They put a Ḥadīd clan and a Shuqayr here within forty-three years of the register of 1562, where Shuqayr is missing. They bear on whether the old name was Ḥadīd or Ḥaddād. They do not settle it{c("Sijill 84, p. 541, and sijill 85, p. 188, as Ḥammūdeh (2014) reports them at p. 49 and in his notes 74 and 76. The registers themselves are unpublished.")}.</p>
 {FIX('A finding.',
  '<b>A lead, and the trap named beside it.</b>',
  'This book has already refused one attractive surname match — al-Suwaydī’s <span class="ar">الحدادة</span>, an unrelated North African group — on the ground that a resemblance between a clan name and an ancestor’s name is not evidence of anything. <b>The same rule applies here, to our own advantage rather than against it.</b> Ḥadīd is worth the trip to Istanbul, where registers 289 and 516 are; Ankara holds the 1596 mufaṣṣal. It is not worth a sentence in the family’s history until somebody makes it.')}
 <p>One more number to keep. The ten Muslim households of 1562 are named too: Khaleel bin Hassaan,
 ʿAmeer bin ʿOmar, Hasan bin ʿAta, Ahmad bin Muhammad and six more. <b>They were on the hill first, and
 the register puts them at the head of the page.</b> We have long said that
-Muslims were never absent from Ramallah. <i>Now we can say who they were.</i></p>"""),
+Muslims were never absent from Ramallah. <i>Now we can say who they were.</i>{c('Register 516, as transliterated by John Mogannam, as in the first note of this entry; Ḥammūdeh (2014), p. 45, for “the ten Muslim families residing in Ramallah.”')}</p>"""),
 
 ent('after 1562', 'oral', True, 'The five sons and the eight clans',
  'Ramallah was now a mostly Christian village on endowment land, counted by the Ottoman clerks. The family remembers how its land was shared out. It was divided in fifths among <b>Haddad, Ibrahim, Jirius, Shukair and Hassaan</b>. Jirius was not satisfied, so he was given the extra parcel called Karm ʿAli. Haddad’s fifth was then divided again among his own five sons{}.'.format(c('Shāhīn (1982), ch. 1: the fifths, Karm ʿAli, and the eight clans — four Hadadeh (ʿAwwād, Sharaka, Yousef, and Jaghab-with-ʿAzzouz, the ʿAzzouz, Farḥāt and Ghannām families having merged with the Jaghab, Arabic ed. p. 24) and four Hamayel.')),
@@ -3346,50 +3304,49 @@ sect('Three things said plainly', 'The Karak evidence, two false leads, and the 
 ent('1812 → 1934', 'documents', False, 'When the Ḥaddādīn name enters the record',
  'Our family’s road runs through Karak, and we can now date the Karak end of it quite closely. The date turns out to be <b>much later than the tradition suggests</b>, and we should say so plainly.',
  f"""
-<p><b>24 March 1806.</b> Ulrich Seetzen, riding south past the ruins of Shīḥān, came to Ḥumaymāt,
+<p>On 24 March 1806 Ulrich Seetzen, riding south past the ruins of Shīḥān, came to Ḥumaymāt,
 north of Karak. <b>“At Ḥumaymāt we found twelve tents pitched in a circle, lived in by Greek
 Christians from Karak, who live in tents like the Bedouin.</b> We were well received … with bread
 dipped in oil, and coffee. <b>They call themselves Ḥaddādīn.”</b> Four days later, at Karak, he sent
 his man “to the district of the Christian Ḥaddādīn” to recover goods stolen from them. These were not
 Bedouin but Greek Orthodox townspeople of Karak camping with their flocks, and they gave the name
 themselves. <b>It is the earliest eyewitness record of the Ḥaddādīn name</b>, some seventy years before
-the church records{c('Ulrich Jasper Seetzen, <i>Reisen durch Syrien, Palästina, Phönicien, die Transjordan-Länder, Arabia Petraea und Unter-Aegypten</i>, ed. Fr. Kruse, vol. I (Berlin, 1854), p. 411: „Bey Ḥmeimât fanden wir zwölf in einem Kreise aufgeschlagene Zelte, welche von griechischen Christen aus Karrak bewohnt wurden, die wie die Beduinen unter Zelten wohnen … Sie nennen sich Ḥaddâdîn.“ P. 418 (28 March): „in die Gegend der Christen Ḥaddâdîn“. Page checked by this project, 26 Nov 2026. Chatelard (2000), PDF p. 34 n., reads the page as the tents of “Bedouin” Ḥaddādīn; Seetzen says rather that they lived in tents <i>like</i> Bedouin. '+D('1854_Seetzen_Reisen_durch_Syrien_Bd1.pdf')+'.')}.
-The place fits. A century later Musil gives the northern edge of Karak’s farmland as a line drawn
+the church records{c('Ulrich Jasper Seetzen, <i>Reisen durch Syrien, Palästina, Phönicien, die Transjordan-Länder, Arabia Petraea und Unter-Aegypten</i>, ed. Fr. Kruse, vol. I (Berlin, 1854), p. 411: „Bey Ḥmeimât fanden wir zwölf in einem Kreise aufgeschlagene Zelte, welche von griechischen Christen aus Karrak bewohnt wurden, die wie die Beduinen unter Zelten wohnen … Sie nennen sich Ḥaddâdîn.“ P. 418 (28 March): „in die Gegend der Christen Ḥaddâdîn“. Page checked by this project, 26 Nov 2026. Chatelard (2000), PDF p. 34 n., reads the page as the tents of “Bedouin” Ḥaddādīn; Seetzen says rather that they lived in tents <i>like</i> Bedouin. '+D('1854_Seetzen_Reisen_durch_Syrien_Bd1.pdf')+'.')}.</p>
+<p>The place fits. A century later Musil gives the northern edge of Karak’s farmland as a line drawn
 “from Khirbet Fuḥāra to Shīḥān”, and Seetzen reached Ḥumaymāt an hour beyond Shīḥān, riding toward
 Karak: the tents stood just inside the town’s own fields{c('Musil, <i>Arabia Petraea</i> III (1908), p. 88: „Die Nordgrenze des Keraker Besitzes bildet jetzt eine gerade Linie gezogen von ḫ. Fuḥâra nach Šîḥân.“ Seetzen (1854), I, p. 411: Shīḥān, then half an hour to the ruin of Kreha, then half an hour more to Ḥumaymāt. The boundary is Musil’s, of the 1890s; that it held in 1806 is inference.')}.</p>
-<p><b>1812.</b> The Swiss traveller Burckhardt counted about <b>150 Christian families at Karak</b>,
+<p>In 1812 the Swiss traveller Burckhardt counted about <b>150 Christian families at Karak</b>,
 and he did not name the Ḥaddādīn among them{c('J. L. Burckhardt, <i>Travels in Syria and the Holy Land</i> (London, 1822), on the Christians of Karak. He names no clans.')}. As we saw earlier in this chapter, he was also told
 that Karak’s Christians were, in the main, <i>descendants</i> of refugees from Jerusalem,
-Bethlehem and Beit Jala{c('J. L. Burckhardt, <i>Travels in Syria and the Holy Land</i> (London: John Murray, 1822), 381: “Kerek is inhabited by about four hundred Turkish, and one hundred and fifty Christian families… The Christians are, for the greater part, descendants of refugees from Jerusalem, Bethlehem, and Beit Djade.” <b>This is not migration Burckhardt observed. It is what the Christians of Karak told him about their ancestry.</b>')}.</p>
-<p>It does not break our family’s tradition of coming out of Karak. It does mean that <b>the road by
+Bethlehem and Beit Jala{c('J. L. Burckhardt, <i>Travels in Syria and the Holy Land</i> (London: John Murray, 1822), 381: “Kerek is inhabited by about four hundred Turkish, and one hundred and fifty Christian families… The Christians are, for the greater part, descendants of refugees from Jerusalem, Bethlehem, and Beit Djade.” <b>This is not migration Burckhardt observed. It is what the Christians of Karak told him about their ancestry.</b>')}. It does not break our family’s tradition of coming out of Karak. It does mean that <b>the road by
 itself proves a connection, never a direction</b>.</p>
 {FIX('A one-way migration corridor: Karak → Palestine.',
  'A <b>corridor remembered in both directions</b>. Burckhardt’s Karak Christians said they were descended from refugees out of Jerusalem, Bethlehem and Bayt Jālā.',
  'The map and the narrative may show the family’s claimed route, but must not use the corridor’s existence as evidence of which way anyone travelled. Direction has to come from a document about <i>this</i> family, not from the road.')}
-<p><b>About 1879: the first named Ḥaddādīn at Karak.</b> A house in the town is said to have belonged
+<p>Karak Christians began resettling Maʿīn from 1867 (Ottoman records). The family
+remembers the Ḥaddādīn move as 1892, and it came in stages, as we told in “What the family remembers.” The Latin Patriarchate’s own history of Maʿīn names the
+Ḥaddādīn among the Christians who came from Karak{c('Ḥammūdeh (2014), p. 44, citing Abū al-Shaʿr: Maʿīn lay in ruins until 1284 AH (1867), when Christian families from Karak settled and rebuilt it; it had 30 households in 1288 AH (1871). N. Shaheen (2005), ch. 2, p. 16, for 1892. The Latin Patriarchate of Jerusalem’s page for Maʿīn says only that the Ḥaddādīn came from Karak at the end of the nineteenth century. A date of 1886 sometimes given has no traceable source.')}. <b>This is the strongest evidence from an institution that ties the clan to
+the place.</b></p>
+<p>The first Ḥaddādīn we can name at Karak dates from about 1879. A house in the town is said to have belonged
 to Jreis Sulayman Haddadeen{c('Reported attribution of a Karak house to Jreis Sulayman Haddadeen, c. 1879. A deed, building inscription, tax entry, photograph or conservation inventory is still needed to confirm it.')}.</p>
-<p><b>About 1905.</b> Antonin Jaussen counted the Christian tribes of Karak: “eight in number; 200
+<p>About 1905 Antonin Jaussen counted the Christian tribes of Karak: “eight in number; 200
 households.” He lists the Ḥaddādīn eighth, under their sheikh Khalīl bin Ibrāhīm. The Ḥalasa come first,
 under ʿĪsā al-Qusūs. Within the town the Ḥaddādīn were a small Christian lineage with a sheikh of their
 own{c('Jaussen (1908), p. 396: « Les tribus chrétiennes de Kérak sont au nombre de huit; 200 hâneh »; « el-Haddâdin, Halîl ben Ibrahîm ». '+D('1908_Jaussen_Coutumes_des_Arabes_au_pays_de_Moab.pdf')+'.')}.</p>
-<p><b>From 1867.</b> Karak Christians began resettling Maʿīn from 1867 (Ottoman records). The family
-remembers the Ḥaddādīn move as 1892; it came in stages, and the clan settled there for good in 1909. The Latin Patriarchate’s own history of Maʿīn names the
-Ḥaddādīn among the Christians who came from Karak{c('Ḥammūdeh (2014), p. 44, citing Abū al-Shaʿr: Maʿīn lay in ruins until 1284 AH (1867), when Christian families from Karak settled and rebuilt it; it had 30 households in 1288 AH (1871). N. Shaheen (2005), ch. 2, p. 16, for 1892. The Latin Patriarchate of Jerusalem’s page for Maʿīn says only that the Ḥaddādīn came from Karak at the end of the nineteenth century. A date of 1886 sometimes given has no traceable source.')}. <b>This is the strongest evidence from an institution that ties the clan to
-the place.</b></p>
-<p><b>The 1920s</b> bring confirmation in print. Al-Ziriklī lists fifteen Greek Orthodox Ḥaddādīn
+<p>The 1920s bring confirmation in print. Al-Ziriklī lists fifteen Greek Orthodox Ḥaddādīn
 houses at Karak. Kaḥḥāla repeats the figure in his dictionary of tribes of 1949, which gathers earlier
 authorities and is not a separate witness{c('Kaḥḥāla, <i>Muʿjam qabāʾil al-ʿArab</i>, s.v. al-Ḥaddādīn: a Christian Greek Orthodox clan of Karak of fifteen houses. <b>Kaḥḥāla assigns them no Ghassanid ancestry.</b> '+D('1949_Kahhala_Mujam_qabail_al-Arab_v4.pdf')+'.')}. Importantly, <i>both assign them no Ghassanid
 ancestry.</i></p>
-<p><b>1934: the claim is written down.</b> Frederick Peake, listing the tribes of Transjordan, calls
+<p>In 1934 the claim was written down. Frederick Peake, listing the tribes of Transjordan, calls
 the Karak Ḥaddādīn “one of the Christian tribes of Karak, and the oldest of them; they claim to be
 Ghassanids”{c('F. G. Peake, <span class="ar">تاريخ شرقي الأردن وقبائلها</span> (Jerusalem, 1935), p. 348, page image read: <span class="ar" dir="rtl">من عشائر الكرك المسيحية وأقدمها ويزعمون أنهم غساسنة</span>. '+D('1935_Peake_Tarikh_sharqi_al-Urdun_wa-qabailiha.pdf')+'.')}.</p>
+<p>The Christian families went back and forth. Frederick Peake, writing of the Christian clans of Transjordan, says: “Most of the Christian clans hail from Palestine … In el-Karak, many of them have come from Hebron, Bethlehem and Jerusalem.” Heikki Palva, who quotes him, adds that the clans’ claims of Ghassanid origin are as impossible to prove as the Muslim clans’ claims of Bedouin descent. Set beside Burckhardt, this does not refute our tradition. It shows that Christian families moved in both directions between Karak and the Jerusalem hills, over centuries, and ours may have done both{c("Heikki Palva, in the <i>Journal of Arabic and Islamic Studies</i> 8 (2008), pp. 54–55, quoting Peake. Read online;")}.</p>
 {FIX('Peake “records their claim of descent from Banū Ghassān, and states that the claim lacks supporting proof.”',
  'Peake <b>records the claim and passes no judgement on it</b>: “they claim to be Ghassanids.”',
  'The Arabic edition of 1935, p. 348, read from the page. We have not seen the English <i>History and Tribes of Jordan</i> (1958); if a doubt is printed there, it will be cited by page. Until then the stronger wording goes.')}
-<p><b>1979: a Palestinian authority names the family outright.</b> We could follow the
+<p>In 1979 a Palestinian authority named the family outright. We could follow the
 Ḥaddādīn–Ghassān question through Peake and Kaḥḥāla alone, but it belongs to the Palestinian
-record first.</p>
-<p>Muṣṭafā Murād al-Dabbāgh wrote <span class="ar">القبائل العربية وسلائلها في بلادنا فلسطين</span>,
+record first. Muṣṭafā Murād al-Dabbāgh wrote <span class="ar">القبائل العربية وسلائلها في بلادنا فلسطين</span>,
 a whole book on the Arab tribes of Palestine and their descendants. It has a chapter on the
 Ghassanids. Under <span class="ar">ومن سلائل الغسانيين</span>, “and among the lines of the
 Ghassanids,” <b>the first name he lists is <span class="ar">الحدادين</span></b>{c('<span class="ar">مصطفى مراد الدباغ، القبائل العربية وسلائلها في بلادنا فلسطين</span>, chapter <span class="ar">الغساسنة</span>, 151–55, at 153: <span class="ar">ومن سلائل الغسانيين نذكر: ١ ــ الحدادين</span>. He traces them to Biskintā on the flank of Jabal Ṣannīn and thence to ʿAnbah, Sammūʿ, Khanzīra and Dayr Abū Saʿīd in the ʿAjlūn district and al-Salṭ in the Balqāʾ, and adds <span class="ar">ومن الحدادين جماعات نزلت فلسطين وخاصة بيت المقدس</span>. <b>His footnote for the Transjordanian branch is Peake, <i>Tārīkh sharqī al-Urdunn wa-qabāʾiluhā</i>, 246</b> — the same officer who recorded the claim in 1934 as the clan’s own. ' + D('1979_Dabbagh_al-Qabail_al-Arabiyya_fi_Filastin.pdf') + '.')}.</p>
@@ -3397,10 +3354,10 @@ Ghassanids,” <b>the first name he lists is <span class="ar">الحدادين</
 claim that exists.</b> He writes from inside the country, in Arabic. He names the Ḥaddādīn among
 Ghassanid lines, and traces the branch that crossed into Transjordan through ʿAjlūn and al-Salṭ, and
 then <span class="ar">ومن الحدادين جماعات نزلت فلسطين</span>, “and of the Ḥaddādīn, groups came down
-into Palestine.”</p>
+into Palestine”{c('Al-Dabbāgh (1979), p. 153, as in the note above.')}.</p>
 <p>But his own footnote sends the reader back to Peake. So al-Dabbāgh is not a separate witness to the
 descent. He is a Palestinian scholar gathering, in Arabic, the same tradition we have been looking
-into. <i>That is worth having, and it is not the same thing as proof.</i></p>
+into. <i>That is worth having, and it is not the same thing as proof.</i>{c('Al-Dabbāgh (1979), p. 153, and his footnote citing Peake, p. 246, as in the note above.')}</p>
 <p>There is a further step. Peake’s Ghassanid Ḥaddādīn of Biskintā came to him from Iskandar
 al-Maʿlūf, and ʿĪsā Iskandar al-Maʿlūf’s own family history of 1907 says where that family came from:
 “the Banū al-Ḥaddād: their ancestor Jibrāʾīl, or Dāwūd, came from Adhraʿ in the Ḥawrān with his six
@@ -3414,48 +3371,44 @@ perhaps Jifnā, and he hedges both, in the tribes book and again in his village 
 see.</p>
 <p><i>The Palestinian record puts our claimed people on the plateau the tradition names, and nowhere
 near these hills until we walked here ourselves.</i> That is exactly what we have found from the
-Ottoman side, reached separately from the Arabic.</p>
+Ottoman side, reached separately from the Arabic{c('Our reading of al-Dabbāgh (1979), pp. 151–55, beside the registers in Ḥammūdeh (2014).')}.</p>
 <p>So the Karak evidence comes to this. <b>The clan is firmly at Karak from the late nineteenth
 century, and in print as such by the 1920s.</b> The Ghassanid claim attached to it is first recorded
-in 1934, by an outsider, as the clan’s own claim.</p>
-<p>Everything earlier is background to the claim: the plateau’s Christian life, much reduced and possibly interrupted, from Nitl to
+in 1934, by an outsider, as the clan’s own claim. Everything earlier is background to the claim: the plateau’s Christian life, much reduced and possibly interrupted, from Nitl to
 Shawbak to the register of 1596. It is good background. But it is not a chain of fathers, and we
-will not present it as one.</p>"""),
+will not present it as one{c('Our summary of the dated witnesses above: Seetzen (1854), I, p. 411; Jaussen (1908), p. 396; Kaḥḥāla, s.v. al-Ḥaddādīn; Peake (1935), p. 348.')}.</p>"""),
 
 ent('a warning', 'none', False, 'Two false leads',
  'Both are the kind of mistake a family history makes when a name looks familiar. We mark them here so that nobody follows them twice.',
  f"""
-<p><b>The first lead: Dayr Ghassāna.</b> About nineteen kilometres north-north-west of Ramallah as the
+<p>The first lead is Dayr Ghassāna. About nineteen kilometres north-north-west of Ramallah as the
 crow flies, some twenty-five by road, there is a village whose name looks like a gift. People often point to it as proof that Ghassanids settled in
 these hills. We went to the Palestinian and Arabic sources first. They do not support that idea, but
-they say something better than a flat no.</p>
-<p><b>The earliest text is Arabic, and it does not choose.</b> In 1710 the traveller Muṣṭafā
+they say something better than a flat no{c('The distances are ours, read from the map, and come from no source.')}.</p>
+<p>The earliest text is Arabic, and it does not choose. In 1710 the traveller Muṣṭafā
 al-Bakrī stood at the village: <span class="ar">ووقفنا على تلك الآثار</span>, “and we stopped at
 those remains.” He reached for two reference books, al-Jawharī’s <i>Ṣiḥāḥ</i> and al-Suyūṭī’s
-<i>Lubb al-albāb</i>, and set out <b>two different Ghassāns</b>.</p>
-<p>One was the Azdī water of the Jafnid kings. The other was <span class="ar">غسّان بن جذام</span>, a
+<i>Lubb al-albāb</i>, and set out <b>two different Ghassāns</b>. One was the Azdī water of the Jafnid kings. The other was <span class="ar">غسّان بن جذام</span>, a
 clan of the Ṣadif of Ḥimyar, an entirely different people. <i>He chose neither, and turned at once to
 the Barāghitha, the Barghūthī family, who actually lived there</i>{c('<span class="ar">مصطفى بن كمال الدين البكري الصديقي، «الخمرة الحسية في الرحلة القدسية»</span>, the journey of 1122/1710, serialised in <span class="ar">مجلة الرسالة</span>, no. 801, p. 38. He quotes al-Jawharī’s <i>Ṣiḥāḥ</i> for the Azdī water of the Jafnids and al-Suyūṭī’s <i>Lubb al-albāb</i> for <span class="ar">غسّان بن جذام بطن من الصدف</span>, and settles neither. <b>Ghussān b. Judhām of the Ṣadif is independently attested — al-Dāraquṭnī, <i>al-Muʾtalif wa-l-mukhtalif</i> ii.976 and iv.1800; al-Samʿānī, <i>al-Ansāb</i> iii.316; Ibn Ḥajar, <i>Tabṣīr al-muntabih</i> iii.1045; al-Bakrī, <i>Muʿjam mā istaʿjam</i> i.317 — and is a different people from the Jafnids entirely.</b>')}.</p>
 <p>That second reading is real, old and supported by other sources, and later writers quietly dropped
-it. <b>Bringing it back is the one correction we would press.</b></p>
-<p><b>The standard Palestinian entry is cautious, and its own source points east.</b> Muṣṭafā Murād
+it. <b>Bringing it back is the one correction we would press.</b>{c('Our judgement, from the sources in the note above.')}</p>
+<p>The standard Palestinian entry is cautious, and its own source points east. Muṣṭafā Murād
 al-Dabbāgh, in <span class="ar">بلادنا فلسطين</span>, writes
 <span class="ar">يبدو أنّ اسمها يعود إلى أنّ طائفة من الغساسنة نزلتها</span>, <i>“it appears that</i>
 its name goes back to a group of the Ghassanids having settled it.” He offers no evidence beyond the
-name.</p>
-<p>The authority he cites, al-Qalqashandī, places Ghassān at al-Balqāʾ, the Yarmūk and Ḥimṣ: <b>not
+name. The authority he cites, al-Qalqashandī, places Ghassān at al-Balqāʾ, the Yarmūk and Ḥimṣ: <b>not
 one place west of the Jordan</b>{c('<span class="ar">مصطفى مراد الدباغ، بلادنا فلسطين، ج ٨ ق ٢، «دير غسّانة»، ص ٢٦٦–٢٧٠</span>. His footnote sends the reader to al-Qalqashandī, <span class="ar">نهاية الأرب في معرفة أنساب العرب</span>, no. 1421, i.388, which locates Ghassān <span class="ar">بالبلقاء… وباليرموك الجمّ الغفير، وبحمص منهم جماعة</span> — al-Balqāʾ, the Yarmūk and Ḥimṣ. <b>Al-Dabbāgh himself also prints al-Bakrī’s Ṣadif alternative on the same pages, without deciding between them.</b> Pagination is that of the Bibliotheca Alexandrina scan; the Dār al-Ṭalīʿa and Dār al-Hudá editions differ.')}. Shurrāb repeats al-Dabbāgh’s sentence word for word, caution
 and all, and drops the Ṣadif alternative{c('<span class="ar">محمد محمد حسن شرّاب، معجم بلدان فلسطين</span> (Damascus–Beirut: Dār al-Maʾmūn li-l-Turāth, 1407/1987), 393–94, reproducing al-Dabbāgh’s <span class="ar">يبدو أنّ</span> verbatim. <i>Two of the three standard Palestinian gazetteers are therefore one source counted twice — and the transmission lost the competing etymology on the way.</i> Shukrī ʿArrāf’s <span class="ar">المواقع الجغرافية في فلسطين</span> has no entry: its remit is sites inside the Green Line.')}.</p>
-<p><b>Shahîd sides with the caution.</b> He places Dayr Ghassāna “some thirty kilometers
+<p>Shahîd sides with the caution. He places Dayr Ghassāna “some thirty kilometers
 northwest of Jerusalem,” in our own district, and notes that its villagers of the eighteenth century
 claimed descent from al-Ṣadif, which is al-Bakrī’s second reading. His judgement is that “the
 Ghassanids most probably only built the monastery but did not provide it with settlers.” He also
 withdraws a “Karawa Banī Ghassān” as a misreading of Ḥassān{c('Shahîd, BASIC I.1 (1995), p. 655, and the addenda in I.2, p. 996, citing al-Dabbāgh, <i>Bilādunā</i> viii/2, 266–70. '+D('1995_Shahid_Byzantium_and_the_Arabs_6th_Century_v1p1.pdf')+', '+D('1995_Shahid_Byzantium_and_the_Arabs_6th_Century_v1p2.pdf')+'.')}.</p>
-<p><b>The clearest witness is the village’s own son.</b> ʿUmar al-Ṣāliḥ al-Barghūthī of Dayr Ghassāna
+<p>The clearest witness is the village’s own son. ʿUmar al-Ṣāliḥ al-Barghūthī of Dayr Ghassāna
 wrote <span class="ar">تاريخ فلسطين</span> (Jerusalem, 1923) with Khalīl Totah. It was the first
 Palestinian national history. He writes about his own village and its Barghūthī shaykhs, and <b>says
-nothing at all about a Ghassanid origin for its name</b>.</p>
-<p><i>He is not shy of Ghassān. He places the Palestinian Ghassanid remnant among the Balāwina of Banī
+nothing at all about a Ghassanid origin for its name</b>. <i>He is not shy of Ghassān. He places the Palestinian Ghassanid remnant among the Balāwina of Banī
 Ṣaʿb and the Baysān valley, and he claims Ghassanid descent for Palestine’s Arab Christians as a
 national claim. He simply does not attach it to Dayr Ghassāna.</i>{c('<span class="ar">عمر الصالح البرغوثي وخليل طوطح، تاريخ فلسطين</span> (Jerusalem, 1923): p. 239 for the Barāghitha as amīrs of the Qaysiyya in Banī Zayd, Banī Murra and Banī Sālim <span class="ar">ومركزهم دير غسانة</span> — and no etymology; p. 124 for the Palestinian Ghassanid remnant among <span class="ar">البلاونة</span> of Banī Ṣaʿb, al-Sabʿ and Ghawr Baysān; p. 189 for Palestine’s Arab Christians <span class="ar">وأثبتوا أنهم من أبناء غسان وطيّ وتغلب الذين هم من صميم العرب</span>. <b>The leading man of Dayr Ghassāna, writing the first Palestinian national history, does not claim the Ghassanid etymology for his own village.</b>')}</p>
 <p>So here is where the Arab and Palestinian sources leave us. In the Arabic tradition the name has
@@ -3463,40 +3416,40 @@ three possible origins. One is the Jafnid water. One is Ghussān b. Judhām of t
 the ordinary word <span class="ar">غسّانة</span>, “handsome,” which Ibn Durayd already gave and the
 <i>Lisān al-ʿArab</i> keeps. <i>The Jafnid origin is the only one of the three with nothing behind
 it but the sound of the word</i>{c('<span class="ar">ابن دريد، الاشتقاق</span>, 435: after stating that the children of Jafna were named for a water <span class="ar">ليس بأبٍ ولا أمٍّ</span>, he adds that where others are called Ghassān the derivation is from <span class="ar">الغُسَن</span>, tresses of hair, <span class="ar">أو يكون من قولهم غَيْسان الشباب</span>, “the first freshness of youth.” The same sense in <span class="ar">ابن منظور، لسان العرب</span> xiii.313; <span class="ar">الأزهري، تهذيب اللغة</span> viii.70, 149; <span class="ar">ابن فارس، مقاييس اللغة</span> iv.405; and Yāqūt s.v. <span class="ar">غسان</span>, who brackets the water-story with four morphological derivations. <i>This etymology is sometimes attributed to modern Western scholarship. It is not modern and it is not Western: it is Ibn Durayd’s, and the Western citation of it is a route to the Arabic, not a substitute for it.</i>')}.</p>
-<p><b>The village’s name and our family’s nisba, the name that marks descent, are not the same
-evidence, and our family’s claim does not need the village.</b></p>
-<p><b>The second lead: “al-Ḥaddāda” in al-Suwaydī is not us.</b> This classical genealogist has an
+<p>The village’s name and our family’s nisba, the name that marks descent, are not the same
+evidence, and <b>our family’s claim does not need the village</b>{c('Our conclusion, from the sources in this entry.')}</p>
+<p>The second lead, “al-Ḥaddāda” in al-Suwaydī, is not us either. This classical genealogist has an
 entry under that name. Beside it is a Banū al-Ṣabr among Ghassān, which looks temptingly like
 <i>Sabra</i>. It is a coincidence. <b>Al-Ḥaddāda is an unrelated Lubayd/Sulaym group in North
 Africa</b>, and a likeness between an Arabic clan name and an ancestor’s name is not evidence of
-anything{c('Muḥammad Amīn al-Suwaydī, <i>Sabāʾik al-dhahab fī maʿrifat qabāʾil al-ʿArab</i>, s.vv. In the family library, '+D('1831_Suwaydi_Sabaik_al-Dhahab_qabail_al-Arab.pdf')+'.')}.</p>
-<p><i>Similar surnames are the most common way family histories go wrong. We name the trap here so
+anything{c('Muḥammad Amīn al-Suwaydī, <i>Sabāʾik al-dhahab fī maʿrifat qabāʾil al-ʿArab</i>, s.vv. In the family library, '+D('1831_Suwaydi_Sabaik_al-Dhahab_qabail_al-Arab.pdf')+'.')}. <i>Similar surnames are the most common way family histories go wrong. We name the trap here so
 that no later editor walks into it.</i></p>
-<p><b>And a book we long failed to find, because we were looking for the wrong
-title.</b> The wheel chart of the Karak clan in the family presentation has the caption <i>“El-Haddadeen
+<p>And there is a book we long failed to find, because we were looking for the wrong
+title. The wheel chart of the Karak clan in the family presentation has the caption <i>“El-Haddadeen
 Tribe, Origins and Branches, Warda Books, 2025.”</i> For a long time we could not find such a
-book in any catalogue, and went looking for a different one.</p>
+book in any catalogue, and went looking for a different one{c('The caption as printed in the family presentation of 2026; the book itself is in the next note.')}.</p>
 <p>The caption is not a ghost. It is a loose English rendering of a real book, listed in catalogues
 and possible to obtain: <b>Munther Haddadin, <span class="ar">دولة الغساسنة؛ أصيلها ورحيلها</span></b>
 (<i>The Ghassanid State: Its Origin and Its Departure</i>), Amman: <span class="ar">دار ورد
 الأردنية للنشر والتوزيع</span>, <b>2024</b>, ISBN 978-9923-76-975-1{c('Munther Haddadin, <span class="ar">دولة الغساسنة؛ أصيلها ورحيلها</span> (Amman: <span class="ar">دار ورد الأردنية للنشر والتوزيع</span>, 2024), ISBN 978-9923-76-975-1; announced in the Jordanian press on publication and listed by Neel wa Furat with the publication date 29 July 2024. <b><span class="ar">دار ورد</span> is “Dār Ward” — the presentation’s “Warda Books.”</b> The English caption also renders <span class="ar">أصيلها ورحيلها</span>, “its origin and its departure,” as “Origins and Branches,” and dates the book a year late.')}.
 <i>“Warda Books” is <span class="ar">دار ورد</span>. The year is one out. The title was translated
 loosely. Everything else in the caption is right, and the chart under it is that book’s plate 84.</i></p>
+<p>Munther Haddadin names the Ḥaddādīn, with the Qaʿwār, among Jordan’s Ghassanid families, and writes that the clan’s “origins are in Shawbak.” He says the Ghassanids of Palestine, “most of whose origins go back to the Ḥaddādīn in Jordan,” founded the Ramallah Club in America, citing Zahran. And he is frank about the evidence: many Arab claims to Ghassanid descent are “not based on evidence,” though the tradition is strong among Christian families. His statement that the Ḥaddādīn rebuilt Karak in 650 has no source behind it, since Zahran does not give that year, and we do not use it{c("Munther Haddadin, <span class='ar'>دولة الغساسنة؛ أصيلها ورحيلها</span> (Amman, 2024), pp. 155–156: <span class='ar' dir='rtl'>وعشيرة الحدادين وأصولها في الشوبك</span>; <span class='ar' dir='rtl'>فالغساسنة من فلسطين (ومعظمهم تعود أصولهم إلى الحدادين في الأردن) أسسوا نادي رام الله</span>; <span class='ar' dir='rtl'>غير مستندة إلى دليل</span>. " + D('2024_Haddadin_Dawlat_al-Ghasasina_SCAN.pdf') + '.')}.</p>
 {FIX('“<i>El-Haddadeen Tribe, Origins and Branches</i> (Warda Books, 2025) appears in no catalogue anywhere, and the tree attributed to it cannot be assessed until its pages are produced.” Earlier editions went on to propose <span class="ar">عشائر الحدادين</span> by <span class="ar">عباس حدادين</span> (2016) as the book actually meant.',
  '<b>The book is Munther Haddadin, <span class="ar">دولة الغساسنة؛ أصيلها ورحيلها</span>, Dār Ward al-Urduniyya, Amman, 2024</b> — and this book had already found it, printed its ISBN, and then wrongly concluded that it “contains no Karak clan genealogy at all.” <i>It contains the wheel.</i>',
  'A publisher’s name anglicised, a title translated loosely and a year off by one were enough to send two editions of this book down a false trail — and the false trail was published, which is why the retraction is printed here at the same size. <b>The 2016 identification is withdrawn.</b> The earlier titles remain worth having: <span class="ar">عشائر الحدادين</span> (2016) and <span class="ar">عشائر الحدادين حتى عام ١٩٩١م</span> by Khalaf Khalīl, Munīr Jiryis and ʿAwwād Jiryis Ḥaddādīn are real books about this clan, and the question of whether Ṣaqr and 1561 appear in the 1991 volume — before Haddadin 2024 — is still the decisive test of the Karak tradition’s age.')}
-<p><b>What stays true.</b> The wheel is a family tree published in 2024, <b>not an
+<p>What stays true is this. The wheel is a family tree published in 2024, <b>not an
 Ottoman record</b>. Naming its source correctly lifts
 it from a caption nobody could check to a book anyone can cite. <i>It does not lift it to a
-document.</i></p>
+document.</i>{c('Haddadin (2024), plate 84, as above.')}</p>
 <p>This matters for how we weigh witnesses. The 2026 family presentation reproduces plate 84 of that
 same book. <i>So the presentation and Haddadin 2024 are one stream of evidence, not two separate
-witnesses.</i> That is why the evidence badges on the family ladder change at 1500.</p>
+witnesses.</i> That is why the evidence badges on the family ladder change at 1500{c('The family presentation of 2026, which reproduces plate 84 of Haddadin (2024).')}.</p>
 <p>We do not have two independent witnesses for Rāshid. <b>The Karak tradition was written down by
 ʿAdnān al-Ḥaddādīn (1953), Abū Rayya (1980) and the Karak wheel (2024); Shāhīn (1982) prints ʿAdnān’s
 account and adopts it, and the co-authors’ chart follows Shāhīn.</b> It is one tradition written down
 several times. The independent witness is the registers, which reach his grandchildren in 1561–62 and
-never name him.</p>
+never name him{c('ʿAdnān’s account, in N. Shaheen (2005), ch. 2, pp. 13–16; Abū Rayya, as quoted in <i>Qiṣṣat madīnat Rām Allāh wa-l-Bīra</i>, p. 24; Haddadin (2024), plate 84; Shāhīn (1982), English section, pp. 16–21; for the registers, Ḥammūdeh (2014), pp. 44–48.')}.</p>
 <p><b>What we still don’t know.</b> No Ottoman register names Rāshid, Ṣabra or Ṣaqr. We follow Ṣaqr as
 Rāshid’s father, but only a Karak or Ramallah document giving both names together would settle
 whether ʿĪsā was another name for him or his father. Only the register pages themselves can show whether
