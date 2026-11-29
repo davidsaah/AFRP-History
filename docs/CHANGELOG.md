@@ -1,5 +1,15 @@
 # Changelog
 
+## v128 — chapter 12 in one voice (29 Nov 2026)
+
+David approved the pass. Chapter 12 ("1967 to now") is retold as one continuous story in one voice, with no facts dropped, and every paragraph now carries a note with its source and page (or URL and date read).
+- The bold-label add-on paragraphs of v72 to v127 are folded into the running story in date order, with joining sentences; outside the "What was happening" boxes, the "What we have found" answers and Steadfast, no paragraph opens with a bold label. Story paragraphs (epigraph to the end of "Shāhīn closes the record"): 94 before and 92 after; with a bold label, 85 before and 36 after (all of them box paragraphs); without a note, 38 before and 2 after (the chapter epigraph and the April 2002 testimony).
+- "The city, counted to the present" now holds the counts, the capital, faith, fields, emigration, schools, women and al-Manāra, each with its own note. The mayors, the councils since 2005, the Christian-mayor decree, the Wall, the cabinet of 2007 and the raids moved to their place in time in the four modern entries. "Shāhīn closes the record" folds its two notes into prose.
+- The "What was happening" boxes now carry notes. Facts corrected against their sources: the Khalaf bomb is a car bomb (Nayrūz pp. 100–101 does not call it a settler bomb); Kuwait, about 350,000 Palestinians and nearly four in five gone (HRW 1992); at least 4,973 killed in the second intifada (Al Jazeera 2020); Bilʿīn, 1,968 dunums (POICA 2011); the Gulf War curfew "the most extensive since 1973, if not 1967" (MEW, 27 Jan 1991); "five-star prison" is Taraki p. 9. Dates that conflict are printed both ways by name: the Birzeit closure (8 January 1988, Birzeit University; 10 January, Johnson), the December 1991 curfew (2 December, the magazine; 1 December, IPS), the residency freeze (2000, HRW; 2002, Al-Haq), the Manāra rebuilt (1999, Shaheen; July 2000, Shibli).
+- Removed as unsourced: the Muqāṭaʿa as a 1930s Tegart fort and then Jordanian and Israeli headquarters (now "built by the British as a fortress in the 1940s", Jaber), and Arafat's office "from 1996" and home "from the end of 2001" (now Taraki p. 9 and Nayrūz p. 27 n. 30). The 2002 curfew sentence in the city entry and the second "We have found no list" box were duplicates and are merged.
+- The chapter epigraph is now attributed to Adania Shibli, *Jerusalem Quarterly* 26.
+- Report: /mnt/project-files/history/editorial/ch12_voice_v128_report.md.
+
 ## v127.1 — more gaps filled from the shelf (28 Nov 2026)
 
 David: "Do what you can do from here", and "Always want citation and fact checking on every point". Built on v127; nothing here repeats it. Every quotation was read on the source page (shelf text, magazine page or fetched web page) before it went in.

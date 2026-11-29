@@ -91,59 +91,116 @@ CONTEXT_BOXES = [
      'Jordan took the West Bank in 1948 and annexed it in 1950. Palestinians became Jordanian citizens but political parties were suppressed. Israeli raids across the armistice line punished whole villages, at Qibya in 1953 and al-Samūʿ in 1966.',
      'Ramallah became a summer resort and a refugee town at once. Students marched against the Baghdad Pact; after the Samūʿ raid of 1966 the army put down protests in the town and at al-Jalazūn camp.',
      'These were years of rebuilding, and of emigration: many families left for the Americas and the Gulf in this period.'),
+    # v128: the chapter 12 boxes carry a note on every paragraph (the seventh item: big, ground, why).
+    # Read on 29 Nov 2026 unless the note says otherwise.
     ('Occupation, and the mayor in Houston', None, 'The June War and the occupation, 1967',
      'In six days in June 1967 Israel took the West Bank, East Jerusalem, Gaza, the Golan and Sinai. About 300,000 more Palestinians were displaced. Palestinians call it the <b>Naksa</b>, the setback. Israel annexed East Jerusalem and put the West Bank under military rule. UN Security Council Resolution 242 called for Israel to withdraw.',
      'Ramallah fell on 6 June, after Israeli planes struck the town. Anyone abroad that September, many of our relatives among them, lost the right to live here and was treated as an “absentee.”',
-     'The military occupation that began that week has now lasted almost sixty years, longer than most of our readers have been alive.'),
-    ('Occupation, and the mayor in Houston', '1972–1973.', 'The resistance movements, 1967–1982',
+     'The military occupation that began that week has now lasted almost sixty years, longer than most of our readers have been alive.',
+     ('Zena Al Tahhan, “The Naksa: How Israel occupied the whole of Palestine in 1967,” Al Jazeera, 4 June 2018: “in a matter of six days”; Israel “expelled another 300,000 Palestinians from their homes”; '
+      'East Jerusalem annexed, the rest “under Israeli military control.” The United Nations’ count of the same weeks: UNRWA, <i>Report of the Commissioner-General</i>, A/6713 (15 September 1967), introduction, para. 1: '
+      '“over 300,000 persons, including some 120,000 registered refugees,” made homeless. Security Council resolution 242, 22 November 1967, para. 1(i): “Withdrawal of Israel armed forces from territories occupied in the recent conflict.” Both on un.org/unispal.',
+      'Nayrūz, <i>Rām Allāh</i> (2004), p. 358, for the planes on 6 June; ARIJ, <i>Atlas 40</i>, ch. 1.3, for the town taken that day; Nayrūz, p. 214: the Ramallah people abroad when the town was occupied were “considered absentees” '
+      '(<span class="ar" dir="rtl">اعتبرت هؤلاء غائبين</span>), their property was seized, and they lost the right to return.',
+      'Our reckoning, from 6 June 1967 to 2026. The International Court of Justice found on 19 July 2024 that “the State of Israel’s continued presence in the Occupied Palestinian Territory is unlawful” (press release 2024/57, on un.org/unispal).')),
+    ('Occupation, and the mayor in Houston', 'On <b>28 March 1972</b>', 'The resistance movements, 1967–1982',
      'After 1967 the Palestine Liberation Organisation, led by Fatah, became the voice of Palestinians. Its fighters, the <i>fidāʾiyyīn</i>, fought at Karameh in 1968, were expelled from Jordan in 1970–71 (Black September), and moved to Lebanon. In 1974 the Arab states and the UN recognised the PLO.',
-     'Ramallah people were arrested, deported and sometimes killed; schools were closed in protest; in 1976 the town elected a nationalist council under Karīm Khalaf.',
-     'Palestinians outside the country, our own diaspora included, became part of a national movement for the first time.'),
-    ('Occupation, and the mayor in Houston', 'March 1982.', 'The 1980s: bombs, dismissals and appointed rulers',
-     'Israel tried to replace the elected nationalist mayors with leaders it chose (the Village Leagues) and created a Civil Administration in 1981. In 1982 Israel invaded Lebanon to destroy the PLO; the PLO left for Tunis, and in September hundreds of refugees were massacred at Sabra and Shatila.',
-     'In 1980 a settler car bomb cost Ramallah’s mayor Karīm Khalaf his leg. In 1982 he was dismissed and an Israeli officer ran the town hall; the Manāra column was taken down.',
-     'The town’s own memory of these years, and its pride in rebuilding the Manāra, come from here.'),
+     'Ramallah people were arrested, deported and sometimes killed; schools were closed; in 1976 the town elected a nationalist council under Karīm Khalaf.',
+     'Palestinians outside the country, our own diaspora included, became part of the national movement: in 1974 the town’s elected mayor came to the Federation’s convention in Houston.',
+     ('Institute for Palestine Studies, PalQuest, “Rise of the Palestinian National Movement” (palquest.org/en/node/31113): the fortunes of “the fedayeen, and Fatah in particular, skyrocketed as a result of the Battle of al-Karama on 21 March 1968”; '
+      '“Ten days of fighting between Jordanian and Palestinian forces, known as Black September”; they “ultimately were expelled by the army in another round of fighting in July 1971.” '
+      'For the move to Lebanon: Nayrūz (2004), p. 261, of Ḥannā Mīkhāʾīl of Ramallah, who went with the resistance to Jerash and then to Lebanon, “with the move of the Organisation’s leadership to Beirut.” '
+      'Seventh Arab Summit, Rabat, 28 October 1974: the PLO “the sole legitimate representative of the Palestinian people”; UN General Assembly resolution 3237 (XXIX), 22 November 1974, invited the PLO to take part “in the capacity of observer.” Both on un.org/unispal.',
+      'As told in the entry below, with its notes: Mayor Zarū expelled in 1969 (UN Special Committee, 1970), the deportations of 1973 and 1974 (<i>New York Times</i>, 10 December 1973; Shaheen 2005, p. 55), '
+      'Ibrāhīm al-Ṭawāsheh shot in 1968 (Nayrūz, p. 100), the Girls’ Secondary School closed for forty days in 1969 (Nayrūz, p. 366) and Birzeit closed in 1973 (Birzeit University), and Khalaf elected again in 1976 (Ramallah Municipality).',
+      'Our reading. Naseeb Shaheen, <i>A Pictorial History of Ramallah, Part II</i> (2005), pp. 341 and 357, for Khalaf at the Houston convention of July 1974.')),
+    ('Occupation, and the mayor in Houston', 'In March 1982', 'The 1980s: bombs, dismissals and appointed rulers',
+     'Israel tried to replace the elected nationalist mayors with leaders it chose (the Village Leagues) and created a Civil Administration in 1981. In June 1982 Israel invaded Lebanon with the stated aim of destroying the PLO. The PLO left Lebanon and moved its headquarters to Tunisia, and in September between 2,000 and 3,500 people were killed in the massacre at the refugee camps of Sabra and Shatila.',
+     'In 1980 a car bomb cost Ramallah’s mayor Karīm Khalaf his leg. In 1982 he was dismissed and an Israeli officer ran the town hall; the Manāra column was taken down.',
+     'The town’s own memory of these years, and its pride in rebuilding the Manāra, come from here.',
+     ('United Nations, Report of the Special Committee to Investigate Israeli Practices, 27 August 1982 (General Assembly, 37th session, item 61), paras 50–54: Military Order no. 947 of 8 November 1981 “established a governing body, the civilian administration,” '
+      'and “the Military Government undertook a campaign to revitalize ‘village leagues’.” Al Jazeera, “Sabra and Shatila massacre: What happened in Lebanon in 1982?”, 16 September 2022: the invasion was “with the stated aim of destroying the Palestine Liberation Organization (PLO)”; '
+      '“The PLO withdrew from Lebanon by September 1, 1982” and “moved its headquarters to Tunisia”; the killing lasted from 16 to 18 September, and “Between 2,000 and 3,500 people were killed.”',
+      'Ramallah Municipality, <span class="ar">تاريخ البلدية</span>, for the bomb of 2 June 1980 and the dismissal; Nayrūz (2004), pp. 100–101 and 387; Naseeb Shaheen (2005), pp. 224–225, for the officer and the removal of the column in 1983.',
+      'Our reading. Shaheen (2005), pp. 224–225: the removal of the square “was seen by the inhabitants of Ramallah as an Israeli attempt to destroy the identity of Ramallah,” and the Federation’s magazine answered, “Al-Manara Will Be Rebuilt.”')),
     ('The first intifada, and the Authority', None, 'The first intifada, 1987–1993',
      'In December 1987 Palestinians in the West Bank and Gaza rose up together. It was mostly an unarmed uprising: strikes, boycotts of Israeli goods, refusing to pay taxes, stone-throwing, and neighbourhood committees that ran daily life. Israel answered with curfews, mass arrests, school closures and a “break their bones” policy. More than 1,000 Palestinians were killed.',
      'Ramallah was one of the uprising’s centres. On 10 January 1988 the army closed Birzeit with a phone call, without even a written order, '
      'and on 2 February it shut all 800 schools in the West Bank “until further notice.” Teaching at home was not allowed either. '
      'In October 1988 six families on one Ramallah street agreed to teach their children together. That same afternoon an army officer '
      'and soldiers came to the street, and the classes never began. The same week, soldiers told the Friends Boys School to stop sending '
-     'homework home (Johnson, <i>Journal of Palestine Studies</i>, 1988 and 1989). In 1989–90 the Friends School met about 60 days instead of 165. '
+     'homework home. In 1989–90 the Friends School met about 60 days instead of 165. '
      'Ramallah people in America raised more than $300,000 for families at home.',
-     'The uprising put Palestinians back on the world’s map and led to the Oslo talks. Many of our readers’ parents lived through it as teenagers.'),
-    ('The first intifada, and the Authority', 'The curfews.', 'The Gulf War, 1990–1991',
-     'Iraq invaded Kuwait; a US-led coalition drove it out. The PLO’s stance cost Palestinians dearly: of the 350,000 to 400,000 Palestinians in Kuwait before the war, only 50,000 to 80,000 were left by the end of 1991 (Middle East Watch, <i>Nowhere to Go</i>, 1991).',
-     'The West Bank was under round-the-clock curfew for weeks. Families who had worked in Kuwait for decades came back to Ramallah with nothing.',
-     'It ended the Gulf as the safe second home many Ramallah families had relied on.'),
-    ('The first intifada, and the Authority', '27 December 1995.', 'Oslo and the Palestinian Authority, 1993–2000',
+     'The uprising put Palestinians back on the world’s map, and the Oslo talks followed it. Many of our readers’ parents lived through it as teenagers.',
+     ('Shatha Hammad, “Stories from the first Intifada: ‘They broke my bones’,” Al Jazeera, 10 December 2017: “civil disobedience, well-organised strikes”; “Boycotts of Israeli products”; committees in the neighbourhoods; “unarmed Palestinians throwing rocks”; '
+      'curfews “sometimes for as long as 40 consecutive days”; “More than 175,000 Palestinians were also arrested”; army commanders “instructed to break the bones of Palestinian protesters”; “1,070 Palestinians were killed by Israeli forces.” '
+      'For the taxes: Al-Haq, <i>Punishing a Nation</i> (1988), as in the entry below. Nayrūz (2004), p. 360, for the “breaking bones” policy (<span class="ar" dir="rtl">سياسة تكسير العظام</span>).',
+      'Penny Johnson, <i>Journal of Palestine Studies</i> 17:3 (1988), pp. 100–101, and 18:2 (1989), pp. 93–95 and 97–98, for the closures, the six households and the homework; the Ramallah Friends School’s history of the school, for the sixty days; Nayrūz (2004), p. 315, for the $300,000.',
+      'Our reading. UN-Habitat, <i>Spatial Planning in Area C</i> (2015), p. 5 (file p. 6): “Oslo Accords were an agreement in 1993 by Israel and the Palestine Liberation Organisation.”')),
+    ('The first intifada, and the Authority', 'Then came the Gulf War.', 'The Gulf War, 1990–1991',
+     'Iraq invaded Kuwait; a US-led coalition drove it out. The PLO’s stance cost Palestinians dearly: of the 350,000 to 400,000 Palestinians in Kuwait before the war, only 50,000 to 80,000 were left by the end of 1991.',
+     'The West Bank was under round-the-clock curfew for weeks. Families who had worked in Kuwait for decades came back to Ramallah.',
+     'It ended the Gulf as the safe second home many Ramallah families had relied on.',
+     ('Middle East Watch, <i>Nowhere to Go</i> (1991), for 350,000 to 400,000 before the war and 50,000 to 80,000 left. Middle East Watch, in Human Rights Watch, <i>World Report 1992</i>, “Middle East Watch Overview” (hrw.org/reports/1992/WR92/MEW1.htm): “Kuwait’s pre-war Palestinian population of about 350,000 had been reduced by nearly eighty percent.”',
+      'Middle East Watch, “Palestinians under Indefinite Curfew,” 27 January 1991, p. 2, for the curfew from the start of the war; Nayrūz (2004), p. 181, for the families from Kuwait.',
+      'Our reading. Mourid Barghouti, <i>I Saw Ramallah</i> (2000), p. 72, on the end of Dayr Ghassāna’s Kuwait money.')),
+    ('The first intifada, and the Authority', 'After Oslo the army withdrew', 'Oslo and the Palestinian Authority, 1993–2000',
      'In 1993 Israel and the PLO signed the Oslo Accords. A Palestinian Authority was set up to run the towns for five years while a final deal was negotiated. The West Bank was split into Areas A, B and C; Israel kept full control of Area C, about 60 per cent of the land. The final deal never came, and settlements kept growing throughout the Oslo years.',
      'The Israeli army left Ramallah on 27 December 1995. The town became the Authority’s seat and boomed with ministries, offices and returnees.',
-     'The Ramallah of today, a capital in all but name surrounded by checkpoints, was made by Oslo.'),
+     'The Ramallah of today, a capital in all but name surrounded by checkpoints, took its present shape under Oslo, though the town’s growth began long before.',
+     ('UN-Habitat, <i>Spatial Planning in Area C</i> (2015), pp. 4–5 and 12 (file pp. 5–6 and 13): the Accords “created interim governance arrangements that would operate until a final peace treaty would be agreed, which would be by the end of 1998. That peace process has never been completed”; in Area C “Israel was to retain civil and security control.” '
+      'World Bank, <i>Area C and the Future of the Palestinian Economy</i> (2014), p. 11 (file p. 25): Area C “constitutes about 61 percent of the West Bank.” For the settlements: Modiʿin Illit, begun in 1991, held some 52,000 settlers by 2011 (ARIJ, <i>Ramallah Governorate Profile</i>, 2015, table 34, as in the entry on the Wall).',
+      'Institute for Palestine Studies, <i>Palestine Chronology</i>, 27 December 1995; Lisa Taraki, “Enclave Micropolis,” <i>Journal of Palestine Studies</i> 37:4 (2008), p. 9 (file p. 4), for the seat of the Authority, and p. 13 (file p. 8), for the returnees.',
+      'Our reading. Taraki (2008), p. 12 (file p. 7): “Ramallah’s urbanizing trajectory long predated the Oslo regime.”')),
     ('The second intifada and the siege', None, 'The second intifada, 2000–2005',
-     'After the Camp David talks failed, Ariel Sharon’s visit to al-Aqṣā in September 2000 set off a second uprising, this time armed on both sides. Israel reoccupied the Palestinian cities in 2002 and began building the separation Wall; the International Court of Justice ruled in 2004 that the Wall breaks international law. More than 3,000 Palestinians were killed.',
-     'In 2002 tanks occupied Ramallah for weeks; 21 offices of the Authority were wrecked and their records carried off, and Arafat was besieged in the Muqāṭaʿa. He died in 2004. Many families emigrated.',
-     'The Wall, Qalandiyā checkpoint and the permit system our readers meet on every visit all date from these years.'),
+     'After the Camp David talks failed, Ariel Sharon’s visit to al-Aqṣā in September 2000 set off a second uprising, and in time it became an armed one. Israel reoccupied the Palestinian cities in 2002 and began building the separation Wall; the International Court of Justice ruled in 2004 that the Wall breaks international law. At least 4,973 Palestinians were killed.',
+     'In 2002 tanks occupied Ramallah for weeks; 21 offices of the Authority were wrecked and their records carried off, and Arafat was besieged in the Muqāṭaʿa. He died in 2004. Families emigrated.',
+     'The Wall and the Qalandiyā checkpoint our readers meet on every visit date from these years.',
+     ('Ali Adam, “Palestinian Intifada: How Israel orchestrated a bloody takeover,” Al Jazeera, 28 September 2020: “the failure of the Camp David Peace talks that were held in July 2000”; Sharon “stormed al-Aqsa Mosque compound”; popular resistance “was replaced by armed rebellion”; “At least 4,973 Palestinians were killed over the course of the Second Intifada.” '
+      'United Nations, A/ES-10/186 (30 July 2002), for the reoccupation of 2002; Mohamed Hussein, Al Jazeera, 9 November 2026: “Israel began building its separation wall in 2002”; OCHA, <i>10 Years since the ICJ Advisory Opinion</i> (2014), p. 1, for the ruling of 9 July 2004.',
+      'United Nations, A/ES-10/186 (2002), paras 71–73; Taraki (2008), p. 9: Arafat “besieged in his Ramallah stronghold until his last days”; Jessup and Saʿīd, Birzeit Development Studies Programme (2004), pp. 20–26, for the families who emigrated, as in the entry below.',
+      'Rema Hammami, <i>Jerusalem Quarterly</i> 41 (2010), p. 38: the checkpoint began in 2001; UN OCHA, <i>West Bank Barrier Update</i>, 7 March 2004, p. 6: the Wall from Baytūniyā to Qalandiyā “completed in spring 2003.”')),
     ('The Wall, a capital', None, 'The Wall, 2002 to today',
-     'From 2002 Israel built a barrier of fences and 8-metre concrete walls. Israel called it security; but 85 per cent of its route runs inside the West Bank, not on the 1967 line, taking land, wells and villages. In 2004 the International Court of Justice ruled it illegal and said it must come down. It is still being built.',
-     'Around Ramallah it runs about 89 km and cuts through 19 villages. Bilʿīn lost about 2,300 dunums and began weekly marches in 2005; two of its people were killed. Qalandiyā’s roadblock became a terminal. A short drive to Jerusalem can take hours, and farmers need permits to reach their own olive trees.',
-     'The Wall decides who can pray in Jerusalem, marry across an ID line, or harvest a field. It is the grey line visitors photograph at Qalandiyā.'),
-    ('The Wall, a capital', 'The land.', 'Settlements, 1967 to today',
+     'From 2002 Israel built a barrier of fences and concrete walls up to 8 metres high. Israel called it security; but 85 per cent of its route runs inside the West Bank, not on the 1967 line, taking land, wells and villages. In 2004 the International Court of Justice ruled it illegal and said it must come down. It is still being built.',
+     'Around Ramallah it runs about 89 km and cuts through 19 villages. Bilʿīn lost nearly half its land, 1,968 dunums, behind it and began weekly marches in 2005; two of its people were killed. Qalandiyā’s roadblock became a terminal. A short drive to Jerusalem can take hours, and farmers need permits to reach their own olive trees.',
+     'The Wall decides who can pray in Jerusalem, marry across an ID line, or harvest a field. It is the grey line visitors photograph at Qalandiyā.',
+     ('UN-Habitat, <i>Spatial Planning in Area C</i> (2015), p. 4 (file p. 5): “In urban areas it is a concrete wall up to 8 metres high”; OCHA, <i>10 Years since the ICJ Advisory Opinion</i> (2014), p. 2: approved “with the stated purpose of preventing violent attacks by Palestinians in Israel”; “85% of the Barrier’s route runs inside the West Bank”; '
+      'pp. 1 and 10, for the Court’s call to cease building and to dismantle it; OCHA, <i>Movement and Access in the West Bank</i>, April 2026: the 712-kilometre Barrier is 64 per cent built.',
+      'ARIJ, <i>Ramallah Governorate Profile</i> (2015), p. 53: “The Segregation Wall in Ramallah Governorate extends along 89.4 kilometers, cutting through 19 Palestinian villages and towns”; ARIJ/POICA, “The triumph of Bil’in” (June 2011): Bilʿīn “had lost 1968 dunums (49%) of its lands behind the Segregation Wall path,” and the Wall was begun there on 7 March 2005; '
+      'Al Jazeera, 7 January 2011, for Bāsim and Jawāhir Abū Raḥma; Hammami (2010), p. 38, for the terminal; Nayrūz (2004), p. 26: the journey from Ramallah to Jerusalem “may reach 3–4 hours” today, for those who hold a permit; OCHA (2014), p. 1, for “the gate and permit regime.”',
+      'Our reading. For the residency rules that divide families, Al-Haq, <i>Waiting for Justice</i> (2005), pp. 203–206, as in the entry below.')),
+    ('The Wall, a capital', 'Around the town stand', 'Settlements, 1967 to today',
      'Israel began building Jewish settlements in the occupied territories soon after 1967. International law, the Fourth Geneva Convention, forbids an occupying power to move its own people into occupied land; the UN and the International Court of Justice have said the settlements are illegal. Today more than 700,000 settlers live in the West Bank and East Jerusalem.',
      'A ring of settlements went up around Ramallah from the 1970s: Beit El, Psagot, Ofra, Dolev and others, on land taken from our villages. Since 2023 small farm outposts have spread fastest; in 2025 Ramallah governorate had more settler attacks than any other (ARIJ).',
-     'Settlements decide which roads we drive, which land we can farm, and where the checkpoints are.'),
-    ('The Wall, a capital', 'The roads.', 'What occupation means day to day',
-     'Occupation is not one event but a system. Since 1967 the West Bank has been run by military orders: thousands of them, covering who may build, travel, teach, farm, dig a well or come home. Residency, permits and ID cards decide where a person may go. In 2024 the International Court of Justice found the occupation itself unlawful.',
+     'Settlements decide which roads we drive, which land we can farm, and where the checkpoints are.',
+     ('Al Jazeera, “Who are Israeli settlers, and why do they live on Palestinian lands?”, 6 November 2023: settlements were begun “just after capturing the West Bank” in 1967; the Fourth Geneva Convention “bans an occupying power from transferring its population to the area it occupies”; '
+      'the Security Council resolution of 2016 found they have “no legal validity”; “More than 700,000 settlers.” International Court of Justice, press release 2024/57, 19 July 2024: Israel must “cease immediately all new settlement activities” and “evacuate all settlers.”',
+      'ARIJ, <i>Ramallah Governorate Profile</i> (2015), table 34; ARIJ/POICA, the 2025 reports on settler attacks (February 2026).',
+      'Our reading, from the entry below: the checkpoints by Beit El and the gates at ʿAyn Yabrūd and ʿAṭāra (OCHA, April 2026), and Area C (ARIJ 2015, p. 48).')),
+    ('The Wall, a capital', 'The town’s gates are', 'What occupation means day to day',
+     'Occupation is not one event but a system. Since 1967 the West Bank has been run by military orders, more than 1,300 of them in the West Bank alone by 1990, covering who may build, travel, teach, farm, dig a well or come home. Residency, permits and ID cards decide where a person may go. In 2024 the International Court of Justice found the occupation itself unlawful.',
      'For Ramallah families this means permits to cross the bridge, residency cards that can be cancelled, checkpoints like Qalandiyā, and land in Area C that cannot be built on.',
-     'Most of the conflicts in this chapter are moments when this daily system broke into open violence.'),
-    ('The Wall, a capital', 'A capital without a state.', 'Division and the Gaza wars, 2006 to 2023',
+     'Most of the conflicts in this chapter are moments when this daily system broke into open violence.',
+     ('Al-Haq, <i>Protection Denied: Human Rights Violations in the Occupied Palestinian Territories 1990</i> (Ramallah, 1991), p. 10 (file p. 16): “Over the past 24 years, the Israeli authorities have introduced over 1,300 military orders in the West Bank, and over 1,000 in the Gaza Strip”; '
+      'International Court of Justice, press release 2024/57, 19 July 2024: “the State of Israel’s continued presence in the Occupied Palestinian Territory is unlawful.”',
+      'Human Rights Watch, <i>“Forget About Him, He’s Not Here”</i> (2012), and Al-Haq (2005), pp. 203–206, for residency; UN-Habitat, <i>Spatial Planning in Area C</i> (2015), p. 18 (file p. 19): of 3,750 Palestinian applications for building permits in Area C from 2000 to 2012, “only 211 were approved (5.6%).”',
+      'Our reading.')),
+    ('The Wall, a capital', 'The town became a capital', 'Division and the Gaza wars, 2006 to 2023',
      'Hamas won the 2006 elections; in 2007 Palestinians split, with Hamas ruling Gaza and the Authority ruling West Bank towns from Ramallah. Israel blockaded Gaza and fought wars there in 2008–09, 2012, 2014 and 2021. In the West Bank, villages such as Bilʿīn and Nabī Ṣāliḥ held weekly unarmed marches against the Wall and settlements.',
      'Ramallah was spared the bombing but not the raids, arrests and closures; it mourned Gaza’s dead in its squares.',
-     'The split still divides Palestinian politics, and the village marches are the model of popular resistance many young people know.'),
-    ('The Wall, a capital', '2025.', 'Since October 2023',
+     'The split still divides Palestinian politics, and the village marches are the model of popular resistance many young people know.',
+     ('Mat Nashed, “Israel’s attacks on Gaza: A guide,” Al Jazeera, 11 July 2024: Gaza besieged “shortly after Hamas won a 2006 election”; “Gaza fell under the administration of Hamas, while Fatah – via the PA – controlled the West Bank”; “a land, sea and air blockade”; Cast Lead in 2008, and wars in 2012, 2014 (“Protective Edge”) and 2021. '
+      'Al Jazeera English, 17 June 2007, for the emergency cabinet sworn in at Ramallah; Al Jazeera, 7 January 2011 and 11 December 2011, for the marches at Bilʿīn and Nabī Ṣāliḥ.',
+      'As in the entry below: the raids of 2023–2025 (<i>Mondoweiss</i>, 26 August 2025) and the march of 24 July 2014 from al-Amʿarī to Qalandiyā during the war on Gaza (PBS NewsHour, 24 July 2014; Al Jazeera, 25 July 2014).',
+      'Our reading. Lisa Taraki (2008), p. 8 (file p. 3): “The more recent struggle between Fatah and Hamas has also taken its toll,” and Bilʿīn has become one of the “new arenas of confrontation and resistance.”')),
+    ('The Wall, a capital', 'In January 2025', 'Since October 2023',
      'After the Hamas attack of 7 October 2023, Israel’s war on Gaza killed tens of thousands of Palestinians and destroyed most of the Strip. In 2025 the UN’s independent Commission of Inquiry concluded that Israel had committed genocide there. In the West Bank, raids, arrests, closures and settler attacks rose sharply.',
      'Ramallah’s district villages, Turmus ʿAyyā, Sinjil, al-Mughayyir, Kafr Mālik and Ṭaybeh among them, faced settler attacks; Palestinian-Americans were among the dead. Fourteen new outposts went up in the governorate in 2025.',
-     'This is the present. It is why the next generation is asking these questions.'),
+     'This is the present. It is why the next generation is asking these questions.',
+     ('United Nations OCHA, <i>Gaza Reported Impact Snapshot</i>, 10 December 2025: 70,369 Palestinians reported killed since 7 October 2023 (Ministry of Health, Gaza); UNOSAT, damage assessment of 11 October 2025 imagery: “approximately 81% of all structures in the Gaza Strip are damaged”; '
+      'the Independent International Commission of Inquiry, 16 September 2025: “Israel has committed genocide against Palestinians in the Gaza Strip” (un.org/unispal); OCHA, <i>Humanitarian Situation Update #346, West Bank</i>, 4 December 2025: 1,680 settler attacks in 2025.',
+      'As in the entry below: Turmus ʿAyyā (Al Jazeera, 21 June 2023), Kafr Mālik (Palestinian Centre for Human Rights, 27 June 2025), Ṭaybeh (Vatican News, 15 July 2025), Sinjil and al-Mughayyir (OCHA #335, October 2025; ABC News, 12 July 2025), and ARIJ/POICA (February 2026) for the fourteen outposts.',
+      'Our reading.')),
 ]
 
 
@@ -335,85 +392,6 @@ def apply(g):
     insert_after('Where the refugees lived', [jordan])
 
 
-    # =======================================================================
-    # CHAPTER 12: 1967 to today
-    june = ent(12, 'June 1967 – 1982', 'Occupation, and the mayor in Houston',
-        'On <b>6 June 1967</b> the Israeli army took Ramallah{}. It made the <b>Odeh Hotel</b> its first headquarters in the town{}. Every weapon in the town was to be handed in at al-Manāra; '
-        'people who had worked with the Palestinian organisations were arrested and some expelled. The army made Bayt Īl, Beit El, the seat of its command{}. '
-        'Families driven out of ʿImwās, Yālū and Bayt Nūbā found shelter at Baytūniyā and in Ramallah{}. '
-        'The feasts went quiet: “all large festivities, both Muslim and Christian, have ceased{}.” '
-        'In 1974 the dentist <b>Alfred Toubassi</b> was taken to the Lebanese border at night and sent across, and Birzeit’s president, Dr <b>Ḥannā Nāṣir</b>, was deported for nineteen years{}. '
-        'From 1978 the occupation set up the <b>Village Leagues</b> against the elected mayors, with their centre at Ramallah{}. '
-        'The mayor the town had elected, <b>Karīm Khalaf</b>, flew in July 1974 to the Federation’s convention in Houston{}. '
-        'Many of the town’s students were abroad that June and could not come home. The poet <b>Murīd al-Barghūthī</b>, of Dayr Ghassāna, was sitting his Latin examination at Cairo University on the morning of 5 June 1967; he crossed the Jordan bridge back to Ramallah only in the summer of 1996, thirty years later. '
-        'He found the Society for the Support of the Family, which Umm Khalīl had founded “two years before Ramallah fell to the Israeli Occupation in 1967,” teaching the daughters and sons of martyrs and prisoners to sew, embroider and carve{}.'.format(
-            c('Applied Research Institute–Jerusalem (ARIJ), <i>Atlas 40</i>, ch. 1.3.'),
-            c(NIR + ', p. 70.'),
-            c(FARHAN + ', pp. 79 and 100–101 (page numbers of the OCR text).'),
-            c('al-Haq, field report on the Latrun villages, 13 June 2013. al-Haq is a Palestinian human-rights organisation founded in Ramallah in 1979.'),
-            c(SHAHIN + ', English section, pp. 63–64.'),
-            c(SH + ', p. 55; ' + BZU + '.'),
-            c(FARHAN + ', p. 102.'),
-            c(SH + ', pp. 341 and 357.'),
-            c('Mourid Barghouti, <i>I Saw Ramallah</i>, trans. Ahdaf Soueif (Cairo: American University in Cairo Press, 2000; Arabic original <span class="ar" dir="rtl">رأيت رام الله</span>, 1997), pp. 1–2 and 115–16.')),
-        plate('p162_1.jpg', 161, 'Feeding the children of needy refugees after the 1967 war, late 1960s.')
-        + plate('p358_2.jpg', 357, 'Houston, July 1974: Mayor Karīm Khalaf with the Federation’s president, George Mogannam, and all its past presidents.')
-        + _rec(['6 June 1967: Ramallah taken (ARIJ).',
-                '1974: Dr Alfred Toubassi and Dr Ḥannā Nāṣir deported (Shaheen 2005; Birzeit University).',
-                '2 June 1980: Mayor Khalaf loses a leg to a settler bomb; removed by the occupation in 1982 (in the entry above).']))
-
-    int1 = ent(12, '1987–2000', 'The first intifada, and the Authority',
-        'In December 1987 the uprising began, and Ramallah was one of its centres{}. In the long sieges, Lisa Taraki writes, '
-        '“the towns’ prosperous merchants … paid their political dues by supplying the camp [al-Amʿarī] with food and provisions{}.” '
-        'Birzeit University was closed by military order from <b>10 January 1988</b> to <b>29 April 1992</b>, and its teachers held classes underground in Ramallah{}. '
-        'After Oslo the army withdrew, and on <b>27 December 1995</b> the Palestinian Authority took control of Ramallah and al-Bīra{}. '
-        'Ramallah took over the work of a Jerusalem that was being closed off. Its own people called the new city “a ‘five-star prison’”{}. '
-        'The Khalil Sakakini Cultural Centre opened in 1996, and in May 1999 a Palestinian team performed the first heart catheterisation at the Ramallah government hospital{}.'.format(
-            c(CENT + '.'), c(TARAKI + ', p. 16.'),
-            c(BZU + '; ' + IPS + ', 20 April 1992.'),
-            c(IPS + ', 27 December 1995: “PA assumes control of Ramallah, al-Bireh.”'),
-            c(TARAKI + ', pp. 6–8.'),
-            c(SH + ', p. 342, and p. 120, with <i>al-Ayyām</i> (Ramallah), 24 May 1999: '
-              '<span class="ar" dir="rtl">اجراء أول عملية قسطرة للقلب في مستشفى رام الله الحكومي</span>, led by Dr Niḍāl Ḥarb.')),
-        plate('p121_1.jpg', 120, '<i>al-Ayyām</i>, 24 May 1999: “The first heart catheterisation in the Ramallah government hospital.”', 'Newspaper')
-        + _rec(['10 January 1988 – 29 April 1992: Birzeit University closed by military order (Birzeit University).',
-                '27 December 1995: the Palestinian Authority takes control of the town (IPS).']))
-
-    int2 = ent(12, '2000–2005', 'The second intifada and the siege',
-        'On <b>12 October 2000</b> Israel bombed Ramallah from the air: Arafat’s headquarters, the broadcasting centre and the police stations{}. '
-        'On the evening of <b>Thursday 28 March 2002</b> the army invaded the town with about sixty tanks and 2,500 soldiers{}. Forty thousand people were under curfew, with water and power cut. '
-        'By 3 April at least fifty-four Palestinians had been killed, and twenty-three were buried together in the car park of the Ramallah hospital{}. '
-        'The United Nations recorded “extensive physical damage” to the Authority’s civilian offices{}. '
-        'Arafat, besieged in the Muqāṭaʿa as its buildings were pulled down around him, died in Paris on 11 November 2004 and was buried in the Muqāṭaʿa the next day{}.'.format(
-            c(IPS + ', 12 October 2000.'),
-            c(NIR + ', p. 73, which puts the tanks in the town at six in the evening of Thursday, 28 March, though it prints the date as 29 March; United Nations, A/ES-10/186, 30 July 2002, gives the official date: the operation “began on 29 March with an incursion into Ramallah.”'),
-            c('Charmaine Seitz, “In Ramallah, Grueling Reoccupation Grinds On,” <i>Middle East Report Online</i>, 5 April 2002, citing the Palestinian Centre for Human Rights.'),
-            c('A/ES-10/186 (2002).'),
-            c(IPS + ', 21 September 2002, for the demolitions.')),
-        _testimony('We have two kilos of rice and we have to make it last for the four of us.',
-                   'A Ramallah household under curfew, April 2002 (Seitz, <i>Middle East Report Online</i>)'))
-
-    wall = ent(12, '2002–2025', 'The Wall, a capital, and our own people',
-        'The Wall cut Ramallah off from Jerusalem, and the road south now ends at the checkpoint of <b>Qalandiyā</b>. '
-        'The International Court of Justice found the Wall contrary to international law on 9 July 2004. '
-        'Around the town stand <b>26 settlements</b> with nearly <b>150,000 settlers</b>; Psagot is built wholly on the land of al-Bīra, and Beit El on land of Dūrā al-Qarʿ, al-Bīra and Baytīn, some of it owned by Palestinian-Americans{}. '
-        'The town became a capital without a state. In 2005 it elected <b>Janet Mikhail</b>, its first woman mayor{}. '
-        'Its women went to law for what was theirs: in a study of 2010–13, women who claimed their inheritance in court outnumbered the men who did, in the courts of Ramallah, Hebron and Nablus{}. '
-        'It buried <b>Maḥmūd Darwīsh</b> on 13 August 2008, in a grave that “faces the outskirts of Jerusalem”{}. '
-        'The occupation reached the diaspora too. <b>ʿUmar Asʿad</b>, seventy-eight, of Jiljilyā and Milwaukee, died in January 2022 after soldiers left him bound and blindfolded{}. '
-        '<b>Sayfollah Musallet</b>, twenty, of Tampa, was beaten to death by settlers at Sinjil on 11 July 2025{}. '
-        'In 2025 the United Nations counted 1,680 settler attacks in the West Bank, “an average of five incidents per day”{}.'.format(
-            c('PLO Negotiations Affairs Department, “Israeli Settlements in the Ramallah &amp; Al-Bireh Governorate,” 26 March 2023; '
-              'International Court of Justice, advisory opinion of 9 July 2004; ARIJ, <i>Al Bireh City Profile</i> (2012): “Pesagot settlement was built wholly on Al Bireh city territories,” and Beit El “semi built on the city’s northern territories”; ARIJ, <i>Dura al-Qar’ Village Profile</i> (2012): “The major part of the settlement was established on the village lands”; POICA (2012) for Baytīn.'),
-            c(CENT + '.'),
-            c('Women’s Centre for Legal Aid and Counselling (WCLAC), <i>Palestinian Women and Inheritance</i> (Ramallah, 2014), ISBN 978-9950-354-00-5, p. 10 of the held copy; the survey ran from early 2010 to late 2013. ' + D('2014_WCLAC_Palestinian_Women_and_Inheritance_Study.pdf') + '.'),
-            c('Al Jazeera, 13 August 2008.'), c('Al Jazeera, 16 August 2024.'),
-            c('ABC News, 12 July 2025.'),
-            c('United Nations OCHA, <i>Humanitarian Situation Update #346, West Bank</i>, 4 December 2025.')),
-        plate('p343_3.jpg', 342, 'The Khalil Sakakini Cultural Centre, founded in 1996 in a house of 1927 once owned by Khalīl Ṣalāḥ, mayor from 1947 to 1951.')
-        + _rec(['9 July 2004: the International Court of Justice on the Wall.',
-                '22 September 2024: the Al Jazeera office in Ramallah raided and closed for 45 days (Anadolu Agency).',
-                '2023: 26 settlements and about 150,000 settlers in Ramallah and al-Bīra governorate (PLO Negotiations Affairs Department).']))
 
     add_body('Ramallah becomes a city, clan by clan', _p(
         '<b>The Ottoman governors of the town.</b> Nayrūz, after Yūsuf Qaddūra, lists them: Aḥmad Murād of Jerusalem, the first, 1902–1905; '
@@ -500,23 +478,7 @@ def apply(g):
         'not wayside graves, Grant judged, but the burial ground of notables. Nayrūz adds that many more were found while digging the foundations of the Mustaqbal school, on the Birzeit road and at ʿAin Miṣbāḥ, and that most are being lost to building{}.'.format(
             c(NIR + ', p. 307, citing Grant. We have not found the passage in Grant’s <i>The Peasantry of Palestine</i> (1907).'))))
 
-    add_body('The city, counted', _p('By 2004 Ramallah had six congregational mosques, among them al-ʿUmarī in the old town and the mosques of ʿAin Miṣbāḥ and ʿAin Munjid{}.'.format(c(NIR + ', p. 301.'))))
-    insert_after('The city, counted', [june, int1, int2, wall])
 
-    # v126: the first intifada, in the town's own record.
-    add_body('The first intifada, and the Authority',
-        _p('<b>The uprising, day by day.</b> The colleges were shut first. The Modern Community College and the Tīra Community College for Women “were served with closure orders in December 1987,” '
-           'and from the morning of 4 February 1988 every school in the Ramallah district was closed “until further notice.” '
-           'A visitor wrote home in 1988 that the shops opened only from nine to noon, that strike days were announced weeks ahead, and that a soldier with a tear-gas rifle stood by Rukab’s. '
-           'The army closed the town’s bus company for a week in June 1988 for joining a commercial strike, and in July collected taxes in Ramallah and al-Bīra by force. '
-           'In 1989 the magazine printed a report that called the twin towns a leader “in establishing the merchants’ strike and the other activities of the intifada.” '
-           'From 2 to 15 December 1991 the whole town was under a 24-hour curfew as collective punishment for the killing of a settler{}.'.format(
-            c('Al-Haq, <i>Punishing a Nation: Human Rights Violations during the Palestinian Uprising</i> (1988), pp. 258, 261, 282 and 291; '
-              '<i>Hāthihi Rām Allāh</i>, November–December 1988, p. 13; November–December 1989, p. 33; January–February 1992, p. 13.')))
-        + _p('<b>What we still don’t know.</b> We have found no list of Ramallah’s own dead and prisoners of 1987–1993, counted apart from the district.'))
-    add_body('Occupation, and the mayor in Houston', _p(
-        '<b>Relief from the emigrants.</b> After the war the Federation sent relief to the town through ʿAzīz Shāhīn, back in Ramallah since 1958. About $24,000 passed through his hands in 1967–68 alone. In October 1967 he wrote to America: “There will be starvation unless you help us”{}.'.format(
-            c('<i>Hāthihi Rām Allāh</i>, the Federation’s magazine, 1967–68 issues.'))))
 
     # ---- v95, wars and the occupation spread through the chapters (David, 17 Nov 2026: "Spread through").
     # Sources and the full list: /mnt/project-files/history/conflicts_1936_present/LIST.md
@@ -540,51 +502,8 @@ def apply(g):
         'Cadora dates the shooting of the district’s young men there to 18 April 1948. We print both dates{}.'.format(
             c(FTB + ', p. 91, record AWD469; ' + CAD + ', pp. 58–59.'))))
 
-    add_body('Occupation, and the mayor in Houston', _p(
-        '<b>1972–1973.</b> On <b>28 March 1972</b> the towns of the West Bank voted for their councils for the first time under occupation, and Ramallah chose Karīm Khalaf. '
-        'In October 1973 Egypt and Syria went to war, and with the war’s end the West Bank stopped waiting for the Arab armies. Its leaders, the mayors of Ramallah and al-Bīra among them, formed the <b>Palestinian National Front</b> that year. '
-        'In <b>December 1973</b> the army arrested eight of them and drove them across the river to Jordan, al-Bīra’s mayor <b>ʿAbd al-Jawwād Ṣāliḥ</b> among them{}. '
-        'Birzeit College was closed by military order for the first time that autumn, after a student march, and less than a year later its president was deported{}.'.format(
-            c('<i>New York Times</i>, 10 December 1973, on the deportations.'),
-            c(BZU + '.')))
-        + _p('<b>March 1982.</b> The occupation then removed the mayors. On <b>18 March 1982</b> it dissolved al-Bīra’s council and dismissed its mayor, <b>Ibrāhīm al-Ṭawīl</b>. '
-             'Two days later, on 20 March, <b>Ibrāhīm ʿAlī Darwīsh</b>, seventeen, was shot dead in al-Bīra’s square. On <b>25 March</b> Karīm Khalaf was dismissed. '
-             'The two towns answered with a general strike, the army closed them, and Birzeit had already been shut in February. For four years Israeli officers ran Ramallah’s town hall{}.'.format(
-            c('United Nations Security Council, S/14923 (1982); ' + FARHAN + ', p. 102; ' + NIR + ', p. 387, for the officers, 1982–1986.'))))
 
-    add_body('The first intifada, and the Authority', _p(
-        '<b>The curfews.</b> When the Gulf War began on <b>17 January 1991</b> the whole West Bank was put under curfew day and night, the longest since 1967. Work in Israel stopped, and so did the money sent home from the Gulf{}. '
-        'From <b>1 December 1991</b> Ramallah and al-Bīra were under full curfew of their own; it was eased to a night curfew on 15 December and lifted by court order by 11 February 1992{}.'.format(
-            c('Human Rights Watch, 27 January 1991, and <i>World Report 1992</i>.'),
-            c(IPS + ', December 1991; Human Rights Watch, <i>World Report 1993</i>.')))
-        + _p('<b>September 1996.</b> When the tunnel under the Old City of Jerusalem was opened, the protests began in Ramallah. Between 25 and 27 September seven Palestinians were killed in Ramallah and hundreds wounded, '
-             'Palestinian police and the army fired on each other, and the town was made a closed military zone: “the worst fighting since the peace process began”{}.'.format(
-            c(IPS + ', 25–27 September 1996; Palestinian Centre for Human Rights, <i>The Clashes of September 1996</i>.'))))
 
-    add_body('The Wall, a capital, and our own people', _p(
-        '<b>A capital without a state.</b> After June 2007, when the Authority lost Gaza to Hamas, it governed from Ramallah alone, and the town’s place as the seat of government was fixed{}. '
-        'Its streets became the place where the West Bank’s protests gathered. On <b>24 July 2014</b>, during the war on Gaza, about ten thousand people marched from al-Amʿarī camp to Qalandiyā; two were killed and dozens hurt{}. '
-        'In October 2015 the weekly clashes were at the <b>DCO checkpoint</b> by Beit El, at al-Bīra’s northern edge, and in one week, 20–26 October, 188 people of the governorate were injured{}.'.format(
-            c(TARAKI + '.'),
-            c('PBS NewsHour, 24 July 2014.'),
-            c(OCHA + ', <i>Protection of Civilians</i> weekly report, 20–26 October 2015.')))
-        + _p('<b>The land.</b> Under the Oslo map of 1995, about <b>64 per cent</b> of the governorate, 549,906 of its 855,587 dunums, is Area C, under full Israeli control; Area A, under the Authority, had grown to only about 18 per cent of the West Bank by 1999. '
-             'Most of the settlements around the town were set down in a few years: Ofra in 1975, Beit El in 1977, Psagot in 1981, Kokhav Yaʿacov in 1984{}.'.format(
-            c(ARIJ15 + ', p. 48, and its table of settlements.')))
-        + _p('<b>The roads.</b> The town’s gates are the checkpoints: Qalandiyā to the south, the DCO by Beit El to the north, and the gates at ʿAyn Yabrūd and ʿAṭāra that cut it off from the villages beyond. '
-             'In December 2025 the United Nations counted <b>925</b> checkpoints, gates and roadblocks in the West Bank, more than 120 of the gates put up that year{}.'.format(
-            c(OCHA + ', <i>Movement and Access in the West Bank</i>, April 2026.')))
-        + _p('<b>Water.</b> In 2010 the people of the governorate had on average 108 litres of water a day each, and some of its villages less than 28; the settlers around them used over 400{}.'.format(
-            c(ARIJ15 + ', pp. 44–46.')))
-        + _p('<b>The right to come home.</b> This is where the occupation reaches our families abroad. It began with the census of September 1967: everyone away that day lost the right to live in the town. '
-             'Between 1967 and 1994 about <b>130,000</b> West Bank Palestinians were struck off the register after long stays abroad, and in 2000 Israel stopped deciding requests to reunite families altogether{}. '
-             'For decades a Palestinian-American with a West Bank identity card could come home only over the Allenby bridge. '
-             'Only in 2023, as the price of joining the United States visa-waiver programme, did Israel agree to let all American citizens in through its airport, “regardless of national origin”{}.'.format(
-            c(HRW12 + '.'),
-            c('United States Department of Homeland Security, 27 September 2023, designating Israel for the Visa Waiver Program after Israel’s commitment of 19 July 2023.')))
-        + _p('The settlers’ violence reached our own. <b>Tawfīq ʿAbd al-Jabbār</b>, seventeen, of Gretna, Louisiana, was shot on 19 January 2024 on the road by al-Mazraʿa al-Sharqiyya, his family’s village, and died in the Ramallah hospital{}.'.format(
-            c('Al Jazeera, 21 January 2024.')))
-        + _p('<b>What we still don’t know.</b> The town’s own record of the first intifada has not been gathered: the names of its dead, the count for the town itself apart from the district, and its prisoners. If you know of a list of the town’s martyrs or prisoners from those years, we would like to hear from you.'))
 
     # ---- v96, the wars plan (David, 17 Nov 2026: "Go, as recommended").
     # Plan: /mnt/project-files/history/conflicts_1936_present/v2_2026-11-17/PLAN_and_RED_TEAM.md, steps 3, 4 and 6.
@@ -615,71 +534,8 @@ def apply(g):
         E[i] = E[i][:k] + (E[i][k].replace(old, new),) + E[i][k + 1:]
 
     BARGH = 'Mourid Barghouti, <i>I Saw Ramallah</i>, trans. Ahdaf Soueif (Cairo: American University in Cairo Press, 2000)'
-    # v115: movie facts checked against the Literature folder (David, 20 Nov 2026)
-    add_body('Occupation, and the mayor in Houston', _p(
-        'Some 5,500 people were driven out of the three villages, and Nayrūz writes that they were sent toward Ramallah{}.'.format(
-            c('UN-Habitat, <i>Spatial Planning in Area C of the Israeli-Occupied West Bank</i> (2015), p. 37: “Beit Nuba was one of three villages from which some 5,500 Palestinians were expelled”; ' + NIR + ', p. 201: '
-              '<span class="ar" dir="rtl">قامت عصابات الاحتلال بتهجير هذه القرى الثلاث نحو مدينة رام الله</span>.'))))
-    add_body('The first intifada, and the Authority', _p(
-        '<b>ʿAdlī and the leaderships.</b> Three teams of the uprising’s Unified National Leadership were arrested one after another in Ramallah{}. '
-        'At Dayr Ghassāna a schoolboy, ʿAdlī, ran to close the school gates when soldiers attacked a demonstration there, and was shot in the chest and the head. He was his mother’s only son{}.'.format(
-            c(NIR + ', p. 27, n. 30: <span class="ar" dir="rtl">تم اعتقال ثلاث طواقم للقيادة الوطنية الموحدة للانتفاضة في رام الله</span>.'),
-            c(BARGH + ', p. 74: “’Adli rushed to close the school gates, his arms wide open. One shot in the chest. One in the head.”'))))
-    add_body('The second intifada and the siege', _p(
-        'Nayrūz writes that more than nine houses in ten in the town were broken into, and that the hospital morgue filled until it held twenty-five bodies, who were buried in the hospital yard{}.'.format(
-            c(NIR + ', p. 74: <span class="ar" dir="rtl">فاكثر من 90% من بيوت المدينة تم اقتحامها</span>; the morgue <span class="ar" dir="rtl">وصلت إلى خمسة وعشرين جثة</span>. '
-              'The figure of twenty-three in the car park is MERIP’s (2002); the two counts may be of different days.'))))
-    add_body('The Wall, a capital, and our own people', _p(
-        '<b>The olive harvest of 2025.</b> In the first twenty-seven days of October the United Nations counted <b>126</b> settler attacks on the harvest, four in ten of them in Ramallah governorate. '
-        'Al-Mughayyir alone had suffered 43 attacks that year, and is ringed by seven outposts. Between April and June at least four new outposts went up among Sinjil, Silwād, Kafr Mālik and al-Mazraʿa al-Sharqiyya, and their farmers were kept from their own olive groves{}.'.format(
-            c('United Nations OCHA, <i>Humanitarian Situation Update #335, West Bank</i> (October 2025).'))))
 
-    # v127 (28 Nov 2026): since Oslo, from the shelf, the magazine and checked web pages.
-    add_body('The first intifada, and the Authority', _p(
-        '<b>Residency, the quiet loss.</b> After the war of 1967 Israel held a census of the land it had taken and gave identity cards, and with them the right to live at home, only to those it counted. '
-        'Getting a husband, wife or child back was then a matter of “family unification”, and in 1983 a new policy set out to “reduce, as much as possible” the approvals. '
-        'From 1993 there was a quota of 2,000 approvals a year for the whole of the occupied territories. The Authority took over the population register in November 1995, but Israel refused to raise the quota, and the procedure was “frozen until 1998.” '
-        'The quota went to 4,000 in 2000, and two years later the procedure was suspended altogether{}. For a town most of whose people lived in America, these rules decided who could come home.'.format(
-            c('Al-Haq, <i>Waiting for Justice: Al-Haq Annual Report 2004</i> (Ramallah, 2005), pp. 203–206 (file pp. 221–224). ' + D('2005_AlHaq_Waiting_for_Justice_Annual_Report_2004.pdf') + '.'))))
-    add_body('The Wall, a capital, and our own people', _p(
-        '<b>The mayor through the split.</b> A month after the emergency government took office in Ramallah, Mayor Janet Mikhail told the Federation’s convention that “the current political situation is difficult but manageable. Ramallah is not as bad as Nablus”{}. '
-        'In 2008, the municipality’s centenary, the council set out to number every building and to name and sign every street, at a cost of $100,000, and the mayor asked the Federation to help{}.'.format(
-            c('<i>Hāthihi Rām Allāh</i>' + ', July–August 2007, p. 9, the convention minutes.'),
-            c('<i>Hāthihi Rām Allāh</i>' + ', November–December 2008, p. 5, and March–April 2009, p. 8.')))
-        + _p('<b>Qalandiyā, step by step.</b> The checkpoint began in 2001 as “a few soldiers behind sandbags and concrete blocks.” Over four years it grew into “a fully-fledged high-tech ‘terminal’,” a main crossing in the Wall, which was built across the old road. '
-             'Qalandiyā camp, home to ten thousand refugees, and al-Rām had been “separated by a road”; now they were separated by a checkpoint. “I used to start a cigarette here and finish it over there,” a camp resident said, “now it’s two years and I don’t know what there looks like.” '
-             'In early 2006 it was “reborn as the Qalandiya ‘Terminal crossing’, one of eleven”{}. Beyond it, Kafr ʿAqab and Shuʿfāṭ camp lie inside Jerusalem’s municipal boundary but on the West Bank side of the Wall, and must cross its checkpoints to reach the city’s schools and clinics{}.'.format(
-            c('Rema Hammami, “Qalandiya: Jerusalem’s Tora Bora and the Frontiers of Global Inequality,” <i>Jerusalem Quarterly</i> 41 (2010), pp. 38 and 49 (file pp. 10 and 21). ' + D('2010_Hammami_Qalandiya_Jerusalems_Tora_Bora_JQ41.pdf') + '.'),
-            c(OCHA + ', <i>10 Years since the ICJ Advisory Opinion</i> (2014), p. 8. ' + D('2014_OCHA_10_Years_Since_ICJ_Advisory_Opinion_Barrier.pdf') + '.')))
-        + _p('<b>The names behind the counts.</b> The boy killed at Qalandiyā on the night of 24 July 2014 was Muḥammad al-ʿAraj, buried in Qalandiyā camp, shot on his seventeenth birthday as he marched with thousands from al-Amʿarī; “the protest was peaceful,” a camp official said{}. '
-             'On 18 May 2021, the day of the general strike, Muḥammad Isḥāq Ḥāmid, twenty-five, was killed by gunfire at the Beit El checkpoint by al-Bīra and died on arrival at a Ramallah hospital{}.'.format(
-            c('Dalia Hatuqa, “He had a bright future, and now he’s gone,” Al Jazeera, 25 July 2014.'),
-            c('Mel Frykberg, “Israeli forces kill Palestinian protester in occupied West Bank,” Al Jazeera, 18 May 2021.')))
-        + _p('<b>Raids on the city itself, 2023–2025.</b> Ramallah and al-Bīra are Area A, under the Authority’s control, yet the raids came into their centres. In December 2023 a raid killed a man of twenty-three and took $2.8 million from money-exchange offices. In May 2024 tear gas fired into the vegetable market set it alight and destroyed at least eighty small businesses. '
-             'On 26 August 2025, in what Mondoweiss called the largest raid on the city in years, soldiers broke into a money exchange and the headquarters of the Arab Bank on al-Manāra and held the centre for three and a half hours; twenty-four people were wounded{}.'.format(
-            c('Qassam Muaddi, “Israeli army injures 24 Palestinians during the largest raid on Ramallah in years,” <i>Mondoweiss</i>, 26 August 2025. ' + D('2025_Mondoweiss_Largest_Raid_on_Ramallah_in_Years.html') + '.')))
-        + _p('<b>A capital, or a bubble?</b> Palestinians argue about what the town has become. Lisa Taraki calls Ramallah and al-Bīra “the undisputed political and cultural center of the West Bank,” yet “as insulated from the rest of Palestine as the parochial localisms of Hebron, Jenin, or Nablus,” a paradoxical “enclave city.” '
-             'Some see it as the seat of “a corrupt and capitulatory elite,” and ordinary people as “a city prospering at the expense of the marginalized zones.” But, she adds, “Ramallah’s urbanizing trajectory long predated the Oslo regime,” and goes back to the first decades of the last century, to the people this book has followed{}.'.format(
-            c('Lisa Taraki, “Enclave Micropolis: The Paradoxical Case of Ramallah/al-Bireh,” <i>Journal of Palestine Studies</i> 37:4 (2008), pp. 6, 9 and 12 (file pp. 1, 4 and 7). ' + D('2008_Taraki_Enclave_Micropolis_Ramallah_al-Bireh.pdf') + '.'))))
 
-    # v116: facts sourced 22 Nov 2026 (David: "for the missing facts look up reliable sources")
-    add_body('Occupation, and the mayor in Houston', _p(
-        '<b>Ṣumūd.</b> Palestinians have a word for staying: <i>ṣumūd</i>, steadfastness. In 1982 Raja Shehadeh, a Ramallah lawyer, described it as a third way between violent resistance and passive acceptance{}. Its common sign is the olive tree{}.'.format(
-            c('Institute for Palestine Studies, <i>Palestinian Journeys</i>, “Sumud”: “Shehadeh described sumud as a state of mind, a ‘third way’ between violent resistance and passive acceptance.” Raja Shehadeh, <i>The Third Way: A Journal of Life in the West Bank</i> (London: Quartet, 1982).'),
-            c('Rijke and van Teeffelen, “To Exist Is to Resist,” <i>Jerusalem Quarterly</i> 59 (2014): the olive tree is “a widely used metaphorical expression of sumud.”'))))
-    add_body('The second intifada and the siege', _p(
-        'The voice of the town went first. On 13 December 2001 Israeli missiles hit the main transmitter of the Palestinian Broadcasting Corporation in Ramallah and soldiers toppled its 90-foot tower, and on 19 January 2002 they blew up its five-storey building{}. The Palestine Broadcasting Service had begun broadcasting from a transmitter at Ramallah on 30 March 1936{}.'.format(
-            c('Committee to Protect Journalists, 13 December 2001 and January 2002; Palestinian Centre for Human Rights, <i>Israeli Attacks Against Journalists</i>, January–March 2002: “They destroyed the five-story building of the Palestinian Broadcasting Corporation (PBC).”'),
-            c('Andrea L. Stanton, <i>This Is Jerusalem Calling</i> (University of Texas Press, 2013), introduction: “On the penultimate day of March 1936, the Palestine Broadcasting Service (PBS) began radio broadcasts from a new transmitter in Ramallah.”'))))
-    add_body('The Wall, a capital, and our own people', _p(
-        'On <b>18 May 2021</b> Palestinians in Gaza, the West Bank and inside Israel went on a general strike together{}. '
-        'In January 2025 the army began its operation in the northern camps, which UNRWA called the longest in the West Bank since the second intifada; Jenin camp was left empty, and by December nearly 32,000 people from the camps of Jenin, Ṭūlkarm and Nūr Shams were still displaced{}. '
-        'When Israel attacked Iran on 13 June 2025 it put the whole West Bank under closure, shut the main checkpoints and closed the Allenby Bridge{}. '
-        'Modiʿin Illit, begun in 1991, was built on land of Bilʿīn, Niʿlīn, Dayr Qiddīs, al-Midya and Kharbathā al-Miṣbāḥ, and by 2011 held some 52,000 settlers{}.'.format(
-            c('Al Jazeera, 18 May 2021: “Shops were shuttered across cities in Gaza, the occupied West Bank and in villages and towns inside Israel.”'),
-            c('UNRWA, press release, 10 February 2025; United Nations OCHA, <i>Humanitarian Situation Update #346, West Bank</i>, 4 December 2025.'),
-            c('WAFA, 13 June 2025: “Israel imposed a full closure on the West Bank”; United Nations OCHA, <i>Humanitarian Situation Update #298</i>, 18 June 2025: “Main checkpoints on major road arteries were completely shut.”'),
-            c('ARIJ/POICA, 5 May 2008: “established on lands originally owned by Palestinians from Ni’lin, Deir Qiddies, Al Midya, Bil’in”; ' + ARIJ15 + ', table 34.'))))
 
     # CHAPTER 10 ---------------------------------------------------------
     add_body('The war, the locusts', _p(
@@ -737,62 +593,291 @@ def apply(g):
         + _p('<b>What we still don’t know.</b> What the town’s own papers wrote in the weeks of November 1956 and November 1966, and the names of the Ramallah people hurt or arrested in November 1966. The Federation’s magazine has no surviving issues for 1954–56.'))
 
     # CHAPTER 12 ---------------------------------------------------------
-    add_body('Occupation, and the mayor in Houston', _p(
-        '<b>June 1967.</b> Israeli planes struck Ramallah on 6 June{}. Jordan’s Ramallah brigade, under the same Brigadier al-Ṭāhir, held the heights of Nabī Ṣamwīl above Jerusalem. '
-        'On the second day it pulled back without a fight. Anwar al-Khaṭīb, Jordan’s governor of Jerusalem, called it “a lion unto the refugees and a rabbit in the face of the enemy”{}. '
-        'Flights that had used the Jerusalem airport at Qalandiyā were sent to Lod{}.'.format(
-            c(NIR + ', p. 358.'), c(JPS67 + ', pp. 90–91.'), c(JPS67 + ', with Rūḥī al-Khaṭīb’s memorandum of 26 August 1967; ' + CAD + ', p. 57, note.')))
-        + _p('<b>Karameh, 1968–1969.</b> On <b>21 March 1968</b>, the day of the battle of Karameh across the river, <b>Ibrāhīm al-Ṭawāsheh</b> of Ramallah was stopped by a patrol near Bayt ʿŪr al-Taḥtā and shot dead{}. '
+    # v128 (29 Nov 2026): chapter 12 in one voice (David approved). Every paragraph of the four
+    # entries below is written here once, in date order, with its note; the add-on paragraphs of
+    # v95-v127 are folded in. Report: /mnt/project-files/history/editorial/ch12_voice_v128_report.md
+    WAFA = 'WAFA, Palestinian News and Information Agency, the register of martyrs'
+    PCBS = ('Palestinian Central Bureau of Statistics, <i>Killed in the al-Aqsa Intifada by district, 29 September 2000 – 31 December 2009</i>: '
+            'Ramallah and al-Bīra, 182 killed (163 men, 19 women), 49 of them under eighteen')
+    NYT73 = '<i>New York Times</i>, 10 December 1973, on the deportations.'
+    MUNI = ('UN Special Committee report (1970), para. 84; Ramallah Municipality, <span class="ar">تاريخ البلدية</span>: '
+            '<span class="ar" dir="rtl">أقالته السلطات عام 1982م من رئاسة البلدية</span>; the Khalaf entry in the <i>Interactive Encyclopedia of the Palestine Question</i>. '
+            'His birth, exile and death, and the square: Ramallah Municipality, <span class="ar" dir="rtl">ميدان كريم خلف</span>, web page. '
+            + D('20xx_RamallahMunicipality_Karim_Khalaf_Square.html') + '.')
+    TARAKI9 = TARAKI + ', p. 9 (file p. 4)'
+    AJ07 = 'Al Jazeera English, “Abbas swears in emergency cabinet,” 17 June 2007, read on the page on 28 November 2026'
+
+    june = ent(12, 'June 1967 – 1982', 'Occupation, and the mayor in Houston',
+        'Israeli planes struck Ramallah on 6 June 1967{}, and that day the Israeli army took the town{}. It made the <b>Odeh Hotel</b> its first headquarters{}. '
+        'Every weapon in the town was to be handed in at al-Manāra; people who had worked with the Palestinian organisations were arrested and some expelled. '
+        'The army made Bayt Īl, Beit El, the seat of its command{}. The feasts went quiet: “all large festivities, both Muslim and Christian, have ceased{}.”'.format(
+            c(NIR + ', p. 358.'),
+            c('Applied Research Institute–Jerusalem (ARIJ), <i>Atlas 40</i>, ch. 1.3.'),
+            c(NIR + ', p. 70.'),
+            c(FARHAN + ', pp. 79 and 100–101 (page numbers of the OCR text).'),
+            c(SHAHIN + ', English section, pp. 63–64.')),
+        plate('p162_1.jpg', 161, 'Feeding the children of needy refugees after the 1967 war, late 1960s.')
+        + plate('p358_2.jpg', 357, 'Houston, July 1974: Mayor Karīm Khalaf with the Federation’s president, George Mogannam, and all its past presidents.')
+        + _rec(['6 June 1967: Ramallah taken (ARIJ).',
+                '1974: Dr Alfred Toubassi and Dr Ḥannā Nāṣir deported (Shaheen 2005; Birzeit University).',
+                '2 June 1980: Mayor Khalaf loses a leg to a car bomb; removed by the occupation in 1982 (in the entry above).'])
+        + _p('Jordan’s Ramallah brigade, under the same Brigadier al-Ṭāhir, held the heights of Nabī Ṣamwīl above Jerusalem, and on the second day it pulled back without a fight. '
+             'Anwar al-Khaṭīb, Jordan’s governor of Jerusalem, called it “a lion unto the refugees and a rabbit in the face of the enemy”{}. '
+             'Flights that had used the Jerusalem airport at Qalandiyā were sent to Lod{}.'.format(
+            c(JPS67 + ', pp. 90–91.'), c(JPS67 + ', with Rūḥī al-Khaṭīb’s memorandum of 26 August 1967; ' + CAD + ', p. 57, note.')))
+        + _p('New refugees came up the hill. Families driven out of ʿImwās, Yālū and Bayt Nūbā found shelter at Baytūniyā and in Ramallah{}. '
+             'Some 5,500 people were driven out of the three villages, and Nayrūz writes that they were sent toward Ramallah{}. '
+             'Our people abroad sent help. The Federation sent its relief through ʿAzīz Shāhīn, back in Ramallah since 1958, and about $24,000 passed through his hands in 1967–68 alone. '
+             'In October 1967 he wrote to America: “There will be starvation unless you help us”{}.'.format(
+            c('al-Haq, field report on the Latrun villages, 13 June 2013. al-Haq is a Palestinian human-rights organisation founded in Ramallah in 1979.'),
+            c('UN-Habitat, <i>Spatial Planning in Area C of the Israeli-Occupied West Bank</i> (2015), p. 37: “Beit Nuba was one of three villages from which some 5,500 Palestinians were expelled”; ' + NIR + ', p. 201: '
+              '<span class="ar" dir="rtl">قامت عصابات الاحتلال بتهجير هذه القرى الثلاث نحو مدينة رام الله</span>.'),
+            c('<i>Hāthihi Rām Allāh</i>, the Federation’s magazine, 1967–68 issues.')))
+        + _p('Many of the town’s students were abroad that June and could not come home. The poet <b>Murīd al-Barghūthī</b>, of Dayr Ghassāna, was sitting his Latin examination at Cairo University on the morning of 5 June 1967; '
+             'he crossed the Jordan bridge back to Ramallah only in the summer of 1996, thirty years later. '
+             'He found the Society for the Support of the Family, which Umm Khalīl had founded “two years before Ramallah fell to the Israeli Occupation in 1967,” teaching the daughters and sons of martyrs and prisoners to sew, embroider and carve{}.'.format(
+            c('Mourid Barghouti, <i>I Saw Ramallah</i>, trans. Ahdaf Soueif (Cairo: American University in Cairo Press, 2000; Arabic original <span class="ar" dir="rtl">رأيت رام الله</span>, 1997), pp. 1–2 and 115–16.')))
+        + _p('The killing began early. On <b>21 March 1968</b>, the day of the battle of Karameh across the river, <b>Ibrāhīm al-Ṭawāsheh</b> of Ramallah was stopped by a patrol near Bayt ʿŪr al-Taḥtā and shot dead{}. '
              'In 1969 soldiers stormed the Girls’ Secondary School, beat its teachers and pupils, and closed it for forty days{}. '
-             'Nayrūz counts Karameh, October 1973 and the invasion of Lebanon in 1982 among the wars that kept the town emigrating{}.'.format(
-            c(NIR + ', p. 100, from Farīd al-Ṭawāsheh.'), c(NIR + ', p. 366.'), c(NIR + ', p. 209.'))))
+             'That year the town lost its mayor: a United Nations committee recorded in 1970 that Mayor Nadīm Zarū “was arrested on 1 October 1969, detained in prison for six days, and then expelled from the area”{}.'.format(
+            c(NIR + ', p. 100, from Farīd al-Ṭawāsheh.'), c(NIR + ', p. 366.'), c(MUNI)))
+        + _p('On <b>28 March 1972</b> the towns of the West Bank voted for their councils for the first time under occupation, and Ramallah chose <b>Karīm Khalaf</b>. '
+             'Born in Ramallah in 1937, he would win again in 1976, and he became a leader of the National Guidance Committee, which directed the struggle on the PLO’s behalf{}. '
+             'In October 1973 Egypt and Syria went to war, and with the war’s end the West Bank stopped waiting for the Arab armies. Its leaders, the mayors of Ramallah and al-Bīra among them, formed the <b>Palestinian National Front</b> that year. '
+             'In <b>December 1973</b> the army arrested eight of them and drove them across the river to Jordan, al-Bīra’s mayor <b>ʿAbd al-Jawwād Ṣāliḥ</b> among them{}. '
+             'Birzeit College was closed by military order for the first time that autumn, after a student march{}.'.format(
+            c(MUNI), c(NYT73), c(BZU + '.')))
+        + _p('In 1974 two more men of the district were sent into exile. The dentist <b>Alfred Toubassi</b> was taken to the Lebanese border at night and sent across, '
+             'and Birzeit’s president, Dr <b>Ḥannā Nāṣir</b>, was deported for nineteen years{}. '
+             'That July the mayor the town had elected, Karīm Khalaf, flew to the Federation’s convention in Houston{}.'.format(
+            c(SH + ', p. 55; ' + BZU + ', read on 29 November 2026: “the Israeli military authorities deported the university president,” who “remained in exile for nineteen years.”'),
+            c(SH + ', pp. 341 and 357.')))
+        + _p('From 1978 the occupation set up the <b>Village Leagues</b> against the elected mayors, with their centre at Ramallah{}. '
+             'On 2 June 1980 Khalaf lost a leg to a car bomb; Nayrūz writes that it was planted by men of the occupation’s special forces{}. '
+             'The first camp youth centre in the West Bank to be closed was Qalandiyā’s, on 13 December 1981{}.'.format(
+            c(FARHAN + ', p. 102.'),
+            c(MUNI + ' ' + NIR + ', pp. 100–101: <span class="ar" dir="rtl">عناصر من قواته الاحتلالية الخاصة</span>.'),
+            c('Rania Alazzeh, <i>Jerusalem Quarterly</i> 94 (2023), p. 37.')))
+        + _p('In March 1982 the occupation removed the mayors. On <b>18 March 1982</b> it dissolved al-Bīra’s council and dismissed its mayor, <b>Ibrāhīm al-Ṭawīl</b>. '
+             'Two days later, on 20 March, <b>Ibrāhīm ʿAlī Darwīsh</b>, seventeen, was shot dead in al-Bīra’s square. On <b>25 March</b> Karīm Khalaf was dismissed. '
+             'The two towns answered with a general strike, the army closed them, and Birzeit had already been shut in February{}. '
+             'The authorities exiled Khalaf to Jericho under house arrest, and he died in March 1985. '
+             'The square that bears his name stands on Tokyo Street, near the Ramallah Cultural Palace, its flame for “a figure who always troubled the occupation”{}.'.format(
+            c('United Nations Security Council, S/14923 (1982); ' + FARHAN + ', p. 102.'), c(MUNI)))
+        + _p('For four years Israeli officers ran Ramallah’s town hall. From 1982 to September 1986 it was Moshe Biton, with a bodyguard armed with a machine gun beside him everywhere in the building '
+             'and two or three soldiers at its door. From 28 September 1986 an appointed Palestinian council under Khalīl Mūsā Khalīl ran the town until 1996. '
+             'The municipality’s own list of its heads dates Khalaf’s term 1976–1985, so its two pages do not agree{}.'.format(
+            c(NIR + ', pp. 381 and 387; ' + SH + ', pp. 224–225, which spells the officer Moshé Betón; Shibli, <i>Jerusalem Quarterly</i> 26; ' + MUNI)))
+        + _p('Through these years the town held on. Palestinians have a word for staying: <i>ṣumūd</i>, steadfastness. In 1982 Raja Shehadeh, a Ramallah lawyer, described it as a third way between violent resistance and passive acceptance{}. Its common sign is the olive tree{}. '
+             'Many left all the same. Nayrūz counts Karameh, October 1973 and the invasion of Lebanon in 1982 among the wars that kept the town emigrating{}.'.format(
+            c('Institute for Palestine Studies, <i>Palestinian Journeys</i>, “Sumud”: “Shehadeh described sumud as a state of mind, a ‘third way’ between violent resistance and passive acceptance.” Raja Shehadeh, <i>The Third Way: A Journal of Life in the West Bank</i> (London: Quartet, 1982).'),
+            c('Rijke and van Teeffelen, “To Exist Is to Resist,” <i>Jerusalem Quarterly</i> 59 (2014): the olive tree is “a widely used metaphorical expression of sumud.”'),
+            c(NIR + ', p. 209.'))))
 
-    add_body('The first intifada, and the Authority', _p(
-        '<b>The town hall and the Manāra.</b> After Karīm Khalaf was removed in 1982, an Israeli officer ran the town hall with an armed bodyguard and soldiers at the door. '
-        'Under him the <b>Manāra</b>, the column with its five lions’ heads, was taken down, officially for the traffic. The town saw it as an attack on its identity, since the square was where its demonstrations began. The Federation’s magazine <i>Hathihe Ramallah</i> answered in 1983: “Al-Manara Will Be Rebuilt.” It was: the work began in 1999, and the new monument, with four marble lions, was finished in July 2000{}. '
-        'From 28 September 1986 an appointed Palestinian council under Khalīl Mūsā Khalīl ran the town until 1996{}.'.format(
-            c(SH + ', pp. 224–225.'), c(NIR + ', p. 381.')))
-        + _p('<b>Closed.</b> Military orders closed Birzeit University fifteen times. In the long closures every school was shut, and a pupil carrying a textbook could be taken for questioning{}. '
-             'The first camp youth centre in the West Bank to be closed was Qalandiyā’s, on 13 December 1981{}. '
-             'In the Gulf War of 1991 the army took over the Girls’ Secondary School and made it a barracks{}, and from 1990 families who had worked in Kuwait came home{}.'.format(
-            c('Birzeit University, Right to Education campaign, “History of the Campaign.”'),
-            c('Rania Alazzeh, <i>Jerusalem Quarterly</i> 94 (2023), p. 37.'),
-            c(NIR + ', p. 367.'), c(NIR + ', p. 181.')))
-        + _p('<b>27 December 1995.</b> When the army left, crowds came out to welcome the National Security forces and the police. Ramallah, Nayrūz writes, had spat out the occupation after nearly thirty years{}.'.format(
-            c(NIR + ', p. 381, which prints the year as 1994; the Institute for Palestine Studies gives 27 December 1995.'))))
+    int1 = ent(12, '1987–2000', 'The first intifada, and the Authority',
+        'In December 1987 the uprising began, and Ramallah was one of its centres{}. '
+        'Birzeit University was closed by military order from <b>8 January 1988</b>, by its own history, or from 10 January, the day Penny Johnson records the order given by telephone, to <b>29 April 1992</b>, '
+        'and its teachers held classes underground in Ramallah{}. '
+        'In the long sieges, Lisa Taraki writes, “the towns’ prosperous merchants … paid their political dues by supplying the camp [al-Amʿarī] with food and provisions{}.”'.format(
+            c(CENT + '.'),
+            c(BZU + ', read on 29 November 2026: closed “January 8, 1988 to April 29, 1992,” and the university “continued to operate underground with small study groups in makeshift arrangements outside the campus”; '
+              'Penny Johnson, <i>Journal of Palestine Studies</i> 17:3 (1988), pp. 100–101, for 10 January and the telephone; ' + IPS + ', 20 April 1992.'),
+            c(TARAKI + ', p. 16.')),
+        plate('p121_1.jpg', 120, '<i>al-Ayyām</i>, 24 May 1999: “The first heart catheterisation in the Ramallah government hospital.”', 'Newspaper')
+        + _rec(['8 or 10 January 1988 – 29 April 1992: Birzeit University closed by military order (Birzeit University; Johnson).',
+                '27 December 1995: the Palestinian Authority takes control of the town (IPS).'])
+        + _p('The colleges were shut first. The Modern Community College and the Tīra Community College for Women “were served with closure orders in December 1987,” '
+             'and from the morning of 4 February 1988 every school in the Ramallah district was closed “until further notice.” '
+             'A visitor wrote home in 1988 that the shops opened only from nine to noon, that strike days were announced weeks ahead, and that a soldier with a tear-gas rifle stood by Rukab’s. '
+             'The army closed the town’s bus company for a week in June 1988 for joining a commercial strike, and in July collected taxes in Ramallah and al-Bīra by force. '
+             'In 1989 the Federation’s magazine printed a report that called the twin towns a leader “in establishing the merchants’ strike and the other activities of the intifada”{}.'.format(
+            c('Al-Haq, <i>Punishing a Nation: Human Rights Violations during the Palestinian Uprising</i> (1988), pp. 258, 261, 282 and 291; '
+              '<i>Hāthihi Rām Allāh</i>, November–December 1988, p. 13, and November–December 1989, p. 33.')))
+        + _p('Over the years of the uprising, military orders closed Birzeit University fifteen times in all. In the long closures every school was shut, and a pupil carrying a textbook could be taken for questioning{}. '
+             'The leadership of the uprising was here too. Three teams of its Unified National Leadership were arrested one after another in Ramallah{}. '
+             'At Dayr Ghassāna a schoolboy, ʿAdlī, ran to close the school gates when soldiers attacked a demonstration there, and was shot in the chest and the head. He was his mother’s only son{}. '
+             'At the entrance to the village a monument stands for <b>Luʾay</b> of Dār Dāwūd, shot there{}.'.format(
+            c('Birzeit University, Right to Education campaign, “History of the Campaign”; ' + BZU + ', read on 29 November 2026: “For the fifteenth and final time.”'),
+            c(NIR + ', p. 27, n. 30: <span class="ar" dir="rtl">تم اعتقال ثلاث طواقم للقيادة الوطنية الموحدة للانتفاضة في رام الله</span>.'),
+            c(BARGH + ', p. 74: “’Adli rushed to close the school gates, his arms wide open. One shot in the chest. One in the head.”'),
+            c(BARGH + ', p. 75. Barghouti gives no date. <b>Inference, labelled:</b> we place him in the first intifada.')))
+        + _p('Our people in America answered. They raised more than $300,000 in the first intifada. It went home in instalments, through known men of the town, to families in need, '
+             'and from it grew the <b>Sons of Ramallah</b> society{}.'.format(c(NIR + ', p. 315.')))
+        + _p('Then came the Gulf War. From 1990 families who had worked in Kuwait came home{}. When the war began on <b>17 January 1991</b> the whole West Bank was put under curfew day and night, '
+             'the most extensive curfew since 1973, if not since 1967, Middle East Watch wrote. Work in Israel stopped, and so did the money sent home from the Gulf{}. '
+             'The army took over the Girls’ Secondary School and made it a barracks{}. '
+             'That December the twin towns were shut in again, and our two sources date it differently. The Federation’s magazine has the whole town under a 24-hour curfew from 2 to 15 December 1991, as collective punishment for the killing of a settler{}. '
+             'The Institute for Palestine Studies has Ramallah and al-Bīra under full curfew from <b>1 December 1991</b>, eased to a night curfew on 15 December and lifted by court order by 11 February 1992{}.'.format(
+            c(NIR + ', p. 181.'),
+            c('Middle East Watch, “Palestinians under Indefinite Curfew,” <i>News from Middle East Watch</i>, 27 January 1991, p. 2: “already the most extensive since 1973, if not 1967”; Human Rights Watch, <i>World Report 1992</i>.'),
+            c(NIR + ', p. 367.'),
+            c('<i>Hāthihi Rām Allāh</i>, January–February 1992, p. 13.'),
+            c(IPS + ', December 1991; Human Rights Watch, <i>World Report 1993</i>.')))
+        + _p('After Oslo the army withdrew, and on <b>27 December 1995</b> the Palestinian Authority took control of Ramallah and al-Bīra{}. '
+             'Crowds came out to welcome the National Security forces and the police. Ramallah, Nayrūz writes, had spat out the occupation after nearly thirty years{}. '
+             'The town took over the work of a Jerusalem that was being closed off, and its own people called the new city “a ‘five-star prison’”{}. '
+             'The Khalil Sakakini Cultural Centre opened in 1996, and in May 1999 a Palestinian team performed the first heart catheterisation at the Ramallah government hospital{}.'.format(
+            c(IPS + ', 27 December 1995: “PA assumes control of Ramallah, al-Bireh.”'),
+            c(NIR + ', p. 381, which prints the year as 1994; the Institute for Palestine Studies gives 27 December 1995.'),
+            c(TARAKI9 + ': Ramallah has “supplanted” Jerusalem as “the seat of the Palestinian Authority,” and “has acquired the reputation of a ‘five-star prison’.”'),
+            c(SH + ', p. 342, and p. 120, with <i>al-Ayyām</i> (Ramallah), 24 May 1999: '
+              '<span class="ar" dir="rtl">اجراء أول عملية قسطرة للقلب في مستشفى رام الله الحكومي</span>, led by Dr Niḍāl Ḥarb.')))
+        + _p('The peace was thin. When the tunnel under the Old City of Jerusalem was opened in September 1996, the protests began in Ramallah. Between 25 and 27 September seven Palestinians were killed in Ramallah and hundreds wounded, '
+             'Palestinian police and the army fired on each other, and the town was made a closed military zone: “the worst fighting since the peace process began”{}. '
+             'The seven were part of a larger loss. WAFA names <b>17</b> people of Ramallah governorate killed in those three days, and a United Nations report agrees. '
+             'The youngest was <b>Rāʾid Ibrāhīm Sharāka</b>, fourteen, of al-Jalazūn camp{}.'.format(
+            c(IPS + ', 25–27 September 1996; Palestinian Centre for Human Rights, <i>The Clashes of September 1996</i>.'),
+            c(WAFA + ', Ramallah governorate, September 1996; United Nations, A/52/131.')))
+        + _p('<b>What we still don’t know.</b> The town’s own record of the first intifada has not been gathered: the names of its dead, the count for the town itself apart from the district, and its prisoners. If you know of a list of the town’s martyrs or prisoners from those years, we would like to hear from you.'))
 
-    add_body('The second intifada and the siege', _p(
-        '<b>Bayt Rīmā, October 2001.</b> The first great raid into land the Authority ran came to a village of our district. At half past one in the morning of <b>24 October 2001</b> undercover units, tanks, bulldozers and helicopters entered Bayt Rīmā. '
-        'Three men of the National Security Force and two policemen were killed and at least seven people hurt. Ambulances were kept from the wounded until seven, and three family homes were blown up{}.'.format(
-            c(HRW02 + ', pp. 9–12.')))
-        + _p('<b>The ministries.</b> Ramallah was the first city taken in 2002. The United Nations counted <b>21</b> offices of the Authority damaged, about <b>$8 million</b> of loss, and found that the town’s place as the seat of government “appeared to be a factor.” '
-             'The records of the ministries of Education, Health and Finance and of the Central Bureau of Statistics were carried off{}.'.format(
-            c(UN186 + ', paras 71–73.')))
-        + _p('<b>A village held together from abroad.</b> Al-Mazraʿa al-Sharqiyya, fifteen kilometres north-east of the town, had 3,660 people at home in 1997 and 8,685 abroad. '
+    int2 = ent(12, '2000–2005', 'The second intifada and the siege',
+        'On <b>12 October 2000</b> Israel bombed Ramallah from the air: Arafat’s headquarters, the broadcasting centre and the police stations{}. '
+        'A year later the raids reached the villages of our district. At half past one in the morning of <b>24 October 2001</b> undercover units, tanks, bulldozers and helicopters entered Bayt Rīmā, '
+        'the first great raid into land the Authority ran. Three men of the National Security Force and two policemen were killed and at least seven people hurt. '
+        'Ambulances were kept from the wounded until seven, and three family homes were blown up{}.'.format(
+            c(IPS + ', 12 October 2000.'), c(HRW02 + ', pp. 9–12.')),
+        _testimony('We have two kilos of rice and we have to make it last for the four of us.',
+                   'A Ramallah household under curfew, April 2002 (Seitz, <i>Middle East Report Online</i>)')
+        + _p('The voice of the town went next. On 13 December 2001 Israeli missiles hit the main transmitter of the Palestinian Broadcasting Corporation in Ramallah and soldiers toppled its 90-foot tower, and on 19 January 2002 they blew up its five-storey building{}. '
+             'The town had been on the air since the Mandate: the Palestine Broadcasting Service had begun broadcasting from a transmitter there on 30 March 1936{}.'.format(
+            c('Committee to Protect Journalists, 13 December 2001 and January 2002; Palestinian Centre for Human Rights, <i>Israeli Attacks Against Journalists</i>, January–March 2002: “They destroyed the five-story building of the Palestinian Broadcasting Corporation (PBC).”'),
+            c('Andrea L. Stanton, <i>This Is Jerusalem Calling</i> (University of Texas Press, 2013), introduction: “On the penultimate day of March 1936, the Palestine Broadcasting Service (PBS) began radio broadcasts from a new transmitter in Ramallah.”')))
+        + _p('Ramallah was the first city taken in 2002. On the evening of <b>Thursday 28 March 2002</b> the army invaded the town with about sixty tanks and 2,500 soldiers{}. '
+             'Forty thousand people were under curfew, with water and power cut. By 3 April at least fifty-four Palestinians had been killed, and twenty-three were buried together in the car park of the Ramallah hospital{}. '
+             'Nayrūz writes that more than nine houses in ten in the town were broken into, and that the hospital morgue filled until it held twenty-five bodies. When the curfew was lifted for two hours, hundreds of people came out and buried the dead together in the hospital yard{}.'.format(
+            c(NIR + ', p. 73, which puts the tanks in the town at six in the evening of Thursday, 28 March, though it prints the date as 29 March; United Nations, A/ES-10/186, 30 July 2002, gives the official date: the operation “began on 29 March with an incursion into Ramallah.”'),
+            c('Charmaine Seitz, “In Ramallah, Grueling Reoccupation Grinds On,” <i>Middle East Report Online</i>, 5 April 2002, citing the Palestinian Centre for Human Rights.'),
+            c(NIR + ', p. 74: <span class="ar" dir="rtl">فاكثر من 90% من بيوت المدينة تم اقتحامها</span>; the morgue <span class="ar" dir="rtl">وصلت إلى خمسة وعشرين جثة</span>. '
+              'The figure of twenty-three in the car park is MERIP’s (2002); the two counts may be of different days.')))
+        + _p('The government was a target too. The United Nations recorded “extensive physical damage” to the Authority’s civilian offices. It counted <b>21</b> of them damaged, about <b>$8 million</b> of loss, '
+             'and found that the town’s place as the seat of government “appeared to be a factor.” The records of the ministries of Education, Health and Finance and of the Central Bureau of Statistics were carried off{}. '
+             'Arafat was besieged in the Muqāṭaʿa as its buildings were pulled down around him{}. He died in Paris on 11 November 2004 and was buried in the Muqāṭaʿa the next day{}.'.format(
+            c(UN186 + ', paras 71–73.'),
+            c(IPS + ', 21 September 2002, for the demolitions.'),
+            c('<i>Arab News</i>, 12 November 2004: he “died at Percy military hospital at Clamart on Thursday”; Voice of America, 12 November 2004: “Yasser Arafat was buried Friday in the West Bank city of Ramallah, on the grounds of the Muqata.” Both read on 29 November 2026.')))
+        + _p('In the intifada’s first nine years, from 29 September 2000 to the end of 2009, <b>182</b> people of Ramallah and al-Bīra district were killed. <b>Forty-nine</b> of them were children{}. '
+             'Since 1971, <b>21</b> people of the district have died in Israeli prisons and detention{}.'.format(
+            c(PCBS + '.'), c(WAFA + ', deaths in custody, 1971–2025.')))
+        + _p('Some villages were held together from abroad. Al-Mazraʿa al-Sharqiyya, fifteen kilometres north-east of the town, had 3,660 people at home in 1997 and 8,685 abroad. '
              'Its elected council had resigned in 1988 after the army killed two of its young men, and it had none until 1996. In the closures after 2000 the money sent from abroad kept it going. '
              'Soldiers raided the youth club and it closed. A stone-cutter could no longer reach Jerusalem, and in two years more than forty families, about two hundred people, emigrated{}.'.format(
             c(DSP04 + ', pp. 20–26.'))))
 
-    add_before_unknown('The Wall, a capital, and our own people',
-        _p('<b>The villages that marched.</b> West of the town the Wall and the settlement plans beside it took land from Bilʿīn, Niʿlīn and Dayr Qaddīs{}. '
-           'From February 2005 <b>Bilʿīn</b> marched every Friday. <b>Bāsim Abū Raḥma</b> was killed by a tear-gas canister on 17 April 2009, and his sister <b>Jawāhir</b> died after breathing tear gas at the march on 31 December 2010{}. '
-           'At <b>Nabī Ṣāliḥ</b> the marches began in 2009, over land and springs taken by the settlement of Ḥallamish, and <b>Muṣṭafā al-Tamīmī</b>, twenty-eight, was hit in the face by a canister on 9 December 2011 and died the next day{}.'.format(
+    wall = ent(12, '2002–2025', 'The Wall, a capital, and our own people',
+        'The Wall cut Ramallah off from Jerusalem, and the road south now ends at the checkpoint of <b>Qalandiyā</b>. '
+        'The United Nations recorded that “the Barrier construction from Beituniya extending to Qalandiya checkpoint was completed in spring 2003,” and that it “has restricted and rerouted movement between Ramallah and Jerusalem”{}. '
+        'The International Court of Justice found the Wall contrary to international law on 9 July 2004{}.'.format(
+            c('UN OCHA, <i>West Bank Barrier Update</i>, 7 March 2004, p. 6, item 4, read on the page on 28 November 2026.'),
+            c('International Court of Justice, advisory opinion of 9 July 2004; ' + OCHA + ', <i>10 Years since the ICJ Advisory Opinion</i> (2014), pp. 1 and 10, read on 29 November 2026: the sections in the West Bank “violated Israel’s obligations under international law.”')),
+        plate('p343_3.jpg', 342, 'The Khalil Sakakini Cultural Centre, founded in 1996 in a house of 1927 once owned by Khalīl Ṣalāḥ, mayor from 1947 to 1951.')
+        + _rec(['9 July 2004: the International Court of Justice on the Wall.',
+                '22 September 2024: the Al Jazeera office in Ramallah raided and closed for 45 days (Anadolu Agency).',
+                '2023: 26 settlements and about 150,000 settlers in Ramallah and al-Bīra governorate (PLO Negotiations Affairs Department).'])
+        + _p('The checkpoint grew with the Wall. It began in 2001 as “a few soldiers behind sandbags and concrete blocks.” Over four years it grew into “a fully-fledged high-tech ‘terminal’,” a main crossing in the Wall, which was built across the old road. '
+             'Qalandiyā camp, home to ten thousand refugees, and al-Rām had been “separated by a road”; now they were separated by a checkpoint. “I used to start a cigarette here and finish it over there,” a camp resident said, “now it’s two years and I don’t know what there looks like.” '
+             'In early 2006 it was “reborn as the Qalandiya ‘Terminal crossing’, one of eleven”{}. Beyond it, Kafr ʿAqab and Shuʿfāṭ camp lie inside Jerusalem’s municipal boundary but on the West Bank side of the Wall, and must cross its checkpoints to reach the city’s schools and clinics{}.'.format(
+            c('Rema Hammami, “Qalandiya: Jerusalem’s Tora Bora and the Frontiers of Global Inequality,” <i>Jerusalem Quarterly</i> 41 (2010), pp. 38 and 49 (file pp. 10 and 21). ' + D('2010_Hammami_Qalandiya_Jerusalems_Tora_Bora_JQ41.pdf') + '.'),
+            c(OCHA + ', <i>10 Years since the ICJ Advisory Opinion</i> (2014), p. 8. ' + D('2014_OCHA_10_Years_Since_ICJ_Advisory_Opinion_Barrier.pdf') + '.')))
+        + _p('Around the town stand <b>26 settlements</b> with nearly <b>150,000 settlers</b>. Psagot is built wholly on the land of al-Bīra, and Beit El on land of Dūrā al-Qarʿ, al-Bīra and Baytīn, some of it owned by Palestinian-Americans{}. '
+             'Most of them were set down in a few years: Ofra in 1975, Beit El in 1977, Psagot in 1981, Kokhav Yaʿacov in 1984{}. '
+             'Modiʿin Illit, begun in 1991, was built on land of Bilʿīn, Niʿlīn, Dayr Qiddīs, al-Midya and Kharbathā al-Miṣbāḥ, and by 2011 held some 52,000 settlers{}.'.format(
+            c('PLO Negotiations Affairs Department, “Israeli Settlements in the Ramallah &amp; Al-Bireh Governorate,” 26 March 2023; '
+              'ARIJ, <i>Al Bireh City Profile</i> (2012): “Pesagot settlement was built wholly on Al Bireh city territories,” and Beit El “semi built on the city’s northern territories”; ARIJ, <i>Dura al-Qar’ Village Profile</i> (2012): “The major part of the settlement was established on the village lands”; POICA (2012) for Baytīn.'),
+            c(ARIJ15 + ', table 34.'),
+            c('ARIJ/POICA, 5 May 2008: “established on lands originally owned by Palestinians from Ni’lin, Deir Qiddies, Al Midya, Bil’in”; ' + ARIJ15 + ', table 34.')))
+        + _p('Under the Oslo map of 1995, about <b>64 per cent</b> of the governorate, 549,906 of its 855,587 dunums, is Area C, under full Israeli control; Area A, under the Authority, had grown to only about 18 per cent of the West Bank by 1999{}. '
+             'The water follows the map. In 2010 the people of the governorate had on average 108 litres of water a day each, and some of its villages less than 28; the settlers around them used over 400{}.'.format(
+            c(ARIJ15 + ', p. 48.'), c(ARIJ15 + ', pp. 44–46.')))
+        + _p('The town’s gates are the checkpoints: Qalandiyā to the south, the DCO by Beit El to the north, and the gates at ʿAyn Yabrūd and ʿAṭāra that cut it off from the villages beyond. '
+             'In December 2025 the United Nations counted <b>925</b> checkpoints, gates and roadblocks in the West Bank, more than 120 of the gates put up that year{}.'.format(
+            c(OCHA + ', <i>Movement and Access in the West Bank</i>, April 2026, read on 29 November 2026: “As of December 2025, OCHA documented 925 movement obstacles,” and “the installation of over 120 new road gates.”')))
+        + _p('This is where the occupation reaches our families abroad. It began with the census of September 1967. Israel gave identity cards, and with them the right to live at home, only to those it counted, and everyone away that day lost the right to live in the town{}. '
+             'Between 1967 and 1994 about <b>130,000</b> West Bank Palestinians were struck off the register after long stays abroad. '
+             'Getting a husband, wife or child back was then a matter of “family unification”, and in 1983 a new policy set out to “reduce, as much as possible” the approvals. '
+             'From 1993 there was a quota of 2,000 approvals a year for the whole of the occupied territories. The Authority took over the population register in November 1995, but Israel refused to raise the quota, and the procedure was “frozen until 1998.” '
+             'The quota went to 4,000 in 2000. Then it stopped, on two dates by our two sources: Human Rights Watch writes that in 2000 Israel stopped deciding requests to reunite families altogether, and Al-Haq that the procedure was suspended two years later{}. '
+             'For a town most of whose people lived in America, these rules decided who could come home.'.format(
+            c('Al-Haq, <i>Waiting for Justice: Al-Haq Annual Report 2004</i> (Ramallah, 2005), pp. 203–206 (file pp. 221–224). ' + D('2005_AlHaq_Waiting_for_Justice_Annual_Report_2004.pdf') + '; ' + HRW12 + '.'),
+            c('Al-Haq (2005), as above, pp. 203–206; ' + HRW12 + '.')))
+        + _p('For decades a Palestinian-American with a West Bank identity card could come home only over the Allenby bridge. '
+             'Only in 2023, as the price of joining the United States visa-waiver programme, did Israel agree to let all American citizens in through its airport, “regardless of national origin”{}.'.format(
+            c('United States Department of Homeland Security, 27 September 2023, designating Israel for the Visa Waiver Program after Israel’s commitment of 19 July 2023.')))
+        + _p('The town became a capital without a state. After June 2007, when the Authority lost Gaza to Hamas, it governed from Ramallah alone. On 17 June Salam Fayyāḍ’s emergency ministers “took the oath of office before Abbas in the presidential compound in Ramallah,” '
+             'and the town’s place as the seat of government was fixed{}. The next summer, on 13 August 2008, it buried <b>Maḥmūd Darwīsh</b>, in a grave that “faces the outskirts of Jerusalem”{}.'.format(
+            c(TARAKI9 + ': “Ramallah, the seat of the Palestinian Authority and of the major PLO political factions”; ' + AJ07 + '.'),
+            c('Al Jazeera, 13 August 2008.')))
+        + _p('Its own council was chosen again. In 2005 Ramallah held “its first municipal elections in almost three decades.” Janet Mikhail’s independent list, Ramallah for All, won six seats, the Fatah-affiliated Watan list six, and Hamas’s Change and Reform list three, '
+             'and “it was the decision of the Hamas list to back Mikhail over the Fatah candidate that brought her to power”{}. She was the town’s first woman mayor{}. '
+             'Early in 2006 the Federation’s magazine congratulated her, as Janet Michael, for twenty years head teacher at the girls’ school, as the first woman to head Ramallah’s municipal council since it was founded{}. '
+             'A month after the emergency government took office in 2007, she told the Federation’s convention that “the current political situation is difficult but manageable. Ramallah is not as bad as Nablus”{}. '
+             'In 2008, the municipality’s centenary, the council set out to number every building and to name and sign every street, at a cost of $100,000, and the mayor asked the Federation to help{}.'.format(
+            c('Rebecca Collard, “Janet Mikhail is more than just the mayor of Ramallah,” <i>The National</i> (Abu Dhabi), 25 February 2012, read on 28 November 2026. A first Al Jazeera report of 16 December 2005 had Fatah keeping the council; The National’s later account gives the seats.'),
+            c(CENT + '.'),
+            c('<i>Hāthihi Rām Allāh</i>, March–April 2006, p. 30, and May–June 2010, p. 20.'),
+            c('<i>Hāthihi Rām Allāh</i>, July–August 2007, p. 9, the convention minutes.'),
+            c('<i>Hāthihi Rām Allāh</i>, November–December 2008, p. 5, and March–April 2009, p. 8.')))
+        + _p('Mūsā Ḥadīd was mayor from 2012. In the local elections of 26 March 2022 the banker ʿĪsā Qassīs (Issa Kassis), standing as an independent, beat him and took office on 6 April{}. '
+             'The town’s Christian mayor is not only a custom. Presidential Decree no. 19 of 2021 puts Ramallah first in its table, with 8 of the council’s 15 seats reserved for Christians, and its second article says that “the head of each of the councils named above shall be a Christian.” '
+             'Earlier decrees on the same subject were issued in 2010, 2016 and 2017, under the 2005 amendment to the local elections law. Eight of fifteen is a political allocation, not a share of the population{}.'.format(
+            c('CIDOB (Barcelona), “Issa Kassis,” biography updated to 14 November 2023: “La candidatura independiente … retaba a la del alcalde desde 2012”; “Kassis derrotó a Hadid y el 6 de abril siguiente tomó posesión del puesto.” Read on 28 November 2026.'),
+            c('Decree no. 19 of 2021, dated 27 September 2021, <i>al-Waqāʾiʿ al-Filasṭīniyya</i> no. 184 (27 October 2021), pp. 30–31: <span class="ar" dir="rtl">يكون رئيس كل من الهيئات المحلية المذكورة أعلاه مسيحيا</span> (Burqīn excepted). '
+              'Central Elections Commission, decrees of 2010 (no. 4), 2016 and 2017, and the 2017 local elections report, annex 7. The Arabic wants an eye check.')))
+        + _p('West of the town the Wall and the settlement plans beside it took land from Bilʿīn, Niʿlīn and Dayr Qaddīs{}, and the villages marched. '
+             'From February 2005 <b>Bilʿīn</b> marched every Friday. <b>Bāsim Abū Raḥma</b> was killed by a tear-gas canister on 17 April 2009, and his sister <b>Jawāhir</b> died after breathing tear gas at the march on 31 December 2010{}. '
+             'At <b>Nabī Ṣāliḥ</b> the marches began in 2009, over land and springs taken by the settlement of Ḥallamish, and <b>Muṣṭafā al-Tamīmī</b>, twenty-eight, was hit in the face by a canister on 9 December 2011 and died the next day{}.'.format(
             c(ARIJ15 + ', PDF p. 60.'), c('Al Jazeera, 7 January 2011.'), c('Al Jazeera, 11 December 2011.')))
-        + _p('<b>Turmus ʿAyyā, 2023.</b> Turmus ʿAyyā, known for its many American citizens, was burned on <b>21 June 2023</b>. About four hundred settlers came; thirty homes and more than sixty cars were set alight, twelve people were wounded by live fire, and <b>ʿUmar Qaṭīn</b>, twenty-seven, an electrician, was shot dead. '
+        + _p('The town’s own streets became the place where the West Bank’s protests gathered. On <b>24 July 2014</b>, during the war on Gaza, about ten thousand people marched from al-Amʿarī camp to Qalandiyā; two were killed and dozens hurt{}. '
+             'One was Muḥammad al-ʿAraj, buried in Qalandiyā camp, shot on his seventeenth birthday; “the protest was peaceful,” a camp official said{}. '
+             'In October 2015 the weekly clashes were at the <b>DCO checkpoint</b> by Beit El, at al-Bīra’s northern edge, and in one week, 20–26 October, 188 people of the governorate were injured{}. '
+             'On <b>18 May 2021</b> Palestinians in Gaza, the West Bank and inside Israel went on a general strike together{}. That day Muḥammad Isḥāq Ḥāmid, twenty-five, was killed by gunfire at the Beit El checkpoint by al-Bīra and died on arrival at a Ramallah hospital{}.'.format(
+            c('PBS NewsHour, 24 July 2014.'),
+            c('Dalia Hatuqa, “He had a bright future, and now he’s gone,” Al Jazeera, 25 July 2014.'),
+            c(OCHA + ', <i>Protection of Civilians</i> weekly report, 20–26 October 2015.'),
+            c('Al Jazeera, 18 May 2021: “Shops were shuttered across cities in Gaza, the occupied West Bank and in villages and towns inside Israel.”'),
+            c('Mel Frykberg, “Israeli forces kill Palestinian protester in occupied West Bank,” Al Jazeera, 18 May 2021.')))
+        + _p('The occupation reached the diaspora too. <b>ʿUmar Asʿad</b>, seventy-eight, of Jiljilyā and Milwaukee, died in January 2022 after soldiers left him bound and blindfolded{}. '
+             '<b>Tawfīq ʿAbd al-Jabbār</b>, seventeen, of Gretna, Louisiana, was shot on 19 January 2024 on the road by al-Mazraʿa al-Sharqiyya, his family’s village, and died in the Ramallah hospital{}. '
+             '<b>Sayfollah Musallet</b>, twenty, of Tampa, was beaten to death by settlers at Sinjil on 11 July 2025{}.'.format(
+            c('Al Jazeera, 16 August 2024.'), c('Al Jazeera, 21 January 2024.'), c('ABC News, 12 July 2025.')))
+        + _p('The settlers came to the villages. Turmus ʿAyyā, known for its many American citizens, was burned on <b>21 June 2023</b>. About four hundred settlers came; thirty homes and more than sixty cars were set alight, twelve people were wounded by live fire, and <b>ʿUmar Qaṭīn</b>, twenty-seven, an electrician, was shot dead. '
              'A Chicago man’s brother lost his house, and a family from Ohio lost four cars{}.'.format(
             c('Al Jazeera, 21 June 2023, citing the mayor, Lāfī Adīb, through WAFA.')))
-        + _p('<b>2025.</b> At <b>Kafr Mālik</b> on 25 June settlers burned cars and homes, and when the villagers faced them three were shot dead: <b>Luṭfī Ṣabrī Buʿayrāt</b>, twenty, <b>Murshid Nawwāf Ḥamāyil</b>, thirty-six, and <b>Muḥammad Qāhir al-Nājī</b>, twenty{}. '
+        + _p('Ramallah and al-Bīra are Area A, under the Authority’s control, yet the raids came into their centres. In December 2023 a raid killed a man of twenty-three and took $2.8 million from money-exchange offices. '
+             'On 4 March 2024, in what Reuters, citing witnesses, called the army’s “biggest raid into the city in years,” Israeli forces killed sixteen-year-old <b>Muṣṭafā Abū Shalbak</b> in al-Amʿarī camp; the Palestinian Ministry of Health gave his death and WAFA his wounds, “in the neck and chest”{}. '
+             'In May 2024 tear gas fired into the vegetable market set it alight and destroyed at least eighty small businesses. '
+             'On 26 August 2025, in what Mondoweiss called the largest raid on the city in years, soldiers broke into a money exchange and the headquarters of the Arab Bank on al-Manāra and held the centre for three and a half hours; twenty-four people were wounded{}.'.format(
+            c('Reuters, “Israel carries out biggest Ramallah raid in years, witnesses say,” in <i>Arab News</i>, 4 March 2024, read on the page on 28 November 2026; Reuters is a Western wire, used for the date and the words of the ministry and WAFA.'),
+            c('Qassam Muaddi, “Israeli army injures 24 Palestinians during the largest raid on Ramallah in years,” <i>Mondoweiss</i>, 26 August 2025. ' + D('2025_Mondoweiss_Largest_Raid_on_Ramallah_in_Years.html') + '.')))
+        + _p('In January 2025 the army began its operation in the northern camps, which UNRWA called the longest in the West Bank since the second intifada; Jenin camp was left empty, and by December nearly 32,000 people from the camps of Jenin, Ṭūlkarm and Nūr Shams were still displaced{}. '
+             'When Israel attacked Iran on 13 June 2025 it put the whole West Bank under closure, shut the main checkpoints and closed the Allenby Bridge{}. '
+             'At <b>Kafr Mālik</b> on 25 June settlers burned cars and homes, and when the villagers faced them three were shot dead: <b>Luṭfī Ṣabrī Buʿayrāt</b>, twenty, <b>Murshid Nawwāf Ḥamāyil</b>, thirty-six, and <b>Muḥammad Qāhir al-Nājī</b>, twenty{}. '
              'At <b>Ṭaybeh</b>, the Christian village where Ḥannā Khalaf once hid, a fire set on 7 July reached the ruins of the fifth-century church of St George, and on 14 July the patriarchs came to stand with the village{}. '
-             'On 20 August Israel gave final approval to about 3,500 homes at <b>E1</b>, on one of the last links of open land between Ramallah and Bethlehem{}. '
-             'By the count of the Applied Research Institute, 2025 was the worst year yet. Of 65 new outposts in the West Bank, <b>14</b> were in the Ramallah governorate, and the governorate had more settler attacks than any other (as of February 2026){}.'.format(
+             'On 20 August Israel gave final approval to about 3,500 homes at <b>E1</b>, on one of the last links of open land between Ramallah and Bethlehem{}.'.format(
+            c('UNRWA, press release, 10 February 2025; United Nations OCHA, <i>Humanitarian Situation Update #346, West Bank</i>, 4 December 2025.'),
+            c('WAFA, 13 June 2025: “Israel imposed a full closure on the West Bank”; United Nations OCHA, <i>Humanitarian Situation Update #298</i>, 18 June 2025: “Main checkpoints on major road arteries were completely shut.”'),
             c('Palestinian Centre for Human Rights, 27 June 2025.'),
             c('Vatican News, 15 July 2025.'),
-            c('Al Jazeera, 20 August 2025.'),
-            c(POICA + '.')))
+            c('Al Jazeera, 20 August 2025.')))
+        + _p('By the count of the Applied Research Institute, 2025 was the worst year yet. Of 65 new outposts in the West Bank, <b>14</b> were in the Ramallah governorate, and the governorate had more settler attacks than any other (as of February 2026){}. '
+             'The United Nations counted 1,680 settler attacks in the West Bank that year, “an average of five incidents per day”{}. '
+             'In the first twenty-seven days of October it counted <b>126</b> attacks on the olive harvest, four in ten of them in Ramallah governorate. Al-Mughayyir alone had suffered 43 attacks that year, and is ringed by seven outposts. '
+             'Between April and June at least four new outposts went up among Sinjil, Silwād, Kafr Mālik and al-Mazraʿa al-Sharqiyya, and their farmers were kept from their own olive groves{}.'.format(
+            c(POICA + '.'),
+            c('United Nations OCHA, <i>Humanitarian Situation Update #346, West Bank</i>, 4 December 2025.'),
+            c('United Nations OCHA, <i>Humanitarian Situation Update #335, West Bank</i> (October 2025).')))
         + NUMTABLE('THE WARS AROUND US, 1911–2025 — what reached Ramallah',
             ['When', 'War', 'What reached the town'],
             WARS_AROUND_US,
-            'The wars felt only from a distance are listed too, so that none is left out. The sources are in the entries of chapters 10 to 12.'))
+            'The wars felt only from a distance are listed too, so that none is left out. The sources are in the entries of chapters 10 to 12.')
+        + _p('Homes are lost without a war. Building in Area C needs an Israeli permit, and permits are almost never given. Since 2006 the army has demolished <b>482</b> buildings in the governorate “for lack of a permit,” '
+             '<b>191</b> of them homes, leaving <b>1,064</b> people homeless, <b>573</b> of them children. The worst year was 2025, with 88. '
+             'The Bedouin of al-Muʿarrajāt lost 34 buildings, and 190 of their people their homes{}.'.format(
+            c('B’Tselem, demolitions database, exported 17 November 2026. B’Tselem is an Israeli rights group, so these figures are support only; we have found no Palestinian count by village and year. '
+              'UN-Habitat, <i>Spatial Planning in Area C</i> (2015), p. 18 (file p. 19), for how rarely permits are given: of 3,750 Palestinian applications in Area C from 2000 to 2012, “only 211 were approved (5.6%).”')))
+        + _p('Palestinians argue about what the town has become. Lisa Taraki calls Ramallah and al-Bīra “the undisputed political and cultural center of the West Bank,” yet “as insulated from the rest of Palestine as the parochial localisms of Hebron, Jenin, or Nablus,” a paradoxical “enclave city.” '
+             'Some see it as the seat of “a corrupt and capitulatory elite,” and ordinary people as “a city prospering at the expense of the marginalized zones.” But, she adds, “Ramallah’s urbanizing trajectory long predated the Oslo regime,” and goes back to the first decades of the last century, to the people whose story we have followed{}.'.format(
+            c('Lisa Taraki, “Enclave Micropolis: The Paradoxical Case of Ramallah/al-Bireh,” <i>Journal of Palestine Studies</i> 37:4 (2008), pp. 6, 9 and 12 (file pp. 1, 4 and 7). ' + D('2008_Taraki_Enclave_Micropolis_Ramallah_al-Bireh.pdf') + '.'))))
+    insert_after('The city, counted', [june, int1, int2, wall])
 
     # ---- v105, the war list folded in (David, 18 Nov 2026: "Fold it in").
     # Sources: /mnt/project-files/history/conflicts_1936_present/v2_2026-11-17/ (YOUTH_EXTRAS.md, CASUALTY_LISTS.md,
@@ -838,38 +923,27 @@ def apply(g):
 
     # 22 Nov 2026: the date stays open (tree 1947; Cadora 18 April 1948; Christina Jones about 13-14 April 1948), so both dates are printed
 
-    add_before_unknown('The first intifada, and the Authority', _p(
-        '<b>Help from America.</b> Ramallah people in the United States raised more than $300,000 in the first intifada. It went home in instalments, through known men of the town, to families in need, '
-        'and from it grew the <b>Sons of Ramallah</b> society{}. '
-        'At the entrance to Dayr Ghassāna a monument stands for <b>Luʾay</b> of Dār Dāwūd, shot there{}.'.format(
-            c(NIR + ', p. 315.'),
-            c(BARG + ', p. 75. Barghouti gives no date. <b>Inference, labelled:</b> we place him in the first intifada.')))
-        + _p('<b>Seventeen from the district.</b> The seven killed in the town in September 1996 were part of a larger loss. WAFA names <b>17</b> people of Ramallah governorate killed between 25 and 27 September, '
-             'and a United Nations report agrees. The youngest was <b>Rāʾid Ibrāhīm Sharāka</b>, fourteen, of al-Jalazūn camp{}.'.format(
-            c(WAFA + ', Ramallah governorate, September 1996; United Nations, A/52/131.'))))
-
-    add_before_unknown('The second intifada and the siege', _p(
-        '<b>The count.</b> In the intifada’s first nine years, from 29 September 2000 to the end of 2009, <b>182</b> people of Ramallah and al-Bīra district were killed. <b>Forty-nine</b> of them were children{}. '
-        'In April 2002 the hospital morgue filled. When the curfew was lifted for two hours, hundreds of people came out and buried the dead together in the hospital yard{}. '
-        'Since 1971, <b>21</b> people of the district have died in Israeli prisons and detention{}.'.format(
-            c(PCBS + '.'), c(NIR + ', p. 74.'), c(WAFA + ', deaths in custody, 1971–2025.'))))
-
-    add_before_unknown('The Wall, a capital, and our own people', _p(
-        '<b>The homes.</b> Building in Area C needs an Israeli permit, and permits are almost never given. Since 2006 the army has demolished <b>482</b> buildings in the governorate “for lack of a permit,” '
-        '<b>191</b> of them homes, leaving <b>1,064</b> people homeless, <b>573</b> of them children. The worst year was 2025, with 88. '
-        'The Bedouin of al-Muʿarrajāt lost 34 buildings, and 190 of their people their homes{}.'.format(
-            c('B’Tselem, demolitions database, exported 17 November 2026. B’Tselem is an Israeli rights group, so these figures are support only; we have found no Palestinian count by village and year.'))))
 
     # ---- v98, the context boxes (David, 17 Nov 2026: "This is great").
     # Text: /mnt/project-files/history/conflicts_1936_present/v2_2026-11-17/CONTEXT_BOXES.md, numbers rechecked against the book.
     # Each box sits at the head of its conflict: the entry's opening, or the paragraph that begins with `at`.
-    for (prefix, at, era, big, ground, why) in CONTEXT_BOXES:
+    def _noted(t, note):
+        """v128: the note goes before the paragraph's last full stop (or after its closing quotation)."""
+        if t.endswith('.”'):
+            return t + c(note)
+        return (t[:-1] + c(note) + '.') if t.endswith('.') else t + c(note)
+
+    for box_row in CONTEXT_BOXES:
+        (prefix, at, era, big, ground, why) = box_row[:6]
+        if len(box_row) > 6:
+            nb, ng, nw = box_row[6]
+            big, ground, why = _noted(big, nb), _noted(ground, ng), _noted(why, nw)
         box = _ctx(era, big, ground, why)
         i = idx(prefix)
         if at is None:
             E[i] = E[i][:6] + (box + E[i][6],) + E[i][7:]
         else:
-            mark = '<p><b>' + at
+            mark = '<p>' + at
             k = 6 if mark in E[i][6] else 7
             assert E[i][k].count(mark) == 1, (prefix, at)
             E[i] = E[i][:k] + (E[i][k].replace(mark, box + mark),) + E[i][k + 1:]
