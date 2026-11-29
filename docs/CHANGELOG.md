@@ -1,5 +1,9 @@
 # Changelog
 
+## v132 — chapter 10 in one voice (29 Nov 2026)
+
+Chapter 10, "Emigration and the Mandate": the 43 bold-labelled add-on paragraphs now open as part of the story ("Their money rebuilt the town.", "Some did not come home.", "Behind the fifth candidate lay a quarrel."), with every fact and note kept. The 1932 conference of Orthodox Arab priests at Ramallah was printed twice, from two research rounds; it is now one paragraph, with both notes. The twelve "What was happening" box paragraphs keep their labels, as in chapter 12.
+
 ## v130 — chapters 9 and 7 in one voice (29 Nov 2026)
 
 Chapter 9 (the Ottoman town) and chapter 7 (Karak and the road) are retold in one voice by the chapter 12 method. No facts were dropped. Every story paragraph now carries a note with its source and page, and the notes were checked against the shelf texts where we hold them. Nothing in chapters 8, 10, 11 or 12 changed except note numbers.
