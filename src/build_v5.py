@@ -4826,6 +4826,7 @@ WWSDK_RE = re.compile(r'<p><b>What we still don’t know\.</b>\s*(.*?)</p>', re.
 
 import answers as ANSWERS_V107   # v107: src/answers.py
 import modern; modern.apply(globals())   # v83: 1914 to today (src/modern.py)
+import families_v135; families_v135.apply(globals())   # v135.1: the clan hand-offs, woven in (src/families_v135.py)
 # v97: the film's plates for the entries modern.py adds, set the same way as the others.
 _late = {}
 for key in _LATE97:
@@ -5243,6 +5244,7 @@ html = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
         '<style>' + CSS + '</style></head><body>' + ''.join(html_parts) + '</body></html>')
 
 html = modern.finish(html)   # v83
+import family_index; html = family_index.apply(html); print("family index:", family_index.apply.counts)   # v135.1: "Families in this chapter" (src/family_index.py)
 from restyle import restyle
 html = restyle(html)
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
