@@ -1,5 +1,14 @@
 # Changelog
 
+## v127.1 — more gaps filled from the shelf (28 Nov 2026)
+
+David: "Do what you can do from here", and "Always want citation and fact checking on every point". Built on v127; nothing here repeats it. Every quotation was read on the source page (shelf text, magazine page or fetched web page) before it went in.
+- "The parish proves itself in writing": the district of Jerusalem in the 1600s, and Aḥmad Ṭurabāy and Muḥammad Farrukh plundering "several villages in the region of Ramallah" (Zeʾevi 1996, pp. 11, 26, 50, 150).
+- "How the town lived": Robinson's visit of 5 May 1838 — 200 taxable men, "eight or nine hundred souls", "thrift and wealth", and what the village paid (1841, ii. 133–134; read in the 1856 ed., i. 453–454).
+- "The revolt reaches the town": Farīda Ḥishma of Ramallah, killed in Jerusalem in 1937 (WAFA martyrs' registers; both dates printed).
+- "The first intifada, and the Authority": residency and family unification, 1967–2002 (Al-Haq 2005, pp. 203–206).
+- "The Wall, a capital, and our own people": the mayor's "difficult but manageable" (July 2007) and the 2008 street-naming project; Qalandiyā from sandbags (2001) to terminal (2006), and Kafr ʿAqab behind the Wall (Hammami, JQ 41; OCHA 2014); the names of Muḥammad al-ʿAraj (2014) and Muḥammad Isḥāq Ḥāmid (2021); the raids of December 2023, May 2024 and 26 August 2025 (Mondoweiss); Taraki's "enclave city".
+
 ## v127 — one family, three surnames; the council of 1947 (28 Nov 2026)
 
 David: "Do what you can do from here". "Shāhīn closes the record" gains a note on why the Shaheens, Mansours and Muhawiehs are one Sharaka family, in Naseeb Shaheen's own words (1992, p. 176), with the family tree's count of 129 in the male line (64 Muhawieh, 38 Shaheen, 25 Mansour). "The town votes by clan" gains the council's session of 13 November 1947, with Khalīl Ṣalāḥ in the chair and Yūsuf Qaddūra as vice-president (Palestinian Museum Digital Archive 0368.02.0023), also added to the bibliography (Section XXXI C).

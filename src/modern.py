@@ -634,6 +634,34 @@ def apply(g):
         'Al-Mughayyir alone had suffered 43 attacks that year, and is ringed by seven outposts. Between April and June at least four new outposts went up among Sinjil, Silwād, Kafr Mālik and al-Mazraʿa al-Sharqiyya, and their farmers were kept from their own olive groves{}.'.format(
             c('United Nations OCHA, <i>Humanitarian Situation Update #335, West Bank</i> (October 2025).'))))
 
+    # v127 (28 Nov 2026): since Oslo, from the shelf, the magazine and checked web pages.
+    add_body('The first intifada, and the Authority', _p(
+        '<b>Residency, the quiet loss.</b> After the war of 1967 Israel held a census of the land it had taken and gave identity cards, and with them the right to live at home, only to those it counted. '
+        'Getting a husband, wife or child back was then a matter of “family unification”, and in 1983 a new policy set out to “reduce, as much as possible” the approvals. '
+        'From 1993 there was a quota of 2,000 approvals a year for the whole of the occupied territories. The Authority took over the population register in November 1995, but Israel refused to raise the quota, and the procedure was “frozen until 1998.” '
+        'The quota went to 4,000 in 2000, and two years later the procedure was suspended altogether{}. For a town most of whose people lived in America, these rules decided who could come home.'.format(
+            c('Al-Haq, <i>Waiting for Justice: Al-Haq Annual Report 2004</i> (Ramallah, 2005), pp. 203–206 (file pp. 221–224). ' + D('2005_AlHaq_Waiting_for_Justice_Annual_Report_2004.pdf') + '.'))))
+    add_body('The Wall, a capital, and our own people', _p(
+        '<b>The mayor through the split.</b> A month after the emergency government took office in Ramallah, Mayor Janet Mikhail told the Federation’s convention that “the current political situation is difficult but manageable. Ramallah is not as bad as Nablus”{}. '
+        'In 2008, the municipality’s centenary, the council set out to number every building and to name and sign every street, at a cost of $100,000, and the mayor asked the Federation to help{}.'.format(
+            c('<i>Hāthihi Rām Allāh</i>' + ', July–August 2007, p. 9, the convention minutes.'),
+            c('<i>Hāthihi Rām Allāh</i>' + ', November–December 2008, p. 5, and March–April 2009, p. 8.')))
+        + _p('<b>Qalandiyā, step by step.</b> The checkpoint began in 2001 as “a few soldiers behind sandbags and concrete blocks.” Over four years it grew into “a fully-fledged high-tech ‘terminal’,” a main crossing in the Wall, which was built across the old road. '
+             'Qalandiyā camp, home to ten thousand refugees, and al-Rām had been “separated by a road”; now they were separated by a checkpoint. “I used to start a cigarette here and finish it over there,” a camp resident said, “now it’s two years and I don’t know what there looks like.” '
+             'In early 2006 it was “reborn as the Qalandiya ‘Terminal crossing’, one of eleven”{}. Beyond it, Kafr ʿAqab and Shuʿfāṭ camp lie inside Jerusalem’s municipal boundary but on the West Bank side of the Wall, and must cross its checkpoints to reach the city’s schools and clinics{}.'.format(
+            c('Rema Hammami, “Qalandiya: Jerusalem’s Tora Bora and the Frontiers of Global Inequality,” <i>Jerusalem Quarterly</i> 41 (2010), pp. 38 and 49 (file pp. 10 and 21). ' + D('2010_Hammami_Qalandiya_Jerusalems_Tora_Bora_JQ41.pdf') + '.'),
+            c(OCHA + ', <i>10 Years since the ICJ Advisory Opinion</i> (2014), p. 8. ' + D('2014_OCHA_10_Years_Since_ICJ_Advisory_Opinion_Barrier.pdf') + '.')))
+        + _p('<b>The names behind the counts.</b> The boy killed at Qalandiyā on the night of 24 July 2014 was Muḥammad al-ʿAraj, buried in Qalandiyā camp, shot on his seventeenth birthday as he marched with thousands from al-Amʿarī; “the protest was peaceful,” a camp official said{}. '
+             'On 18 May 2021, the day of the general strike, Muḥammad Isḥāq Ḥāmid, twenty-five, was killed by gunfire at the Beit El checkpoint by al-Bīra and died on arrival at a Ramallah hospital{}.'.format(
+            c('Dalia Hatuqa, “He had a bright future, and now he’s gone,” Al Jazeera, 25 July 2014.'),
+            c('Mel Frykberg, “Israeli forces kill Palestinian protester in occupied West Bank,” Al Jazeera, 18 May 2021.')))
+        + _p('<b>Raids on the city itself, 2023–2025.</b> Ramallah and al-Bīra are Area A, under the Authority’s control, yet the raids came into their centres. In December 2023 a raid killed a man of twenty-three and took $2.8 million from money-exchange offices. In May 2024 tear gas fired into the vegetable market set it alight and destroyed at least eighty small businesses. '
+             'On 26 August 2025, in what Mondoweiss called the largest raid on the city in years, soldiers broke into a money exchange and the headquarters of the Arab Bank on al-Manāra and held the centre for three and a half hours; twenty-four people were wounded{}.'.format(
+            c('Qassam Muaddi, “Israeli army injures 24 Palestinians during the largest raid on Ramallah in years,” <i>Mondoweiss</i>, 26 August 2025. ' + D('2025_Mondoweiss_Largest_Raid_on_Ramallah_in_Years.html') + '.')))
+        + _p('<b>A capital, or a bubble?</b> Palestinians argue about what the town has become. Lisa Taraki calls Ramallah and al-Bīra “the undisputed political and cultural center of the West Bank,” yet “as insulated from the rest of Palestine as the parochial localisms of Hebron, Jenin, or Nablus,” a paradoxical “enclave city.” '
+             'Some see it as the seat of “a corrupt and capitulatory elite,” and ordinary people as “a city prospering at the expense of the marginalized zones.” But, she adds, “Ramallah’s urbanizing trajectory long predated the Oslo regime,” and goes back to the first decades of the last century, to the people this book has followed{}.'.format(
+            c('Lisa Taraki, “Enclave Micropolis: The Paradoxical Case of Ramallah/al-Bireh,” <i>Journal of Palestine Studies</i> 37:4 (2008), pp. 6, 9 and 12 (file pp. 1, 4 and 7). ' + D('2008_Taraki_Enclave_Micropolis_Ramallah_al-Bireh.pdf') + '.'))))
+
     # v116: facts sourced 22 Nov 2026 (David: "for the missing facts look up reliable sources")
     add_body('Occupation, and the mayor in Houston', _p(
         '<b>Ṣumūd.</b> Palestinians have a word for staying: <i>ṣumūd</i>, steadfastness. In 1982 Raja Shehadeh, a Ramallah lawyer, described it as a third way between violent resistance and passive acceptance{}. Its common sign is the olive tree{}.'.format(

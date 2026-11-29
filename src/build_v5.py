@@ -598,6 +598,20 @@ for _k, _v in {
 }.items():
     ADD72.setdefault(_k, []).extend(_v)
 
+# v127 (28 Nov 2026, "Do what you can do from here"): gaps filled from the shelf. Every quotation checked on the page.
+for _k, _v in {
+ 'The parish proves itself in writing': [lambda: _P(
+  "<b>The district in the 1600s.</b> In the seventeenth century the Ottoman district of Jerusalem, as Dror Zeʾevi reads its court records, “extended from Ramallah in the north to Hebron in the south.” Its villagers came to the qadi’s court in Jerusalem to pay their taxes, and its Christians and Jews to pay the poll tax, the jizya, which went to the scholars of al-Aqṣā and the Dome of the Rock. The district was governed by a few allied households, the Riḍwāns, the Farrukhs and the Ṭurabāys, who sometimes joined forces “to extract more money from the defenseless rural population”: Aḥmad Ṭurabāy and Muḥammad Farrukh “united their armies to ravage and plunder several villages in the region of Ramallah.” The record does not name the villages{n}.",
+  "Dror Zeʾevi, <i>An Ottoman Century: The District of Jerusalem in the 1600s</i> (Albany: SUNY Press, 1996), pp. 11, 26, 50 and 150. Zeʾevi gives no court-record number for the raid. He is cited here for what the Jerusalem court registers say, not for interpretation. " + D('1996_Zeevi_An_Ottoman_Century.pdf') + ".")],
+ 'How the town lived': [lambda: _P(
+  "<b>A visitor’s count, 1838.</b> On 5 May 1838 Edward Robinson and Eli Smith rode over from al-Bīra, “and came in twenty minutes to Ram-Allah.” “The inhabitants of Ram-Allah are all Christians of the Greek rite,” Robinson wrote, “and are reckoned at two hundred taxable men, giving a population of eight or nine hundred souls.” It was a feast day. The priests had heard they were coming, and the principal priest’s room filled with guests who sat along its walls. “The village had more the appearance of thrift and wealth, than any we had yet seen.” Its houses were “substantially built” and all modern, and the land around yielded “grain, olives, figs, and grapes in abundance.” He wrote down what it paid. To the Ḥaram, the great mosque of Jerusalem, to which the village belonged, about three hundred and fifty mudd of grain a year; and to the government a piastre and a quarter for each olive tree, ten piastres for each donkey, seventy-five for each ox, thirty for each feddan of figs and vines, and a head tax, the firdeh, of sixty-five piastres a man{n}.",
+  "Edward Robinson and Eli Smith, <i>Biblical Researches in Palestine</i> (Boston, 1841), vol. II, pp. 133–134; read in the second edition (Boston and London, 1856), vol. I, pp. 453–454, from the Internet Archive copy (biblicalresearch01robi). Robinson spells the town Ram-Allah and the measure “mids”.")],
+ 'The revolt reaches the town': [lambda: _P(
+  "<b>A name from 1937.</b> The Palestinian register of the women martyrs of the revolt names one woman of Ramallah, Farīda Ḥishma. She was killed in Jerusalem, at Maḥane Yehuda, by the fire of a British military force. One of its two lists gives her birth year as 1874; they date her death to 14 July and to 14 November 1937{n}.",
+  "WAFA Information Centre, <i>Sijill al-khālidīn</i>: “Shuhadāʾ thawrat 1936–1939” (info.wafa.ps, page 30600): <span class='ar' dir='rtl'>فريدة حشمة رام الله 1874 14/11/1937 محنه يهودا برصاص قوة عسكرية بريطانية</span>; and “Shahīdāt al-thawra 1936–1939” (page 30681): <span class='ar' dir='rtl'>فريده حشمة رام الله 14/7/1937</span>. Both read 28 Nov 2026.")],
+}.items():
+    ADD72.setdefault(_k, []).extend(_v)
+
 # v75 the new literature (13 Nov 2026): al-Maʿlūf 1907, Jaussen 1908, Chatelard 2000, Connell 2022, Tristram 1873,
 # Shahîd's BASIC, Zahran 2006, van der Leest 2008, Analekta III, al-Dabbāgh, Sharab, Peake. Same mechanism as ADD72.
 ADD75 = {
