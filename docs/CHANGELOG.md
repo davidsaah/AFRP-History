@@ -1,5 +1,9 @@
 # Changelog
 
+## v139 — a link to the movie (30 Nov 2026)
+
+David: "Also add a link to the movie on the family history book." The title page of the web book, and the title verso of the print and family editions, now link to the film on Google Drive (anyone with the link can watch). The link is the fixed Drive file, which each new cut overwrites in place.
+
 ## v138 — visuals for the thin chapters, and the Hāthihi founders both ways (29 Nov 2026)
 
 Lot 4. The audit found chapters 2, 3, 5, 6 and 9 thin. Each now has at least one new chart or timeline, chapter 9 has a drawn map, and two photographs from the photo catalogue are added. Every number on a new figure is already printed in its chapter, and each figure's source line carries the same sources as the paragraphs it draws on. No new facts. The code is src/visuals_v138.py.

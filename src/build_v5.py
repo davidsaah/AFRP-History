@@ -5147,6 +5147,7 @@ the clan descent from Rāshid’s five sons; and the English transliterations of
 <p class="meta">Compiled for the American Federation of Ramallah, Palestine &middot; keyed throughout
 to ʿAzīz Shāhīn, <span class="ar">كشف النقاب</span> (1982), and to the co-authors’ own chart of
 thirty-six named generations</p>
+<p class="meta"><b>Watch the film:</b> <a href="https://drive.google.com/file/d/1tAtjRI_v2DoRkcmPFCssI4aMlNW4nR3F/view">The Roots of Ramallah, the movie</a>: the story of this book told in pictures and narration (Google Drive, free to watch).</p>
 <hr class="rule-gold">
 {FRONT}
 <hr class="rule-gold">
