@@ -1,5 +1,8 @@
 # Changelog
 
+## v139.1 — a link to the movie (30 Nov 2026)
+
+David: "Also add a link to the movie on the family history book." The title page of the web book, and the title verso of the print and family editions, now link to the film on Google Drive (anyone with the link can watch). The link is the fixed Drive file, which each new cut overwrites in place.
 ## v139 — the merged book checked end to end (30 Nov 2026)
 
 David: "Keep going". After v131–v138 were merged, the web edition and both print volumes were checked end to end:
