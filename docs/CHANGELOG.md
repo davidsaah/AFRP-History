@@ -1,8 +1,20 @@
 # Changelog
 
-## v139 — a link to the movie (30 Nov 2026)
+## v139.1 — a link to the movie (30 Nov 2026)
 
 David: "Also add a link to the movie on the family history book." The title page of the web book, and the title verso of the print and family editions, now link to the film on Google Drive (anyone with the link can watch). The link is the fixed Drive file, which each new cut overwrites in place.
+## v139 — the merged book checked end to end (30 Nov 2026)
+
+David: "Keep going". After v131–v138 were merged, the web edition and both print volumes were checked end to end:
+- All 935 note calls have their note, in order, with working back-links, in the web and print editions.
+- No internal link points nowhere in the web edition.
+- No `{n}`, `{}` or other placeholder is left in the text.
+- No empty paragraph, and no paragraph printed twice.
+- The 133 paragraphs that still open with a bold phrase are all deliberate: the box labels, the "What we have found" questions, the method notes and the closing panels.
+
+One fault was found and fixed. The main print volume linked 14 times to the bibliography and the test harness, which are printed only in the companion volume, so the links pointed nowhere. They now say "in the companion volume" (tools/build_print.py).
+
+Left as they are: seven SVG clip ids that occur twice in the web edition, where two drawings of the same map share them. The repeated definitions are identical, so nothing draws wrongly.
 
 ## v138 — visuals for the thin chapters, and the Hāthihi founders both ways (29 Nov 2026)
 

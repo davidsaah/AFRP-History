@@ -513,6 +513,10 @@ def build_main(h, bib, harness):
     h = h[:a] + h[c:]
     b, r = h.find('<h2 id="appB"'), h.find('<div class="eraband"><div class="ek">Notes</div>')
     h = h[:b] + h[r:]
+    # v139: the bibliography and the harness live in the companion volume, so the main volume's links to them
+    # would point nowhere; say where they are instead.
+    h = h.replace('Full details in <a href="#appA">the bibliography</a>.', 'Full details in the bibliography, in the companion volume.')
+    h = re.sub(r'<a href="#(appA|appB)">(.*?)</a>', lambda m: m.group(2) + ' (companion volume)', h)
 
     # the chart appendix and the notes get plain book headings
     mc = re.search(r'<h2 id="appC" class="eraband"[^>]*><div class="ek">([^<]*)</div>(.*?)<div class="es">(.*?)</div></h2>', h, flags=re.S)
