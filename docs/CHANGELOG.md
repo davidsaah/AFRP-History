@@ -1,5 +1,18 @@
 # Changelog
 
+## v139 — the merged book checked end to end (30 Nov 2026)
+
+David: "Keep going". After v131–v138 were merged, the web edition and both print volumes were checked end to end:
+- All 935 note calls have their note, in order, with working back-links, in the web and print editions.
+- No internal link points nowhere in the web edition.
+- No `{n}`, `{}` or other placeholder is left in the text.
+- No empty paragraph, and no paragraph printed twice.
+- The 133 paragraphs that still open with a bold phrase are all deliberate: the box labels, the "What we have found" questions, the method notes and the closing panels.
+
+One fault was found and fixed. The main print volume linked 14 times to the bibliography and the test harness, which are printed only in the companion volume, so the links pointed nowhere. They now say "in the companion volume" (tools/build_print.py).
+
+Left as they are: seven SVG clip ids that occur twice in the web edition, where two drawings of the same map share them. The repeated definitions are identical, so nothing draws wrongly.
+
 ## v138 — visuals for the thin chapters, and the Hāthihi founders both ways (29 Nov 2026)
 
 Lot 4. The audit found chapters 2, 3, 5, 6 and 9 thin. Each now has at least one new chart or timeline, chapter 9 has a drawn map, and two photographs from the photo catalogue are added. Every number on a new figure is already printed in its chapter, and each figure's source line carries the same sources as the paragraphs it draws on. No new facts. The code is src/visuals_v138.py.
