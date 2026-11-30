@@ -11,6 +11,8 @@ David: "Keep going". After v131–v138 were merged, the web edition and both pri
 
 One fault was found and fixed. The main print volume linked 14 times to the bibliography and the test harness, which are printed only in the companion volume, so the links pointed nowhere. They now say "in the companion volume" (tools/build_print.py).
 
+The film is now linked. David asked for it on 30 November ("Also add a link to the movie on the family history book"). A line under the title, "The film of this book, *The Roots of Ramallah*, can be watched at …", links the movie on Google Drive (the version of 24 November, shared to anyone with the link). It appears on the web edition's title page, on the title verso of the family edition and in the print volume. When the film moves to YouTube, the link in `src/build_v5.py` (masthead) is the one to change.
+
 Left as they are: seven SVG clip ids that occur twice in the web edition, where two drawings of the same map share them. The repeated definitions are identical, so nothing draws wrongly.
 
 ## v138 — visuals for the thin chapters, and the Hāthihi founders both ways (29 Nov 2026)
