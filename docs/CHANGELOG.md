@@ -1,5 +1,25 @@
 # Changelog
 
+## v140 — Steadfast, every line noted (12 Dec 2026)
+
+David: "Do all three" (the PDFs, the Steadfast notes, sharing outward). The "Steadfast" pages that close chapter 12 had no notes. Each of their paragraphs, each line of the memorial, the counts and the "Help fill the gaps" list now carries a note, read on its page: Nayrūz, Cadora, Shaheen (1992 and 2005), the Family Tree Book v117 and John's tree, the PCHR weekly report of 28 March – 3 April 2002, ARIJ/POICA on Bilʿīn, Birzeit's Right to Education campaign, Taraki, the PCBS count and, as support only, B'Tselem's databases. The pages are now put in before the notes are numbered (build_v5.py), so their 31 notes fall in reading order (935 notes before, 966 now).
+
+The 1980 bomb: "a settler car bomb" now reads "a bomb planted in his car", and the note gives the three accounts: "Israeli terrorists" (Shaheen 1992, p. 90), "a settler's booby-trap" (*al-Fajr*, reprinted in *Hāthihi Rām Allāh*, March–April 1985), and the occupation's special forces (Nayrūz).
+
+Taken out, because no source on the shelf supports them:
+- the Abū Rayyā centre in the first intifada;
+- the Friends School's land sale and teaching network;
+- tent schools in the camps;
+- Khalīl Manṣūr among the dead of 1914–18;
+- Rajā Abū ʿAmāsha (1955);
+- 1948 as the year of Jamīl Zanāyid Jr.'s death (the tree gives none; he is now under "year not recorded");
+- Al-Haq's count for 1987–90.
+
+Corrected:
+- 482 demolitions, not "482 homes and buildings": B'Tselem's 482 are demolition records, 191 of them of homes. This is fixed here and in chapter 12, "The Wall, a capital, and our own people".
+- Jawāhir Abū Raḥma: died after the march of 31 December 2010, as in chapter 12.
+- The 1918 hospital "seems to have been" the Catholic school, as Shaheen says.
+
 ## v139.1 — a link to the movie (30 Nov 2026)
 
 David: "Also add a link to the movie on the family history book." The title page of the web book, and the title verso of the print and family editions, now link to the film on Google Drive (anyone with the link can watch). The link is the fixed Drive file, which each new cut overwrites in place.

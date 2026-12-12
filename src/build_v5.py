@@ -5231,6 +5231,10 @@ def fig_kind(title):
     return 'Diagram'
 
 _body = ''.join(html_parts[1:-3])   # drop the pre-built notes band and list
+import steadfast as _sf   # v140: Steadfast closes chapter 12, with its notes in reading order
+_sfmark = '<div class="erahead" id="ch13">'
+assert _body.count(_sfmark) == 1, 'chapter 12 end'
+_body = _body.replace(_sfmark, _sf.html(c) + _sfmark)
 _body, CITES_ORDERED, NFIGS = renumber(_body, CITES)
 html_parts = [html_parts[0], _body,
   '<div class="eraband"><div class="ek">Notes</div><h2>References</h2>'
