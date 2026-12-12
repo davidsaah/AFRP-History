@@ -891,8 +891,8 @@ def apply(g):
             ['When', 'War', 'What reached the town'],
             WARS_AROUND_US,
             'The wars felt only from a distance are listed too, so that none is left out. The sources are in the entries of chapters 10 to 12.')
-        + _p('Homes are lost without a war. Building in Area C needs an Israeli permit, and permits are almost never given. Since 2006 the army has demolished <b>482</b> buildings in the governorate “for lack of a permit,” '
-             '<b>191</b> of them homes, leaving <b>1,064</b> people homeless, <b>573</b> of them children. The worst year was 2025, with 88. '
+        + _p('Homes are lost without a war. Building in Area C needs an Israeli permit, and permits are almost never given. Since 2006 B’Tselem has recorded <b>482</b> demolitions in the governorate “for lack of a permit,” '
+             '<b>191</b> of them of homes, leaving <b>1,064</b> people homeless, <b>573</b> of them children. The worst year was 2025, with 88. '
              'The Bedouin of al-Muʿarrajāt lost 34 buildings, and 190 of their people their homes{}.'.format(
             c('B’Tselem, demolitions database, exported 17 November 2026. B’Tselem is an Israeli rights group, so these figures are support only; we have found no Palestinian count by village and year. '
               'UN-Habitat, <i>Spatial Planning in Area C</i> (2015), p. 18 (file p. 19), for how rarely permits are given: of 3,750 Palestinian applications in Area C from 2000 to 2012, “only 211 were approved (5.6%).”')))
@@ -1008,7 +1008,6 @@ CSS = """
 def finish(html):
     """The panels' style; v105: Steadfast and the memorial close chapter 12."""
     import steadfast
-    mark = '<div class="erahead" id="ch13">'
-    assert html.count(mark) == 1, 'chapter 12 end'
-    html = html.replace(mark, steadfast.html() + mark)
+    # v140: the Steadfast pages are now put in by build_v5.py before the notes are numbered (they carry notes).
+    assert html.count('id="steadfast"') == 1, 'Steadfast missing'
     return html.replace('</style>', CSS + steadfast.CSS + '</style>', 1)
