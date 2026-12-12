@@ -1,5 +1,11 @@
 # Changelog
 
+## v140.1 — the PDFs, and a "What's new" page (12 Dec 2026)
+
+The three 6×9 PDFs were rebuilt from v140: the main volume (645 pages), the companion (492) and the family edition (247). On every page they match the web book of today; the last PDFs were older than v131. They are not kept in git. Copies are in Drive, Family Tree › BOOK › Roots of Ramallah history, named \_v140. The film link is live on page 2 of the main and family editions.
+
+The book's front page (index.html) has a new page for readers, whats-new.html. It says in plain words what changed since November: one voice, a note on every paragraph, the families, new figures, corrections and the film. The front page also gains cards for that page and for the film. Its counts are updated: 69 figures and 966 notes, not 38 and 267.
+
 ## v140 — Steadfast, every line noted (12 Dec 2026)
 
 David: "Do all three" (the PDFs, the Steadfast notes, sharing outward). The "Steadfast" pages that close chapter 12 had no notes. Each of their paragraphs, each line of the memorial, the counts and the "Help fill the gaps" list now carries a note, read on its page: Nayrūz, Cadora, Shaheen (1992 and 2005), the Family Tree Book v117 and John's tree, the PCHR weekly report of 28 March – 3 April 2002, ARIJ/POICA on Bilʿīn, Birzeit's Right to Education campaign, Taraki, the PCBS count and, as support only, B'Tselem's databases. The pages are now put in before the notes are numbered (build_v5.py), so their 31 notes fall in reading order (935 notes before, 966 now).
